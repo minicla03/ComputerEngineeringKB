@@ -1,0 +1,14 @@
+{
+  // Regole markdownlint adattate alla sintassi Zensical / Material
+  "default": true,
+  "MD013": false, // lunghezza riga: le note sono prosa
+  "MD033": false, // HTML inline (<br>, <img>, ...)
+  "MD041": false, // la prima riga può non essere un titolo
+  "MD046": false, // il corpo delle admonition (!!!) è indentato: non è un code block
+  "MD007": { "indent": 4 }, // liste annidate a 4 spazi (richiesto da Python-Markdown)
+  "MD030": false,
+  "MD045": false, // alt text delle immagini non obbligatorio
+  "MD024": { "siblings_only": true }, // titoli uguali ammessi in sezioni diverse
+  "MD049": false,
+  "MD050": false
+}

@@ -27,7 +27,7 @@ jobs:
         run: pip install zensical
 
       - name: Build Site
-        run: zensical build # Crea la cartella 'site' con tutto il contenuto
+        run: python -m zensical build # "python -m" rende importabile kb_wikilinks.py dalla root
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

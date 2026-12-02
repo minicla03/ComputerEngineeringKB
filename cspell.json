@@ -1,0 +1,25 @@
+{
+  "version": "0.2",
+  "language": "en,it",
+  "enabledFileTypes": { "markdown": true },
+  "ignorePaths": ["site/**", ".cache/**", "**/__pycache__/**", "**/*.png", "**/*.toml", "**/*.yml"],
+  "dictionaryDefinitions": [
+    { "name": "kb-words", "path": "./.cspell-words.txt", "addWords": true }
+  ],
+  "dictionaries": ["kb-words", "python", "java", "software-terms", "companies", "en-gb"],
+  "patterns": [
+    { "name": "math-block", "pattern": "/\\$\\$[\\s\\S]*?\\$\\$/g" },
+    { "name": "math-inline", "pattern": "/\\$[^$\\n]+\\$/g" },
+    { "name": "wikilink", "pattern": "/\\[\\[[^\\]]*\\]\\]/g" },
+    { "name": "md-link-target", "pattern": "/\\]\\([^)]*\\)/g" },
+    { "name": "attr-list", "pattern": "/\\{[^}\\n]*=[^}\\n]*\\}/g" },
+    { "name": "admonition-type", "pattern": "/^\\s*(?:!!!|\\?\\?\\?\\+?)\\s*\\w+/gm" },
+    { "name": "html-tag", "pattern": "/<[^>\\n]+>/g" }
+  ],
+  "languageSettings": [
+    {
+      "languageId": "markdown",
+      "ignoreRegExpList": ["math-block", "math-inline", "wikilink", "md-link-target", "attr-list", "admonition-type", "html-tag"]
+    }
+  ]
+}

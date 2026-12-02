@@ -1,0 +1,7 @@
+zensical
+mkdocs
+pymdownx
+arithmatex
+wikilink
+wikilinks
+MOC

@@ -1,6 +1,6 @@
 # GraphDB Modelling
 
-Parent: [[[7_Graph_Databases]]
+Parent: [[7_Graph_Databases]]
 
 La **data modelling** è il processo di progettazione della struttura dei dati all'interno di un database a grafo, definendo come i nodi, gli archi e le proprietà saranno organizzati per rappresentare efficacemente le informazioni e supportare le query desiderate.
 Quindi consiiste nel tradurre i requisiti del dominio in una rappresentazione grafica che catturi le entità, le relazioni e le proprietà chiave, ottimizzando al contempo la performance delle query e la scalabilità del database.

@@ -1,0 +1,6 @@
+/* Wikilink a note che non esistono ancora (vedi kb_wikilinks.py) */
+.md-typeset .wikilink-missing {
+  color: var(--md-default-fg-color--light);
+  border-bottom: 1px dashed currentColor;
+  cursor: help;
+}
