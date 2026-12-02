@@ -196,7 +196,10 @@ def check_file(path: Path, index: dict, private: list[str]) -> list[tuple[str, i
             if re.match(r"^[a-z][a-z0-9+.\-]*:|^#|^/", target, re.I):
                 continue
             t = unquote(target.split("#")[0].split("?")[0])
-            if t and not (path.parent / t).exists():
+            if "\\" in t:
+                # su Windows il file si trova, ma sul sito (Linux, browser) il link è rotto
+                issues.append(("error", i, f"usa / invece di \\ nel percorso: {target}"))
+            elif t and not (path.parent / t).exists():
                 issues.append(("error", i, f"file non trovato: {target}"))
         # wikilink
         for target in WIKI_RE.findall(line):

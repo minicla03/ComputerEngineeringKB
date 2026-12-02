@@ -79,7 +79,7 @@ Non dovrebbe esserci alcuna differenza nel passaggio di un frammento da uno stat
 
 quando un frammento viene sospeso o interrotto. Come un'activity, quando un frammento diventa di nuovo attivo, dovrebbe ripristinare lo stato salvato.
 
-![fragment_managment](assets\fragment_managment.png)
+![fragment_managment](assets/fragment_managment.png)
 
 **Always Use Fragments (AUF)**: una regola informale che suggerisce di preferire i Fragment alle Activity quando possibile.
 
