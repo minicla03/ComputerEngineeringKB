@@ -9,7 +9,8 @@ site_dir = "site"
 # Nota: polyfill.io è stato rimosso (dominio compromesso nel 2024, non serve più)
 extra_javascript = [
   "javascripts/mathjax.js",
-  "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+  "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js",
+  "javascripts/kb.js",  # zoom immagini
 ]
 extra_css = ["stylesheets/extra.css"]
 
@@ -187,6 +188,8 @@ kb_private = ["00_Inbox", "Templates", "98_Project_Journal/Diritto"]
 [theme]
 name = "material"
 language = "it"
+logo = "assets/logo.svg"
+favicon = "assets/logo.svg"
 features = [
   "navigation.tabs",
   "navigation.sections",
@@ -210,12 +213,14 @@ edit = "lucide/pencil"
 # Selettore tema scuro / chiaro (icona in alto a destra)
 [[theme.palette]]
 scheme = "slate"
-primary = "indigo"
+primary = "custom"  # colori in docs/stylesheets/extra.css
+accent = "custom"
 toggle = { icon = "lucide/sun", name = "Passa al tema chiaro" }
 
 [[theme.palette]]
 scheme = "default"
-primary = "indigo"
+primary = "custom"
+accent = "custom"
 toggle = { icon = "lucide/moon", name = "Passa al tema scuro" }
 
 # ATTENZIONE: questa sezione SOSTITUISCE i default di Zensical, quindi qui c'è
@@ -230,6 +235,7 @@ footnotes = {}
 md_in_html = {}
 toc = { permalink = true }
 kb_wikilinks = {}  # [[Nota]] -> link (file kb_wikilinks.py nella root del repo)
+kb_pages = {}      # stato, tempo di lettura, data, backlink, home (kb_pages.py)
 
 [markdown_extensions.pymdownx]
 arithmatex = { generic = true }

@@ -22,6 +22,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # storia completa: serve per le date "Aggiornata il" delle note
 
       - name: Set up Python
         uses: actions/setup-python@v5

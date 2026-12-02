@@ -1,6 +1,537 @@
-/* Wikilink a note che non esistono ancora (vedi kb_wikilinks.py) */
+/* ==========================================================================
+   Engineering KB — tema personalizzato (sopra Zensical "modern")
+   Palette: viola → ciano. Modifica le variabili qui sotto per cambiare colori.
+   ========================================================================== */
+
+:root {
+  --kb-violet: #8b5cf6;
+  --kb-violet-dark: #6d28d9;
+  --kb-cyan: #06b6d4;
+  --kb-gradient: linear-gradient(135deg, var(--kb-violet) 0%, var(--kb-cyan) 100%);
+  --kb-radius: 14px;
+  --kb-shadow: 0 10px 30px -12px rgb(17 12 46 / 0.25);
+
+  /* colori del tema (primary = "custom", accent = "custom" in zensical.toml) */
+  --md-primary-fg-color: #7c3aed;
+  --md-primary-fg-color--light: #8b5cf6;
+  --md-primary-fg-color--dark: #5b21b6;
+  --md-primary-bg-color: #fff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #06b6d4;
+  --md-accent-fg-color--transparent: #06b6d41a;
+  --md-accent-bg-color: #fff;
+  --md-typeset-a-color: #7c3aed;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 255;
+  --md-typeset-a-color: #a78bfa;
+  --md-accent-fg-color: #22d3ee;
+  --kb-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.6);
+}
+
+/* --------------------------------------------------------------------------
+   Header semitrasparente e tab
+   -------------------------------------------------------------------------- */
+
+.md-header {
+  background-color: color-mix(in srgb, var(--md-default-bg-color) 78%, transparent);
+  color: var(--md-default-fg-color);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  box-shadow: 0 1px 0 var(--md-default-fg-color--lightest);
+}
+
+.md-header[data-md-state="shadow"],
+.md-header--shadow {
+  box-shadow: 0 1px 0 var(--md-default-fg-color--lightest), var(--kb-shadow);
+}
+
+.md-tabs {
+  background-color: transparent;
+  color: var(--md-default-fg-color);
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-tabs__link--active,
+.md-tabs__item--active .md-tabs__link {
+  color: var(--md-typeset-a-color);
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.6rem;
+  width: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Tipografia
+   -------------------------------------------------------------------------- */
+
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset h2 {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset h3 {
+  font-weight: 650;
+}
+
+.md-typeset a {
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset mark {
+  background: linear-gradient(transparent 55%, color-mix(in srgb, var(--kb-cyan) 35%, transparent) 55%);
+  color: inherit;
+}
+
+/* --------------------------------------------------------------------------
+   Immagini come figure + zoom (vedi javascripts/kb.js)
+   -------------------------------------------------------------------------- */
+
+.md-typeset p:has(> img:only-child) {
+  text-align: center;
+}
+
+.md-typeset p > img,
+.md-typeset figure img {
+  border-radius: 10px;
+  box-shadow: var(--kb-shadow);
+  background: #fff; /* le slide con sfondo trasparente restano leggibili in tema scuro */
+  cursor: zoom-in;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset p > img:hover {
+  transform: translateY(-2px);
+}
+
+.kb-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 3vmin;
+  background: rgb(8 6 20 / 0.82);
+  backdrop-filter: blur(6px);
+  cursor: zoom-out;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.kb-lightbox.is-open {
+  opacity: 1;
+}
+
+.kb-lightbox img {
+  max-width: 96vw;
+  max-height: 92vh;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 30px 80px rgb(0 0 0 / 0.5);
+}
+
+/* --------------------------------------------------------------------------
+   Tabelle e codice
+   -------------------------------------------------------------------------- */
+
+.md-typeset table:not([class]) {
+  border-radius: var(--kb-radius);
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  box-shadow: var(--kb-shadow);
+  font-size: 0.72rem;
+}
+
+.md-typeset table:not([class]) th {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 12%, transparent);
+  font-weight: 700;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--md-default-fg-color) 3%, transparent);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 8%, transparent);
+}
+
+.md-typeset pre > code {
+  border-radius: 12px;
+}
+
+.md-typeset .highlight {
+  border-radius: 12px;
+  box-shadow: var(--kb-shadow);
+}
+
+.md-typeset :not(pre) > code {
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
+}
+
+/* --------------------------------------------------------------------------
+   Admonition: aspetto generale + tipi personalizzati
+   -------------------------------------------------------------------------- */
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--kb-radius);
+  box-shadow: var(--kb-shadow);
+}
+
+:root {
+  --md-admonition-icon--theorem: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2"/></svg>');
+  --md-admonition-icon--proof: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/><path d="m9 11 3 3L22 4"/></svg>');
+  --md-admonition-icon--definition: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/><path d="m8 13 4-7 4 7M9.1 11h5.7"/></svg>');
+  --md-admonition-icon--exercise: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M13 21h8M15 5l4 4M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>');
+  --md-admonition-icon--intuition: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></svg>');
+}
+
+/* teorema / lemma / corollario — viola */
+.md-typeset .admonition:is(.theorem, .lemma, .corollary),
+.md-typeset details:is(.theorem, .lemma, .corollary) {
+  border-color: #8b5cf6;
+  background-color: #8b5cf61a;
+}
+.md-typeset :is(.theorem, .lemma, .corollary) > :is(.admonition-title, summary)::before {
+  background-color: #8b5cf6;
+  -webkit-mask-image: var(--md-admonition-icon--theorem);
+  mask-image: var(--md-admonition-icon--theorem);
+}
+.md-typeset :is(.theorem, .lemma, .corollary) > :is(.admonition-title, summary)::after {
+  color: #8b5cf6;
+}
+
+/* dimostrazione — grigio ardesia, con ∎ finale */
+.md-typeset .admonition:is(.proof, .demonstration),
+.md-typeset details:is(.proof, .demonstration) {
+  border-color: #64748b;
+  background-color: #64748b14;
+}
+.md-typeset :is(.proof, .demonstration) > :is(.admonition-title, summary)::before {
+  background-color: #64748b;
+  -webkit-mask-image: var(--md-admonition-icon--proof);
+  mask-image: var(--md-admonition-icon--proof);
+}
+.md-typeset .admonition:is(.proof, .demonstration) > :last-child::after {
+  content: " ∎";
+  float: right;
+  opacity: 0.7;
+}
+
+/* definizione — ciano */
+.md-typeset .admonition:is(.definition, .definizione),
+.md-typeset details:is(.definition, .definizione) {
+  border-color: #06b6d4;
+  background-color: #06b6d41a;
+}
+.md-typeset :is(.definition, .definizione) > :is(.admonition-title, summary)::before {
+  background-color: #06b6d4;
+  -webkit-mask-image: var(--md-admonition-icon--definition);
+  mask-image: var(--md-admonition-icon--definition);
+}
+
+/* esercizio — ambra */
+.md-typeset .admonition:is(.exercise, .esercizio),
+.md-typeset details:is(.exercise, .esercizio) {
+  border-color: #f59e0b;
+  background-color: #f59e0b1a;
+}
+.md-typeset :is(.exercise, .esercizio) > :is(.admonition-title, summary)::before {
+  background-color: #f59e0b;
+  -webkit-mask-image: var(--md-admonition-icon--exercise);
+  mask-image: var(--md-admonition-icon--exercise);
+}
+
+/* intuizione — rosa */
+.md-typeset .admonition:is(.intuition, .intuizione),
+.md-typeset details:is(.intuition, .intuizione) {
+  border-color: #ec4899;
+  background-color: #ec48991a;
+}
+.md-typeset :is(.intuition, .intuizione) > :is(.admonition-title, summary)::before {
+  background-color: #ec4899;
+  -webkit-mask-image: var(--md-admonition-icon--intuition);
+  mask-image: var(--md-admonition-icon--intuition);
+}
+
+/* --------------------------------------------------------------------------
+   Metadati della nota (stato, lettura, aggiornamento) — vedi kb_wikilinks.py
+   -------------------------------------------------------------------------- */
+
+.md-typeset .kb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  margin: -0.6rem 0 1.6rem;
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .kb-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+
+.md-typeset .kb-status {
+  padding: 0.15em 0.7em;
+  border-radius: 999px;
+  font-weight: 600;
+  border: 1px solid currentColor;
+}
+
+.md-typeset .kb-status--seed { color: #a3a34a; background: #a3a34a14; }
+.md-typeset .kb-status--growing { color: #22a06b; background: #22a06b14; }
+.md-typeset .kb-status--evergreen { color: #0e9f6e; background: #0e9f6e1f; }
+.md-typeset .kb-status--active { color: var(--kb-violet); background: #8b5cf61a; }
+
+/* --------------------------------------------------------------------------
+   Backlink in fondo alla nota
+   -------------------------------------------------------------------------- */
+
+.md-typeset .kb-backlinks {
+  margin-top: 3rem;
+  padding: 1rem 1.2rem 0.6rem;
+  border-radius: var(--kb-radius);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background:
+    linear-gradient(var(--md-default-bg-color), var(--md-default-bg-color)) padding-box,
+    linear-gradient(135deg, #8b5cf655, #06b6d455) border-box;
+  border-color: transparent;
+}
+
+.md-typeset .kb-backlinks__title {
+  margin: 0 0 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .kb-backlinks ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .kb-backlinks li {
+  margin: 0;
+}
+
+.md-typeset .kb-backlinks a {
+  display: inline-block;
+  padding: 0.3em 0.8em;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  text-decoration: none;
+  background: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.md-typeset .kb-backlinks a:hover {
+  background: color-mix(in srgb, var(--md-primary-fg-color) 22%, transparent);
+  transform: translateY(-1px);
+}
+
+/* --------------------------------------------------------------------------
+   Wikilink
+   -------------------------------------------------------------------------- */
+
 .md-typeset .wikilink-missing {
   color: var(--md-default-fg-color--light);
   border-bottom: 1px dashed currentColor;
   cursor: help;
+}
+
+/* --------------------------------------------------------------------------
+   Home: hero, statistiche, schede, note recenti
+   -------------------------------------------------------------------------- */
+
+.md-typeset .kb-hero {
+  position: relative;
+  margin: 0.5rem 0 2.5rem;
+  padding: 3rem 2rem 2.6rem;
+  border-radius: 24px;
+  text-align: center;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(60% 80% at 15% 10%, #8b5cf640 0%, transparent 60%),
+    radial-gradient(60% 80% at 85% 90%, #06b6d440 0%, transparent 60%),
+    color-mix(in srgb, var(--md-default-fg-color) 3%, transparent);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .kb-hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+  line-height: 1.1;
+  background: var(--kb-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.md-typeset .kb-hero h1 .headerlink {
+  display: none;
+}
+
+.md-typeset .kb-hero p {
+  max-width: 38rem;
+  margin: 0 auto 1rem;
+  font-size: 0.9rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .kb-hero .kb-stats {
+  display: inline-flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 0.4rem 0 1.4rem;
+}
+
+.md-typeset .kb-hero .kb-stats span {
+  padding: 0.3em 0.9em;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--md-default-bg-color) 70%, transparent);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .md-button {
+  border-radius: 999px;
+  padding: 0.55em 1.6em;
+  margin: 0.2rem 0.3rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .md-button:not(.md-button--primary) {
+  color: var(--md-default-fg-color);
+  background: color-mix(in srgb, var(--md-default-bg-color) 60%, transparent);
+  border: 1px solid var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .md-button:not(.md-button--primary):hover {
+  border-color: var(--kb-cyan);
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .md-button--primary {
+  border: none;
+  background: var(--kb-gradient);
+  color: #fff;
+  box-shadow: 0 8px 24px -8px #7c3aed99;
+}
+
+.md-typeset .md-button:hover {
+  transform: translateY(-2px);
+}
+
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  border-radius: var(--kb-radius);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  background: color-mix(in srgb, var(--md-default-fg-color) 2%, transparent);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--kb-violet) 55%, transparent);
+  box-shadow: var(--kb-shadow);
+}
+
+.md-typeset .grid.cards h3 {
+  margin-top: 0.2rem;
+  border: none;
+}
+
+.md-typeset .grid.cards hr {
+  margin: 0.6rem 0;
+  border-color: var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .kb-recent ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.6rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.md-typeset .kb-recent li {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  font-size: 0.72rem;
+  transition: border-color 0.15s ease;
+}
+
+.md-typeset .kb-recent li:hover {
+  border-color: color-mix(in srgb, var(--kb-cyan) 60%, transparent);
+}
+
+.md-typeset .kb-recent li a {
+  display: block;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.md-typeset .kb-recent li small {
+  color: var(--md-default-fg-color--light);
+}
+
+/* --------------------------------------------------------------------------
+   Mermaid con i colori del tema
+   -------------------------------------------------------------------------- */
+
+:root {
+  --md-mermaid-node-bg-color: #8b5cf61f;
+  --md-mermaid-node-fg-color: var(--md-default-fg-color);
+  --md-mermaid-edge-color: #06b6d4;
+  --md-mermaid-label-bg-color: var(--md-default-bg-color);
+  --md-mermaid-label-fg-color: var(--md-default-fg-color);
+}
+
+/* --------------------------------------------------------------------------
+   Varie
+   -------------------------------------------------------------------------- */
+
+::selection {
+  background: #8b5cf64d;
+}
+
+.md-typeset hr {
+  border-color: var(--md-default-fg-color--lightest);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
 }

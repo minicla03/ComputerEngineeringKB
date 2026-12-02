@@ -7,14 +7,20 @@ hide:
   - toc
 ---
 
-# 🌐 Engineering KB: Master MOC
+<div class="kb-hero" markdown>
 
-> Stato: #active
-> "L'organizzazione della conoscenza è l'inizio della saggezza ingegneristica."
+# Engineering Knowledge Base
 
-Benvenuto nel punto di ingresso centrale del tuo secondo cervello tecnico. Questa mappa collega tutte le macro-aree della tua conoscenza.
+Il mio secondo cervello tecnico: appunti di teoria, linguaggi, framework, software engineering e intelligenza artificiale, collegati tra loro come una rete.
 
-## 🏗️ Aree Principali
+<div class="kb-stats"><!-- kb:stats --></div>
+
+[Esplora le aree](#aree-principali){ .md-button .md-button--primary }
+[Ultime note](#ultime-note){ .md-button }
+
+</div>
+
+## 🏗️ Aree principali { #aree-principali }
 
 <div class="grid cards" markdown>
 
@@ -68,6 +74,14 @@ Benvenuto nel punto di ingresso centrale del tuo secondo cervello tecnico. Quest
 
 </div>
 
-## 📝 Operatività Quotidiana
+## 🕒 Ultime note { #ultime-note }
+
+<div class="kb-recent" markdown>
+
+<!-- kb:recent -->
+
+</div>
+
+## 📝 Operatività quotidiana
 
 - **[[2026_Learning_Log|Learning Log 2026]]**: log delle decisioni tecniche e dei progetti.
