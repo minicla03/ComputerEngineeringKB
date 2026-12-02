@@ -2,7 +2,7 @@
 
 Parent: [[7_Graph_Databases]]
 
-![alt text](image-10.png)
+![Neo4j](image-10.png)
 
 Neo4j è un property graph db open-source, progettato per gestire e analizzare grandi quantità di dati interconnessi utilizzando un modello di dati a grafo, in cui i dati sono rappresentati come nodi, relazioni e proprietà.
 
@@ -25,7 +25,7 @@ Neo4j utilizza il modello del grafo a proprietà etichettate:
 - **properties**: Coppie chiave-valore associate sia ai nodi che alle relazioni (es. nome, età, data d'inizio).
 - **labels**: Definiscono il tipo o la categoria di un nodo.
 
-![alt text](image-7.png)
+![Neo4j](image-7.png)
 
 Neo4j supporta un linguaggio dichiarativo di query chiamato **Cypher**, che è progettato specificamente per lavorare con i grafi e consente agli sviluppatori di esprimere query in modo intuitivo e leggibile.
 

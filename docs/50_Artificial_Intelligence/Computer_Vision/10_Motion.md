@@ -16,13 +16,13 @@ There are different types of motion:
 The motion of camera can be kwown if we kwow what is the acquisition system and its configuration. The classical configuration is havig the **camera fixed**, so the motion detected in the frame belong to an object or target. **Cameras with Constrained Motion** consist of heving the camera always fixed but can zoom in and out, rotating, or tilting. The camera is moving, so the background is moving in the video feed. However, because the motion is constrained by known mechanical inputs (the system knows exactly how many degrees it panned left), the algorithm can mathematically reverse that specific movement to stabilize the background and isolate the moving object.
 In same case we have not constrained motion of camere, so the camera can move freely, and the motion of the camera is not known. In this case, we need to estimate the motion of the camera and then use that information to stabilize the background and isolate the moving object; oe another configuration can be with **onstrais but unknown egocentric motion** where the camera is fixed but the motion of the camera is not known, this can happen when we have a camera that is mounted on a moving object, like a car, and we want to estimate the motion of the camera to stabilize the background and isolate the moving object. In this case, we need to estimate the motion of the camera and then use that information to stabilize the background and isolate the moving object.
 
-![alt text](image-64.png){height="50%"}
+![Motion](image-64.png){height="50%"}
 
 !!!note Definition
     **Motion** is the movement in the real world that is inferred from the change of pixels between frames. It is not a physical quantity that can be measured, but it is a concept that we use to describe the change of pixels over time.
 
     **Motion field** is the projection of 3D point in 2D planes, it is a vector field that represents the motion of points in the scene. It is a 2D vector field that represents the motion of points in the scene.
-    ![alt text](image-65.png){height="50%", width="70%"}
+    ![Motion](image-65.png){height="50%", width="70%"}
 
 The motion can be represented as a **vector field**, where each vector represents the motion of a point in the scene. The motion field is the projection of 3D point in 2D planes, it is a vector field that represents the motion of points in the scene. Ideal for sparse optical flow (tracking specific corners or edges). Plotting vectors for every single pixel results in unreadable visual clutter.
 Instead, for dense optical flow, we can use a **color coding scheme** to represent the motion vectors. For example, we can use the hue to represent the direction of the motion and the saturation to represent the magnitude of the motion.
@@ -31,7 +31,7 @@ Instead, for dense optical flow, we can use a **color coding scheme** to represe
 
 A 3D poin following a trajectory in the real world $P(t) = (X(t), Y(t), Z(t))$ moving with a £D velocity $\dot{P}(t) = (\dot{X}(t), \dot{Y}(t), \dot{Z}(t))$. The projection of the 3D point in the 2D plane is given by the function $p(t) = (x(t), y(t))$, with its velocity $\dot{p}(t) = (\dot{x}(t), \dot{y}(t))$. 
 
-![alt text](image-66.png)
+![Motion field derivation](image-66.png)
 
 Using perspective relation:
 
@@ -60,7 +60,7 @@ Because $V_z$ (forward speed) is the dominant force, all the 2D motion vectors $
 
 If $V_z \neq 0$, the camera is moving forward or backward through space together with the object, and the motion vectors will radiate outward from (or converge inward toward) a single mathematical point, $\mathbf{v}_0$. This point is called the **Focus of Expansion (FOE)**.
 
-![alt text](image-67.png)
+![Motion field derivation](image-67.png)
 
 Instead if $V_z = 0$, camera moves purely laterally (left/right, up/down) without moving forward or backward into the scene.  If we set $V_z = 0$ in the  equation, the $- V_z\mathbf{p}$ term disappears entirely, leaving us with:
 
@@ -115,7 +115,7 @@ There are two fundamental families of algorithms used to calculate Optical Flow 
 3. **Alignment**: Flow map should be well aligned with object boundaries.
 4. **Stability**: It should be temporally stable over frame sequences.
 
-![alt text](image-68.png){height="50%"}
+![Optical Flow](image-68.png){height="50%"}
 
 !!!tip When Optical Flow and Motion Flow Are Not the Same
 
@@ -133,7 +133,7 @@ There are two fundamental families of algorithms used to calculate Optical Flow 
 
 The flow field in optical flow predicts shifts in pixel locations.
 
-![alt text](image-69.png){height="50%"}
+![Mathematical Formulation of Optical Flow](image-69.png){height="50%"}
 
 The basic assumption is that the pixel intensity does not change as it moves through space and time:
 
@@ -155,7 +155,7 @@ $$\frac{\partial I}{\partial x}u + \frac{\partial I}{\partial y}v + \frac{\parti
 
 The problem is having one equation with two unknowns, so we need to make some assumptions to solve it. If we know the shapes of the objects in the scene, we can use this to assume how it move. This is known as the **aperture problem**.
 
-![alt text](image-70.png){height="50%"}
+![Mathematical Formulation of Optical Flow](image-70.png){height="50%"}
 
 Rewriting Horn and Schunck OFE:
 
@@ -197,7 +197,7 @@ Assume having 5 $\times$ 5 image patch, we have 25 pixels, and for each pixel we
 1. The temporal gradient can be computed with the backward derivative
 2. The spatial gradient can be computed with Sobel
 
-![alt text](image-71.png){height="50%"}
+![Lucas-Kanade](image-71.png){height="50%"}
 
 The $\mathbf{A}$ matrix contains is not square so there is no perfect $\mathbf{v}$ to solve all equation. The solution is to find the $\mathbf{v}$ that minimizes the error, this is done with the least squares method. We multiply both sides by the transpose of the gradient matrix ($A^T$):$$A^T A \mathbf{v} = A^T \mathbf{b}$$This successfully converts the rectangular matrix $A$ into a square, $2 \times 2$ invertible matrix $A^T A$. We can now isolate the velocity vector $\mathbf{v}$:$$\mathbf{v} = (A^T A)^{-1} A^T \mathbf{b}$$
 
@@ -237,7 +237,7 @@ v^{k+1} = \bar{v}^k - \frac{I_y(I_x \bar{u}^k + I_y \bar{v}^k + I_t)}{\alpha^2 +
 
 The algorithm iteratively updates every pixel's vector using the average of its neighbors until the entire field converges into a smooth map. It forces the computer to guess the interior motion, resulting in a 100% **Dense** flow field.
 
-![alt text](image-72.png){height="50%"}
+![Horn-Schunck](image-72.png){height="50%"}
 
 #### Farneback
 
@@ -255,7 +255,7 @@ One of the most popular architectures for dense optical flow estimation is the *
 
 The first variant, **FlowNet Simple**, adopts an **early fusion strategy**. The two input images are concatenated along the channel dimension, forming a tensor of shape $(6, H, W)$, which is directly fed into the encoder. Consequently, the network learns both feature extraction and motion matching jointly from the very first convolutional layer.
 
-![alt text](image-73.png){height="50%"}
+![Dense optical flow DL methods](image-73.png){height="50%"}
 
 By stacking raw pixels at the very beginning, the network has no hardcoded concept of two separate frames. It is a generic architecture where the network must implicitly deduce the concept of spatial matching.
 
@@ -271,7 +271,7 @@ $x_1, x_2$ are the centers of the compared patches;
 $o$ denotes the offset within the patch;
 $\langle \cdot,\cdot \rangle$ represents the dot product between feature vectors.
 
-![alt text](image-74.png){height="50%"}
+![Dense optical flow DL methods](image-74.png){height="50%"}
 
 To be specific, for each location f1, the authors limit the range of f2 by computing correlations in a neighborhood of size $D = 2d+1$, and d is a given maximum displacement. The size of an output is $(w \times h \times D^2)$. Afterwards, the authors concatenate the feature map, which is extracted from f1 using convolution layer, with the output.
 
@@ -279,7 +279,7 @@ By delaying the fusion until after feature extraction, the network first focuses
 
 However, after a series of convolution layers and pooling layers, resolution has been reduced. Thus, the authors refine the coarse pooled representation by ‘upconvolution’ layers, consisting of unpooling and upconvolution. After upconvolutioning the feature maps, the authors concatenate it with corresponding feature maps and an upsampled coarse flow prediction.
 
-![alt text](image-81.png){height="50%"}
+![Dense optical flow DL methods](image-81.png){height="50%"}
 
 The loss function of FlowNet is designed to handle the multi-scale nature of the network's refinement phase. Since the model predicts flow at several resolutions during upsampling, it doesn't just calculate loss at the final output but aggregates errors across different layers.
 The loss for each scale is the **Average Endpoint Error (EPE)**. It represents the Euclidean distance between the predicted flow vector $\mathbf{w}_{pred} = (u, v)$ and the ground truth vector $\mathbf{w}_{gt} = (u^*, v^*)$, averaged over all pixels $N$:

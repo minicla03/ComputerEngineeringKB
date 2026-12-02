@@ -15,10 +15,10 @@ def run_git_command(command):
 def sync_kb():
     print("🔄 Avvio sincronizzazione Knowledge Base...")
 
-    # 1. Git Add
-    run_git_command(["git", "add", "."])
-
+    # 1. Statistiche nel README, poi Git Add (così entrano nel commit).
+    #    Al commit l'hook pre-commit comprime le immagini, aggiorna il menu e controlla le note.
     update_readme_stats()
+    run_git_command(["git", "add", "."])
 
     # 2. Git Commit
     # Se l'utente passa un messaggio come argomento, lo usa; altrimenti usa un timestamp.

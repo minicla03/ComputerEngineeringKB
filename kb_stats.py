@@ -1,38 +1,47 @@
+"""Aggiorna la tabella delle statistiche nel README (tra i marcatori STATS)."""
+
 import os
 import re
+from pathlib import Path
 
-def update_readme_stats():
-    # 1. Analisi delle cartelle
-    categories = [d for d in os.listdir('.') if os.path.isdir(d) and d[0].isdigit()]
-    categories.sort()
+ROOT = Path(__file__).resolve().parent
+DOCS = ROOT / "docs"
+README = ROOT / "README.md"
+START, END = "<!-- STATS:START -->", "<!-- STATS:END -->"
 
-    stats_table = "| Categoria | Note | Stato |\n| :--- | :--- | :--- |\n"
-    total_notes = 0
 
+def count_notes(folder: Path) -> int:
+    """Note .md nella cartella e nelle sottocartelle, MOC esclusi."""
+    return sum(
+        1
+        for _, _, files in os.walk(folder)
+        for f in files
+        if f.endswith(".md") and "moc" not in f.lower()
+    )
+
+
+def update_readme_stats() -> None:
+    categories = sorted(d for d in DOCS.iterdir() if d.is_dir() and d.name[0].isdigit())
+
+    rows = ["| Categoria | Note | Stato |", "| :--- | ---: | :---: |"]
+    total = 0
     for cat in categories:
-        # Conta i file .md escludendo i MOC e gli asset
-        count = len([f for f in os.listdir(cat) if f.endswith('.md') and not f.endswith('_MOC.md')])
-        total_notes += count
-        
-        # Indicatore visivo di "densità" della conoscenza
-        progress = "🟢" if count > 10 else "🟡" if count > 0 else "⚪"
-        stats_table += f"| {cat.replace('_', ' ')} | {count} | {progress} |\n"
+        n = count_notes(cat)
+        total += n
+        progress = "🟢" if n > 10 else "🟡" if n > 0 else "⚪"
+        rows.append(f"| {cat.name.replace('_', ' ')} | {n} | {progress} |")
+    rows.append(f"| **TOTALE** | **{total}** | 🚀 |")
+    table = "\n".join(rows)
 
-    stats_table += f"| **TOTALE** | **{total_notes}** | 🚀 |\n"
+    content = README.read_text(encoding="utf-8")
+    block = f"{START}\n{table}\n{END}"
+    if START in content and END in content:
+        content = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: block, content, flags=re.S)
+    else:
+        content = content.rstrip() + "\n\n" + block + "\n"
+    README.write_text(content, encoding="utf-8")
+    print(f"📊 Statistiche aggiornate: {total} note totali.")
 
-    # 2. Aggiornamento del file README.md
-    with open("README.md", "r", encoding="utf-8") as f:
-        content = f.read()
-
-    # Sostituzione del contenuto tra i tag
-    pattern = r".*?"
-    replacement = f"\n\n{stats_table}\n"
-    new_content = re.sub(pattern, replacement, content, flags=re.DOTALL)
-
-    with open("README.md", "w", encoding="utf-8") as f:
-        f.write(new_content)
-    
-    print(f"📊 Statistiche aggiornate: {total_notes} note totali.")
 
 if __name__ == "__main__":
     update_readme_stats()

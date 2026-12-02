@@ -1,5 +1,8 @@
 site_name = "Computer Engineering KB"
 site_url = "https://minicla03.github.io/ComputerEngineeringKB/"
+repo_url = "https://github.com/minicla03/ComputerEngineeringKB"
+repo_name = "minicla03/ComputerEngineeringKB"
+edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
 
@@ -10,45 +13,210 @@ extra_javascript = [
 ]
 extra_css = ["stylesheets/extra.css"]
 
-#nav = [
-#    { "Home" = "index.md" },
-#    { "Inbox" = "00_Inbox/README.md" },
-#    { "Theory" = [
-#        { "Algorithms" = "10_Theory/Algorithms/Complexity_Basics.md" },
-#        { "Data Structures" = "10_Theory/Data_Structures/Trees_and_Graphs.md" },
-#        { "Networks" = "10_Theory/Reti/Reti_MOC.md" },
-#        { "Security" = "10_Theory/Sicurezza/Sicurezza_MOC.md" }
-#    ]},
-#    { "Languages" = [
-#        { "Java" = "20_Languages/Java/Java_MOC.md" },
-#        { "Python" = "20_Languages/Python/Python_MOC.md" }
-#    ]},
-#    { "Frameworks & Tools" = [
-#        { "Android" = "30_Frameworks_Tools/Android/0_Android_MOC.md" },
-#        { "Building Tools" = "30_Frameworks_Tools/Building_Tools/Building_Tools_MOC.md" },
-#        { "Spring" = "30_Frameworks_Tools/Spring/Spring_MOC.md" }
-#    ]},
-#    { "Software Engineering" = [
-#        { "Software Design" = "40_Software_Engineering/Software_Design/Software_Design_MOC.md" },
-#        { "Versioning" = "40_Software_Engineering/Versioning/Versioning_MOC.md" }
-#    ]},
-#    { "Artificial Intelligence" = [
-#        { "Agentic AI" = "50_Artificial_Intelligence/Agentic_AI/0_Agentic_AI_MOC.md" },
-#        { "Computer Vision" = "50_Artificial_Intelligence/Computer_Vision/0-Computer_Vision_MOC.md" },
-#        { "Deep Learning" = "50_Artificial_Intelligence/Deep_Learning/Deep_Learning_MOC.md" },
-#        { "Graph Analytics" = "50_Artificial_Intelligence/Graph_Analytics/0_Graph_Analytics_MOC.md" },
-#        { "Machine Learning" = "50_Artificial_Intelligence/Machine_Learning/Machine_Learning_MOC.md" }
-#    ]},
-#    { "Journal" = "98_Project_Journal/2026_Learning_Log.md" }
-#]
+# Il menu qui sotto è GENERATO da `python kb_site.py nav`: non modificarlo a mano.
+# Ordine: numerico sui prefissi dei file (2_ prima di 10_), MOC per primo.
+# Titoli: `title:` nel front matter, altrimenti il primo titolo "# ...".
+# --- nav:start ---
+nav = [
+  { "Home" = "index.md" },
+  { "Theory" = [
+    { "Theory MOC" = "10_Theory/Theory_MOC.md" },
+    { "Algorithms" = [
+      { "Complexity Basics" = "10_Theory/Algorithms/Complexity_Basics.md" },
+    ]},
+    { "Data Structures" = [
+      { "Trees and Graphs" = "10_Theory/Data_Structures/Trees_and_Graphs.md" },
+    ]},
+    { "Reti" = [
+      { "🗺️ Reti (MOC)" = "10_Theory/Reti/Reti_MOC.md" },
+    ]},
+    { "Sicurezza" = [
+      { "🗺️ Sicurezza (MOC)" = "10_Theory/Sicurezza/Sicurezza_MOC.md" },
+    ]},
+  ]},
+  { "Languages" = [
+    { "Languages MOC" = "20_Languages/Languages_MOC.md" },
+    { "Java" = [
+      { "🗺️ Java (MOC)" = "20_Languages/Java/Java_MOC.md" },
+    ]},
+    { "Python" = [
+      { "Python MOC" = "20_Languages/Python/Python_MOC.md" },
+    ]},
+  ]},
+  { "Frameworks Tools" = [
+    { "Frameworks Tools MOC" = "30_Frameworks_Tools/Frameworks_Tools_MOC.md" },
+    { "Android" = [
+      { "Android MOC" = "30_Frameworks_Tools/Android/0_Android_MOC.md" },
+      { "Android" = "30_Frameworks_Tools/Android/1_Android_OS.md" },
+      { "Compilazione app Android" = "30_Frameworks_Tools/Android/2_Compilazione_app.md" },
+      { "Activity" = "30_Frameworks_Tools/Android/3_Activity_e_Fragment.md" },
+      { "SERVICE" = "30_Frameworks_Tools/Android/4_Service.md" },
+      { "Broadcast Receiver" = "30_Frameworks_Tools/Android/5_Broadcast_Receiver.md" },
+      { "CONTENET PROVIDER" = "30_Frameworks_Tools/Android/6_Content_Provider.md" },
+      { "INTENT" = "30_Frameworks_Tools/Android/7_Intent.md" },
+      { "NOTIFICHE" = "30_Frameworks_Tools/Android/8_Notifiche.md" },
+      { "Setting" = "30_Frameworks_Tools/Android/9_Setting.md" },
+      { "INTERFACCIA UTENTE" = "30_Frameworks_Tools/Android/10_Gestione_UI_Android.md" },
+      { "Layout" = "30_Frameworks_Tools/Android/11_Layout.md" },
+      { "Modelli navigazionali" = "30_Frameworks_Tools/Android/12_Modelli_navigazionali.md" },
+      { "COMPUTAZIONE PERVASIVA" = "30_Frameworks_Tools/Android/Android.md" },
+      { "UI Testing (Espresso)" = "30_Frameworks_Tools/Android/UI_Testing_Espresso.md" },
+      { "Unit Testing (JUnit)" = "30_Frameworks_Tools/Android/Unit_Testing_JUnit.md" },
+    ]},
+    { "Building Tools" = [
+      { "🗺️ Building Tools (MOC)" = "30_Frameworks_Tools/Building_Tools/Building_Tools_MOC.md" },
+      { "Gradle" = "30_Frameworks_Tools/Building_Tools/Gradle.md" },
+      { "Maven" = "30_Frameworks_Tools/Building_Tools/Maven.md" },
+    ]},
+    { "Spring" = [
+      { "🗺️ Spring (MOC)" = "30_Frameworks_Tools/Spring/Spring_MOC.md" },
+    ]},
+  ]},
+  { "Software Engineering" = [
+    { "Software Engineering MOC" = "40_Software_Engineering/Software_Engineering_MOC.md" },
+    { "DevOps" = [
+      { "🗺️ DevOps (MOC)" = "40_Software_Engineering/DevOps/DevOps_MOC.md" },
+    ]},
+    { "Software Design" = [
+      { "🗺️ Software Design (MOC)" = "40_Software_Engineering/Software_Design/Software_Design_MOC.md" },
+      { "Architecture Overview" = "40_Software_Engineering/Software_Design/Architecture_Overview.md" },
+      { "Software Design Note" = "40_Software_Engineering/Software_Design/Software_Design_Note.md" },
+      { "SOLID Principles" = "40_Software_Engineering/Software_Design/SOLID_Principles.md" },
+    ]},
+    { "Versioning" = [
+      { "🗺️ Versioning (MOC)" = "40_Software_Engineering/Versioning/Versioning_MOC.md" },
+      { "DVC" = "40_Software_Engineering/Versioning/DVC.md" },
+      { "Git" = "40_Software_Engineering/Versioning/Git.md" },
+      { "SOFTWARE VERSIONING" = "40_Software_Engineering/Versioning/Software_Versioning.md" },
+    ]},
+  ]},
+  { "Artificial Intelligence" = [
+    { "Artificial Intelligence MOC" = "50_Artificial_Intelligence/Artificial_Intelligence_MOC.md" },
+    { "Agentic AI" = [
+      { "🤖 AI Agents & Agentic Workflows (MOC)" = "50_Artificial_Intelligence/Agentic_AI/0_Agentic_AI_MOC.md" },
+      { "Agente" = "50_Artificial_Intelligence/Agentic_AI/1_Agente.md" },
+      { "Reasoning" = "50_Artificial_Intelligence/Agentic_AI/2_Reasoning.md" },
+      { "Chain of Thought (CoT) Prompting" = "50_Artificial_Intelligence/Agentic_AI/2_1_CoT.md" },
+      { "ReAct: Reason & Act" = "50_Artificial_Intelligence/Agentic_AI/2_2_ReAct.md" },
+      { "Reflection" = "50_Artificial_Intelligence/Agentic_AI/2_3_Reflection.md" },
+      { "MCP" = "50_Artificial_Intelligence/Agentic_AI/3_MCP.md" },
+    ]},
+    { "Computer Vision" = [
+      { "🗺️ Computer Vision (MOC)" = "50_Artificial_Intelligence/Computer_Vision/0-Computer_Vision_MOC.md" },
+      { "Image" = "50_Artificial_Intelligence/Computer_Vision/1-Image.md" },
+      { "Image Processing" = "50_Artificial_Intelligence/Computer_Vision/2-Image_Processing.md" },
+      { "Noise and Filtering" = "50_Artificial_Intelligence/Computer_Vision/3-Noise_and_Filtering.md" },
+      { "Edge Detection" = "50_Artificial_Intelligence/Computer_Vision/3-1_Edge_Detection.md" },
+      { "Convolutional arithmetic" = "50_Artificial_Intelligence/Computer_Vision/3-2_Convolutional_Arithmetics.md" },
+      { "Convolutional Neural Networks (CNN)" = "50_Artificial_Intelligence/Computer_Vision/4_CNN.md" },
+      { "Visual feature" = "50_Artificial_Intelligence/Computer_Vision/5_Visual_feature_extraction.md" },
+      { "Type of Visual Features" = "50_Artificial_Intelligence/Computer_Vision/5_1_Type_of_features.md" },
+      { "Attention Mechanism" = "50_Artificial_Intelligence/Computer_Vision/6_Attention_Mechanism.md" },
+      { "Vision Transformer (ViT)" = "50_Artificial_Intelligence/Computer_Vision/7_ViT.md" },
+      { "Recognition tasks" = "50_Artificial_Intelligence/Computer_Vision/8_Recognition_tasks.md" },
+      { "3D Geometry" = "50_Artificial_Intelligence/Computer_Vision/9_3D_Geometry.md" },
+      { "Camera model" = "50_Artificial_Intelligence/Computer_Vision/9_1_Camera_model.md" },
+      { "Motion" = "50_Artificial_Intelligence/Computer_Vision/10_Motion.md" },
+      { "Video Understanding" = "50_Artificial_Intelligence/Computer_Vision/10_1_Video_Understanding.md" },
+      { "Unified Language-Vision Models" = "50_Artificial_Intelligence/Computer_Vision/11_Unified_Language_Vision_Models.md" },
+      { "Generative Models" = "50_Artificial_Intelligence/Computer_Vision/12_Generative_Models.md" },
+      { "Tracking" = "50_Artificial_Intelligence/Computer_Vision/13_Tracking.md" },
+      { "Face Recognition" = "50_Artificial_Intelligence/Computer_Vision/14_Face_Recognition.md" },
+    ]},
+    { "Deep Learning" = [
+      { "🗺️ Deep Learning (MOC)" = "50_Artificial_Intelligence/Deep_Learning/Deep_Learning_MOC.md" },
+    ]},
+    { "Graph Analytics" = [
+      { "🗺️ Graph Analytics (MOC)" = "50_Artificial_Intelligence/Graph_Analytics/0_Graph_Analytics_MOC.md" },
+      { "Graph Analytics Intro" = "50_Artificial_Intelligence/Graph_Analytics/1_Graph_Analytics_Intro.md" },
+      { "Graph Theory" = "50_Artificial_Intelligence/Graph_Analytics/2_Graph_Theory.md" },
+      { "Graph Storage" = "50_Artificial_Intelligence/Graph_Analytics/3_Graph_Storage.md" },
+      { "Graph Navigation" = "50_Artificial_Intelligence/Graph_Analytics/4_Graph_Traversal.md" },
+      { "Shortest Paths" = "50_Artificial_Intelligence/Graph_Analytics/4_1_Shortest_Path.md" },
+      { "Shortest Path Algorithms" = "50_Artificial_Intelligence/Graph_Analytics/4_2_SP_Algorithms.md" },
+      { "Graph Connettivity" = "50_Artificial_Intelligence/Graph_Analytics/5_Graph_Connettivity.md" },
+      { "Clustering" = "50_Artificial_Intelligence/Graph_Analytics/5_1_Clustering.md" },
+      { "Centrality Measures" = "50_Artificial_Intelligence/Graph_Analytics/6_Centrality_Measures.md" },
+      { "Markov Chains e Random Walks" = "50_Artificial_Intelligence/Graph_Analytics/6_1_Markov_and_Random_Walks.md" },
+      { "Link analysis algorithm" = "50_Artificial_Intelligence/Graph_Analytics/6_2_PageRank_and_HITS.md" },
+      { "Citation Networks" = "50_Artificial_Intelligence/Graph_Analytics/6_3_Citation_Networks.md" },
+      { "Graph Databases" = "50_Artificial_Intelligence/Graph_Analytics/7_Graph_Databases.md" },
+      { "GraphDB Modelling" = "50_Artificial_Intelligence/Graph_Analytics/7_1_GraphDB_Modelling.md" },
+      { "Neo4j" = "50_Artificial_Intelligence/Graph_Analytics/7_2_Neo4j.md" },
+      { "Cypher" = "50_Artificial_Intelligence/Graph_Analytics/7_2_1_Cypher.md" },
+      { "Graph Machine Learning" = "50_Artificial_Intelligence/Graph_Analytics/8_Graph_ml.md" },
+      { "Graph Analytics: Approccio Operativo" = "50_Artificial_Intelligence/Graph_Analytics/8_1_Operative_approach.md" },
+      { "Recommendation System" = "50_Artificial_Intelligence/Graph_Analytics/9_Recomendation_system.md" },
+      { "CBRS - Content-Based Recommender System: Codice" = "50_Artificial_Intelligence/Graph_Analytics/9_1_CBRS_code.md" },
+      { "Collaborative Filtering (CF) --- Codice di Esempio" = "50_Artificial_Intelligence/Graph_Analytics/9_2_CF_code.md" },
+      { "Fraud Detection" = "50_Artificial_Intelligence/Graph_Analytics/10_Fraud_Detection.md" },
+      { "Identificazione del punto di partenza della frode" = "50_Artificial_Intelligence/Graph_Analytics/10_1_Fraud_Detection_code.md" },
+      { "Mobility Networks" = "50_Artificial_Intelligence/Graph_Analytics/11_Mobility_Networks.md" },
+      { "NLP Graph" = "50_Artificial_Intelligence/Graph_Analytics/12_NLP_Graph.md" },
+      { "Reti Bayesiane" = "50_Artificial_Intelligence/Graph_Analytics/BHO_reti_baysiane.md" },
+      { "Stati Nazionali" = "50_Artificial_Intelligence/Graph_Analytics/es.md" },
+      { "es1" = "50_Artificial_Intelligence/Graph_Analytics/es1.md" },
+      { "Trees and Forests" = "50_Artificial_Intelligence/Graph_Analytics/tree.md" },
+    ]},
+    { "Machine Learning" = [
+      { "🗺️ Machine Learning (MOC)" = "50_Artificial_Intelligence/Machine_Learning/Machine_Learning_MOC.md" },
+    ]},
+  ]},
+  { "AIBio" = [
+    { "Self Supervised Learning" = "60_AIBio/1_Self_supervised_learning.md" },
+    { "Multi instance Learning" = "60_AIBio/2_MiL.md" },
+    { "UNI" = "60_AIBio/3_UNI.md" },
+    { "Visual-Language models" = "60_AIBio/4_CONCH.md" },
+    { "Molecular Biology and Bioinformatics" = "60_AIBio/5_Molecular_biology_and_biolinformatics.md" },
+    { "Molecular data" = "60_AIBio/5.1_Molecular_data.md" },
+    { "Graph Neural Networks" = "60_AIBio/6_GNN.md" },
+    { "Slide-level Foundation Model" = "60_AIBio/7_Slide-level_Foundation_Model.md" },
+    { "Multimodal Learning" = "60_AIBio/8_Multimodal_learning.md" },
+  ]},
+  { "Project Journal" = [
+    { "2026 Learning Log" = "98_Project_Journal/2026_Learning_Log.md" },
+  ]},
+]
+# --- nav:end ---
+
+[extra]
+# Cartelle (relative a docs/) che NON vengono pubblicate sul sito.
+# La CI le elimina prima della build; in locale `zensical serve` le mostra.
+kb_private = ["00_Inbox", "Templates", "98_Project_Journal/Diritto"]
 
 [theme]
 name = "material"
-features = ["navigation.tabs", "content.code.copy"]
+language = "it"
+features = [
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.top",
+  "navigation.footer",
+  "toc.follow",
+  "search.suggest",
+  "search.highlight",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+]
 
-[theme.palette]
+[theme.icon]
+repo = "lucide/github"
+edit = "lucide/pencil"
+
+# Selettore tema scuro / chiaro (icona in alto a destra)
+[[theme.palette]]
 scheme = "slate"
 primary = "indigo"
+toggle = { icon = "lucide/sun", name = "Passa al tema chiaro" }
+
+[[theme.palette]]
+scheme = "default"
+primary = "indigo"
+toggle = { icon = "lucide/moon", name = "Passa al tema scuro" }
 
 # ATTENZIONE: questa sezione SOSTITUISCE i default di Zensical, quindi qui c'è
 # l'elenco completo (default di Zensical 0.0.24 + kb_wikilinks).

@@ -8,15 +8,15 @@ The **HOG descriptor** is a robust feature extraction technique applied to an im
 
 The local shape and appearance of an object can be reliably characterized by the distribution of its intensity gradients. Therefore, the first step in computing the HOG descriptor is calculating the image gradients (magnitude and orientation), typically by applying a 1D derivative mask like the Sobel kernel.
 
-![alt text](./assets/image-50.png){width=70% height=70%}
+![Histogram of Oriented Gradients (HOG)](./assets/image-50.png){width=70% height=70%}
 
 Next, the image is divided into small, non-overlapping spatial regions called cells. For each cell, a local 1D histogram of gradients is computed. This histogram acts as a vector that accumulates the gradient magnitudes into specific orientation bins. The orientation bins are defined by a set of discrete angles (e.g., 9 bins spaced between $0^\circ$ and $180^\circ$ for unsigned gradients). Each pixel within the cell casts a weighted "vote" into the bin corresponding to its gradient direction, with the vote's weight being the gradient magnitude itself.
 
-![alt text](./assets/image-48.png){width=70% height=70%}
+![Histogram of Oriented Gradients (HOG)](./assets/image-48.png){width=70% height=70%}
 
 Magnitude is directly proportional to pixel intensity. If you double the brightness of an image, the gradient magnitudes double, which would drastically change the feature vector even though the "shape" is identical. To solve this, HOG uses **Block Normalization** usign overlapping blocks of cells to normalize the histograms.
 
-![alt text](image-89.png){width=70% height=70%}
+![Histogram of Oriented Gradients (HOG)](image-89.png){width=70% height=70%}
 
 Cells are grouped into larger, overlapping **blocks**, typically consisting of $2 \times 2$ cells. The cell histograms within each block are concatenated into a larger vector and then normalized. The most common normalization scheme is the **L2-norm**:
 
@@ -33,7 +33,7 @@ where $v$ is the unnormalized block vector and $\epsilon$ is a small constant us
 
 Finally, all the normalized block vectors are concatenated to form a single, comprehensive feature vector representing the entire image or detection window. This final descriptor can then be fed into a machine learning algorithm (traditionally a Support Vector Machine) for various computer vision tasks, such as pedestrian detection, image classification, and retrieval.
 
-![alt text](./assets/image-49.png){width=70% height=70%}
+![Histogram of Oriented Gradients (HOG)](./assets/image-49.png){width=70% height=70%}
 
 ## Keypoint-based Features
 
@@ -63,7 +63,7 @@ Some algorithms for keypoint-based features are:
 This algotithm is based on the idea that the **corners** are the main point of interest in the image, and they are that point where the gradient changes in all the directions.
 The idea of corner detection is to consider a small window around each pixel in an image. We want to identify all such pixel windows that are unique.
 
-![alt text](image-27.png)
+![HARIS corner detector](image-27.png)
 
 Based on this idea, **Harris corner detector** can be identify corners by looking at the change in intensity when the window is shifted in different directions, and distinguish them from edges and flat regions.
 To determinate how much the luminance changes when we shift the window, we can use **Sum of Squared Differences** (**SSD**):
@@ -92,15 +92,15 @@ $$M = \sum_{x, y} w(x, y) \begin{bmatrix} I_x^2 & I_x I_y \\ I_x I_y & I_y^2 \en
 
 From a geometric perspective, the matrix $M$ captures the intensity structure of the image around the point of interest. The eigenvalues of $M$ provide insight into the local image structure.
 
-![alt text](image-29.png){width=70% height=70%}
+![HARIS corner detector](image-29.png){width=70% height=70%}
 
 The eigenvalues of the matrix $M$ can be used to determine whether a point is a corner, an edge, or a flat region:
 - $\lambda_1, \lambda_2$ both small $\rightarrow$ Flat region (no variation).
 - $\lambda_1 \gg \lambda_2$ (or viceversa) $\rightarrow$ Edge (variation only in one direction).
 - $\lambda_1, \lambda_2$ both big $\rightarrow$ Corner (variation in every direction).
 
-![alt text](image-28.png){width=70% height=70%}
-![alt text](image-30.png){width=50% height=70%}
+![HARIS corner detector](image-28.png){width=70% height=70%}
+![HARIS corner detector](image-30.png){width=50% height=70%}
 
 To finally detect the corners, we take only the local maxima of R, where R>threshold, where R is defined as:
 $$R = \text{det}(M) - k \cdot (\text{trace}(M))^2 \\ =
@@ -108,7 +108,7 @@ c_{11}c_{22}-c_{12}c_{21}-k \cdot (c_{11}+c_{22})^2 \\ = \lambda_{min}\lambda_{m
 
 where $k$ is a constant typically set to 0.04 to 0.06. The corners are identified as the points where R is above a certain threshold and is a local maximum.
 
-![alt text](image-31.png){width=70% height=70%}
+![HARIS corner detector](image-31.png){width=70% height=70%}
 
 The Harris Corner Detector has important properties like:
 
@@ -128,7 +128,7 @@ A way to resolve the problem of scale non-invariance of the Harris corner detect
 
 An important application of SIFT is in **image matching**. For example, if you have two images of the same scene taken from different angles or distances, SIFT can extract keypoints from both images and match them based on their descriptors. This allows you to identify corresponding points between the two images, which can be used for tasks like image stitching, 3D reconstruction, and object recognition.
 
-![alt text](image-32.png){width=70% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-32.png){width=70% height=70%}
 
 !!!tip SIFT Algorithm Steps
     SIFT detector operate in four main steps:
@@ -143,11 +143,11 @@ The first step, **Scale-space extraema detection**, idetinfiy the keypoints that
 
 This operationn construct a **Gaussian pyramid feature**, a multi-scale representation of the image, with different bluring factor to capture features at different scales. Scale-space is separated into octaves and the number of octaves and scale depends on the size of the original image. Each octave’s image size is half the previous one.
 
-![alt text](image-33.png){width=70% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-33.png){width=70% height=70%}
 
 Within each octave, the image is convolved with Gaussian kernels at different scales, typically this is double at each octave, to create a set of blurred images. The **Difference of Gaussians** (DoG) obtained by subtract the two nearby blurred images.
 
-![alt text](image-34.png){width=50% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-34.png){width=50% height=70%}
 
 The reason behind the use of a pyramid is that it allows the algorithm to detect features at different scales making it invariant to scale changes.
 
@@ -181,22 +181,22 @@ For each keypoint, are taken a neighborhood aroud then, and the gradient are com
 
 The dominant peak in the histogram becomes the "reference" orientation for that keypoint. If there are multiple high peaks, are set a threshold, and will be create multiple keypoints at the same location with different orientations anly for the peaks that are above the threshold.
 
-![alt text](image-35.png){width=70% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-35.png){width=70% height=70%}
 
 Now the keypoints are invariant to both scale and rotation, but they are not invariant to changes in illumination. So, in the last step, **Keypoint descriptor generation**, a descriptor is generated for each keypoint by taking a 16x16 neighborhood around the keypoint and dividing it into 4x4 subregions. 
 
-![alt text](image-36.png){width=70% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-36.png){width=70% height=70%}
 
 For each subregion, an orientation histogram with 8 bins is computed, resulting in a 128-dimensional feature vector (4x4 subregions x 8 bins per subregion = 128 dimensions).
 
-![alt text](image-37.png){width=70% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-37.png){width=70% height=70%}
 
 This feature vector introduces a few complications. We need to get rid of them before finalizing the fingerprint.
 
 1. **Rotation dependence** The feature vector uses gradient orientations. If you rotate the image, everything changes. All gradient orientations also change. To achieve rotation independence, the keypoint’s rotation is subtracted from each orientation. Thus each gradient orientation is relative to the keypoint’s orientation.
 2. **Illumination dependence** If we threshold numbers that are big, we can achieve illumination independence. So, any number (of the 128) greater than 0.2 is changed to 0.2. This resultant feature vector is normalized again. And now you have an illumination independent feature vector!
 
-![alt text](image-38.png){width=50% height=70%}
+![Scale-Invariant Feature Transform (SIFT)](image-38.png){width=50% height=70%}
 
 Its applications including object recognition, robotic mapping, image stitching, 3D modeling, gesture recognition, video tracking, wildlife individual identification, and match moving.
 
@@ -208,7 +208,7 @@ The reason why SIFT and other hand-crafted features are not used anymore is that
 
 An example is **Key.Net**, a CNN-based keypoint detector that learns to detect keypoints in an end-to-end manner.
 
-![alt text](image-40.png){width=70% height=70%}
+![SIFT and CNN](image-40.png){width=70% height=70%}
 
 KeyNet doesn't try to learn everything from scratch. Instead, it uses a **fixed set of handcrafted filters** as a starting point.
 
@@ -242,7 +242,7 @@ There are two types of maps that represent these stages:
 * **Priority Map:** A more complex, goal-directed map. It integrates the bottom-up data from the saliency map with **task-relevant information**.
 * **Predictive Value:** Both maps code the probability of a specific location being the next to be **foveated** (where the eye will look next).
   
-![alt text](image-41.png){width=70% height=70%}
+![Attention-based Features](image-41.png){width=70% height=70%}
 
 ### Itti and Koch's Model
 
@@ -251,7 +251,7 @@ The model by **Itti and Koch** combines multiple low-level features to create a 
 1.  **Competition:** Individual feature maps (color, orientation, luminance, motion) compete to determine which locations are most "different" from their surroundings across multiple spatial scales.
 2.  **Normalization & Combination:** These individual maps are normalized and combined into a single, global, **feature-agnostic saliency map**.
 
-![alt text](image-42.png)
+![Itti and Koch's Model](image-42.png)
 
 The output of these maps leads to different "states" of attention:
 
@@ -267,7 +267,7 @@ Traditional CNNs used for classification (like VGG or ResNet) discard spatial in
 * **Low-level features:** Edges, colors, and contrast (captured in early layers).
 * **High-level features:** Semantic objects like faces, text, or tools (captured in deeper layers).
 
-![alt text](image-43.png){width=70% height=70%}
+![MLNet: A Multi-Level Network for Saliency Detection](image-43.png){width=70% height=70%}
 
 Instead of using only the last layer, MLNet extracts feature maps from **multiple levels** (e.g., `conv3`, `conv4`, and `conv5` of VGG-16) and combines them to create a unified representation.
 

@@ -4,7 +4,7 @@ Parent: [[0-Computer_Vision_MOC]], [[4_CNN]], [[1-Image]]
 
 !!!note Visual features are the specific pieces of information extracted from an image that allow an algorithm to understand its content. They provide the essential characteristics needed to distinguish a cat from a car, or a pothole from a shadow, for example.
 
-![alt text](./assets/image-45.png){width=100% height=50%}
+![Visual feature](./assets/image-45.png){width=100% height=50%}
 
 Visual features are generally categorized into two main eras: **Hand-Crafted Features** and **Learned Features**.
 
@@ -110,7 +110,7 @@ The slide highlights **Connectivity** as a topological feature, often expressed 
 #### Color Histograms
 
 This represents the distribution of colors within an image across a chosen color space, such as RGB or HSV.
-![alt text](./assets/image-47.png)
+![Color Histograms](./assets/image-47.png)
 
 * **Pros**: Computationally efficient compared to other invariant features.
 * **Cons**: It ignores spatial information (shape and texture) and is highly sensitive to changes in lighting intensity.
@@ -122,7 +122,7 @@ To address the lack of spatial information in standard histograms, researchers u
 * **Structure**: The image is divided into multiple levels of increasingly fine grids (Level 0, Level 1, Level 2).
 * **Application**: This method is a foundational step in modern deep learning architectures, including Convolutional Neural Networks (CNNs) and Vision Transformers (ViT).
 
-![alt text](./assets/image-46.png)
+![Spatial Color Histograms](./assets/image-46.png)
 
 ## Search and Retrieval
 
@@ -158,8 +158,8 @@ $$D(x, y) = \left( \sum_{i=1}^n |x_i - y_i|^p \right)^{\frac{1}{p}}$$
 * **$p = 1$ (Manhattan Distance / L1 Norm):** Computes the grid-like path between points. Useful for high-dimensional data or when dealing with sparse vectors (like Lasso regression). Manhattan distance measures the sum of the absolute differences between the coordinates of the points.
 $$D_{L1}(x, y) = \sum_{i=1}^n |x_i - y_i|$$
 * **$p = 2$ (Euclidean Distance / L2 Norm):** The standard straight-line distance. Sensitive to outliers because differences are squared. $$D_{L2}(x, y) = \sqrt{\sum_{i=1}^n (x_i - y_i)^2}$$
-  ![alt text](./assets/image-52.png){width=50% height=50%}
-* **$p \to \infty$ (Chebyshev Distance / L$\infty$ Norm):** Takes the absolute maximum difference along any single dimension. $$D_{L\infty}(x, y) = \max_{i} |x_i - y_i|$$ ![alt text](./assets/image-53.png){width=50% height=50%} 
+  ![Minkowski-type Distance](./assets/image-52.png){width=50% height=50%}
+* **$p \to \infty$ (Chebyshev Distance / L$\infty$ Norm):** Takes the absolute maximum difference along any single dimension. $$D_{L\infty}(x, y) = \max_{i} |x_i - y_i|$$ ![Minkowski-type Distance](./assets/image-53.png){width=50% height=50%} 
 Emphasizes the maximum shift in any coordinate direction, which is pivotal in scenarios where movement is not restricted to horizontal or vertical paths but includes any direct line.
 
 ### Mahalanobis (Quadratic) Distance
@@ -174,7 +174,7 @@ $$D_M(x, y) = \sqrt{(x - y)^T \Sigma^{-1} (x - y)}$$
 
 Where $\Sigma$ is the covariance matrix. If the covariance matrix is the identity matrix (features are uncorrelated and have unit variance), this reduces exactly to the Euclidean distance.
 
-![alt text](./assets/image-54.png)
+![Mahalanobis (Quadratic) Distance](./assets/image-54.png)
 
 > Mahlanhobis distance used between color histograms
 
@@ -213,7 +213,7 @@ At each bin $i$, the algorithm applies a logical AND equivalent for continuous v
 
 If the histograms are normalized (sum to 1), the intersection directly yields a similarity score between 0 and 1.
 
-![alt text](./assets/image-55.png)
+![Histogram Intersection](./assets/image-55.png)
 
 ### Earth Mover’s Distance (Wasserstein Metric)
 
@@ -232,7 +232,7 @@ $$EMD(P, Q) = \frac{\sum_{i=1}^m \sum_{j=1}^n f_{i,j} d_{i,j}}{\sum_{i=1}^m \sum
 
 This minimization is subject to strict constraints: mass can only be moved, not created or destroyed. The sum of the flow from a specific bin cannot exceed its original mass.
 
-![alt text](./assets/image-56.png)
+![Earth Mover’s Distance (Wasserstein Metric)](./assets/image-56.png)
 
 **Cross-Bin Relationships** This is the primary reason to use EMD. If a sensor calibration error shifts a continuous signal exactly 5Hz to the right, Euclidean distance and Histogram Intersection will report a massive error because the exact bin-to-bin matches are destroyed. EMD recognizes that the entire mass simply moved a short ground distance, returning a correspondingly small, accurate distance score.
 

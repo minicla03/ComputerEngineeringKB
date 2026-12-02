@@ -38,7 +38,7 @@ Un design pattern ha 4 componenti principali:
 - soluzione, descrive gli elementi che fanno parte del progetto, le loro relazioni, responsabilità e collaborazioni. Essa non descrive una specifica implementazione in quanto un pattern deve poter essere applicabile in diverse situazioni concrete.
 - conseguenze, sono il risultato di trade-offs derivanti dall'applicazione del pattern. Esse sono di importanza critica nella valutazione di alternative di progetto e per la comprensione di costi e benefici relative all'applicazione del pattern.
 
-![Image: image_001](./Software%20Design_images/image_001.png)I pattern sono classificai sulla base del
+![Software Design Note](assets/image_001.png)I pattern sono classificai sulla base del
 
 - purpose, cosa fa
 - scope, se si applica alle classi o agli oggetti
@@ -65,7 +65,7 @@ I principali concetti su cui si basano i design pattern sono quattro: **incapsul
 
 **Ereditarietà** consente di **riutilizzare il codice** definito in una classe base in una o più classi derivate. Questo facilita la costruzione di gerarchie di classi in cui le specializzazioni si basano su un comportamento generico già definito. Nei design pattern, questo principio è spesso usato per **delegare la responsabilità di alcune operazioni a sottoclassi**.
 
-**Polimorfismo** ![Image: image_002](./Software%20Design_images/image_002.png)consente di **trattare oggetti di classi diverse come se appartenessero alla stessa interfaccia**, sfruttando la possibilità di invocare metodi in modo dinamico a seconda del tipo reale dell’oggetto.
+**Polimorfismo** ![Software Design Note](assets/image_002.png)consente di **trattare oggetti di classi diverse come se appartenessero alla stessa interfaccia**, sfruttando la possibilità di invocare metodi in modo dinamico a seconda del tipo reale dell’oggetto.
 
 **I Principi SOLID**
 
@@ -141,13 +141,13 @@ Questo viola l’incapsulamento perché usano il costruttore o gli altri modi mo
 
 Il fatto che alle objects function possiamo passare comportamenti simili, ma diversi, è possibile grazie allo **strategy pattern** che permette di fornire una famiglia di algoritmi che implementa la stessa interfaccia, ma hanno un’implementazione diversa. La scelta dell’algoritmo dipende dal contesto che viene passato del client, quindi è determinato a runtime.
 
-![Image: image_003](./Software%20Design_images/image_003.png)
+![5. Dependency Inversion Principle (DIP) – Le classi dovrebbero dipendere da astrazioni, non da classi concrete riducendo l’accoppiamento tra le componenti del sistema.](assets/image_003.png)
 
 **ITERATOR PATTERN**
 
 Un requisito di design per la progettazione delle strutture dati è l’accesso ai dati che contiene, ma senza violare il principio dell’information hiding. Una soluzione migliore di ritornare una copia della collezione è quella di fornire un metodo di accesso a questi dati, un **iteratore** che nasconde la struttura interna di come sono memorizzati i dati. Questo fortifica l’incapsulamente, tranne nel caso ci siamo il metodo remove(). L’**iterator pattern** fa proprio questo.
 
-![Image: image_004](./Software%20Design_images/image_004.png)
+![5. Dependency Inversion Principle (DIP) – Le classi dovrebbero dipendere da astrazioni, non da classi concrete riducendo l’accoppiamento tra le componenti del sistema.](assets/image_004.png)
 
 **DEPENDENCY INJECTION**
 
@@ -179,7 +179,7 @@ Sbagliato è anche cachare informazioni nelle variabili di istanza, ma in realt�
 
 I campi temporanei e tutto il codice che li gestisce possono essere inseriti in una classe separata tramite **Extract Class**. In altre parole, si crea una classe che ha quella informazione e si usa un metodo per poter accedere a quelle informazioni.
 
-![Image: image_005](./Software%20Design_images/image_005.png)
+![5. Dependency Inversion Principle (DIP) – Le classi dovrebbero dipendere da astrazioni, non da classi concrete riducendo l’accoppiamento tra le componenti del sistema.](assets/image_005.png)
 
 Questo metodo di refactoring contribuirà a mantenere l'aderenza al principio di responsabilità unica.
 
@@ -198,7 +198,7 @@ Un problema di questa soluzione e che perdiamo il tipo delle variabili, quindi d
 
 Ritornando al **NULL OBJECT**, permette di risolvere questo problema e la nullability, prevedendo un oggetto che rappresenta il valore null per quella classe. Anche questo si basa sul polimorfismo.
 
-Consiste nell’aggiungere un metodo per determinare su un oggetto è nullo o meno e a secondo della condizione restituire o null o no. Oppure implementare una factory che nasconde tutto il funzionamento![Image: image_006](./Software%20Design_images/image_006.png)![Image: image_007](./Software%20Design_images/image_007.png)
+Consiste nell’aggiungere un metodo per determinare su un oggetto è nullo o meno e a secondo della condizione restituire o null o no. Oppure implementare una factory che nasconde tutto il funzionamento![5. Dependency Inversion Principle (DIP) – Le classi dovrebbero dipendere da astrazioni, non da classi concrete riducendo l’accoppiamento tra le componenti del sistema.](assets/image_006.png)![5. Dependency Inversion Principle (DIP) – Le classi dovrebbero dipendere da astrazioni, non da classi concrete riducendo l’accoppiamento tra le componenti del sistema.](assets/image_007.png)
 
 Per minimizzare ancora di più lo spazio degli stati, possiamo oltre ad usare una classe Enumerate, stabilire anche un vincolo sul numero di volte che una variabile può essere modificata. In java si può usare final, per dire che il campo una volta assegnato non può essere più modificato e se si provasse a farlo avremmo un errore a compilation time. Da notare che la variabile final, contine un riferimento, ed è questo che non può essere modificato, ma lo stato dell’oggetto riferito sì. I campi final però non rendono immutabili gli oggetti referenziati. A volte si usa la parola chiave final per chiarire che una variabile non deve essere modificata dopo la sua inizializzazione. Questo può aiutare a rendere il codice più leggibile, specialmente quando ci si trova in contesti più lunghi o complessi dove il rischio di errore o confusione è maggiore. Ma questo non dovrebbe essere mai fatto per via dell’antipattern **LONG METHOD** che stabilisce che i metodi lunghi devono essere evitati.
 
@@ -230,7 +230,7 @@ Per facilitare l'accesso ai vari oggetti flyweight, si può implementare un **me
 
 Un aspetto importante da considerare nell'implementazione del pattern FLYWEIGHT è se pre-inizializzare l'archivio flyweight o se farlo in modo lazy, creando oggetti man mano che vengono richiesti tramite il metodo di accesso. Dipende dal contesto. Il pattern FLYWEIGHT è utile quando si devono gestire oggetti flyweight immutabili, anche se ci possono essere errori se implementato in modo scorretto.
 
-![Image: image_008](./Software%20Design_images/image_008.png)
+![3. Un metodo di accesso statico che restituisce l'oggetto flyweight univoco corrispondente a una chiave di identificazione. Il metodo di accesso in genere verifica se l'oggetto flyweight richiesto esiste già nell'archivio, lo crea se non esiste già e restituisce l'oggetto univoco.](assets/image_008.png)
 
 **SINGLETON PATTERN**
 
@@ -240,7 +240,7 @@ Il **Singleton** viene utilizzato quando si desidera che una determinata classe 
 # 2. Una variabile globale per contenere un riferimento alla singola istanza dell'oggetto singleton.
 # 3. Un metodo di accesso, solitamente chiamato instance(), che restituisce il singleton in istanza. Il metodo di accesso è facoltativo, poiché è anche possibile implementare il pattern dichiarando l'istanza globale come costante pubblica.
 
-![Image: image_009](./Software%20Design_images/image_009.png)
+![3. Un metodo di accesso, solitamente chiamato instance(), che restituisce il singleton in istanza. Il metodo di accesso è facoltativo, poiché è anche possibile implementare il pattern dichiarando l'istanza globale come costante pubblica.](assets/image_009.png)
 
 Il pattern SINGLETON differisce da FLYWEIGHT in quanto cerca di garantire che esista una singola istanza di una classe, anziché istanze uniche di una classe. Gli oggetti Singleton sono tipicamente con stato e mutabili, mentre gli oggetti flyweight sono immutabili.
 
@@ -302,7 +302,7 @@ Il pattern presenta tre elementi/ruoli, **componente, composito** e **foglia**. 
 
 Il codice client dovrebbe dipendere principalmente dal tipo di componente e non manipolare direttamente i tipi concreti, per poter trattare tutti gli oggetti nello stesso modo.
 
-![Image: image_010](./Software%20Design_images/image_010.png)
+![3. Un metodo di accesso, solitamente chiamato instance(), che restituisce il singleton in istanza. Il metodo di accesso è facoltativo, poiché è anche possibile implementare il pattern dichiarando l'istanza globale come costante pubblica.](assets/image_010.png)
 
 L’implementazione del metodo dell’interfaccia permette di iterare, navigare attraverso l’albero delle componenti e questo avviene perché i composite implementano anch’essi l’interfaccia Component e **delegano** il comportamento ai loro figli.
 
@@ -329,7 +329,7 @@ Una soluzione può essere quella di avere una classe multimodale, che sulla base
 
 Allora ci soccorre, per fortuna, il **DECORATOR PATTERN** che aggiungere dinamicamente funzionalità o comportamenti a un oggetto senza modificarne la struttura o creare tante sottoclassi.
 
-![Image: image_011](./Software%20Design_images/image_011.png)
+![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_011.png)
 
 Questo si basa sul **COMPOSITE**, tranne che per il fatte che il composite è un decorator base. Ogni decoratore **delegata l'esecuzione** al componente interno e può **combinarsi con altri decoratori**, rendendo semplice la composizione di funzionalità.
 
@@ -343,7 +343,7 @@ Un problema di lavorare con grafi di oggetti, oltre all’identità, è la copia
 
 Java dà la possibilità di utilizzare il **tipo di ritorno covariante** cioè permette a un metodo sovrascritto in una sottoclasse di restituire un tipo più specifico rispetto a quello dichiarato nel metodo della superclasse o dell’interfaccia. Si tratta di una funzionalità molto utile, perché consente di evitare il ricorso a **downcast** **espliciti**.
 
-![Image: image_012](./Software%20Design_images/image_012.png)![Image: image_013](./Software%20Design_images/image_013.png)
+![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_012.png)![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_013.png)
 
 Questo meccanismo si rivela ancora più importante nel contesto di strutture **ricorsive**, come ad esempio collezioni o oggetti che contengono al loro interno riferimenti ad altri oggetti dello stesso tipo. In questi casi, è fondamentale che la copia effettuata sia profonda (deep copy), cioè che non si limiti a copiare i riferimenti, ma replichi realmente anche le componenti interne.
 
@@ -355,13 +355,13 @@ In certe situazioni vogliamo svolgere delle azioni che possono essere svolte in 
 
 Il **COMMAND** separa l’oggetto che invoca l’operazione (**Invoker**) da quello che la esegue (**Receiver**), permettendo di trattare le richieste come oggetti riutilizzabili, componibili e serializzabili.
 
-![Image: image_014](./Software%20Design_images/image_014.png)
+![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_014.png)
 
 **LAW OF DEMETER**
 
-Nella progettazione di tutto ciò, possiamo andare a creare una lunga catena di delegazione fra gli oggetti. Questo ci va bene, ma fino ad un certo punto perché secondo la **legge di Demeter** si devono **l**imitare le dipendenze tra le classi per rendere il codice più modulare, facile da mantenere e meno fragile di fronte ai cambiamenti. Ciò vuol direche un oggetto dovrebbe interagire solo con pochi amici stretti ![Image: image_015](./Software%20Design_images/image_015.png). Cadremmo nll’antipattern del **MESSAGE CHAIN** che **espone** dettagli interni degli oggetti che dovrebbero invece rimanere nascosti, violando l’information hiding.
+Nella progettazione di tutto ciò, possiamo andare a creare una lunga catena di delegazione fra gli oggetti. Questo ci va bene, ma fino ad un certo punto perché secondo la **legge di Demeter** si devono **l**imitare le dipendenze tra le classi per rendere il codice più modulare, facile da mantenere e meno fragile di fronte ai cambiamenti. Ciò vuol direche un oggetto dovrebbe interagire solo con pochi amici stretti ![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_015.png). Cadremmo nll’antipattern del **MESSAGE CHAIN** che **espone** dettagli interni degli oggetti che dovrebbero invece rimanere nascosti, violando l’information hiding.
 
-![Image: image_016_raw](./Software%20Design_images/image_016_raw.wdp)
+![b. O utilizzare il meccanismo varargs di Java per elencare singolarmente ogni sorgente di carta.](assets/image_016_raw.wdp)
 
 Questa "legge" stabilisce che il codice di un metodo dovrebbe accedere solo a:
 
@@ -401,7 +401,7 @@ Il pattern OBSERVER consiste nell'archiviare i dati in un oggetto specializzato 
 
 Il soggetto **notifica automaticamente** tutti gli osservatori ogni volta che il suo stato cambia, senza che gli osservatori debbano controllare continuamente (polling).
 
-![Image: image_017](./Software%20Design_images/image_017.png)
+![3. Controller: Fa da intermediario tra l’utente e il sistema. Riceve gli input dell’utente (clic, comandi, dati inseriti), li interpreta e decide come modificare il modello o quale vista mostrare. In pratica coordina il flusso dell’applicazione.](assets/image_017.png)
 
 **DATA FLOW**
 
@@ -440,4 +440,4 @@ Gli adattatori non solo possono convertire i dati in vari formati, ma possono an
 
 A volte è anche possibile creare un adattatore bidirezionale in grado di convertire le chiamate in entrambe le direzioni.
 
-![Image: image_018](./Software%20Design_images/image_018.png)
+![3. Alla ricezione di una chiamata, l'adapter passa la richiesta al secondo oggetto, ma nel formato e nell'ordine previsti dal secondo oggetto.](assets/image_018.png)

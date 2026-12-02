@@ -22,7 +22,7 @@ Sono termini simili, ma nati in contesti diversi, il primo del campo dell’AI e
 
 Una volta che il modello è stato addestrato, questo può essere usato per fare previsione su nuovi dati che questo non ha mai visto che sono i dati reali. Questi oltre che a produrre un output, vengono anche inseriti nel modello, o almeno quelli più significati, perché altrimenti potremmo modificare in maniera significativa l’apprendimento del modello e predirre un fatto per un altro. Inoltre, non abbiamo bisogno di molti dati perché ad un certo punto il livello di apprendimento del modello si stabilizzerà e non imparerà più niente dai dati perché ha appreso tutto quello che poteva apprendere.
 
-![Image: image_001](./BdTa_images/image_001.png)
+![BIG DATA E DATA SCIENCE](./BdTa_images/image_001.png)
 
 ## **1.2 Data CentricAI**
 
@@ -34,7 +34,7 @@ Quindi non ci si basa più solo su un architettura **model-centric AI** dove l�
 
 Mentre con l’approccio **data-centric AI** l’attenzione non è solo data al modello, ma ci si concentra più sui dati e a come avere dei dati di qualità per produrre dei buoni modelli. Questo perché i modelli AI hanno raggiunto già una maturità oltre il quale per ora non si può andare, e quindi in vantaggio è dato dalla qualità dei dati usati per l’addestramento di essi.
 
-![Image: image_002](./BdTa_images/image_002.png)![Image: image_003](./BdTa_images/image_003.png)
+![1.2 Data CentricAI](./BdTa_images/image_002.png)![1.2 Data CentricAI](./BdTa_images/image_003.png)
 
 Viene oggi combinata con **MLOps.** un framework che integra le pratiche di sviluppo software con le esigenze operative del machine learning, permettendo una gestione strutturata e scalabile dei dati, dei modelli e dei processi lungo l’intero ciclo di vita dell’AI.
 
@@ -50,7 +50,7 @@ Ci sono tre pipeline tipiche per il ML:
   + **ML model pipeline**
   + **Serving (Code) pipeline**
 
-![Image: image_004](./BdTa_images/image_004.png)
+![1.2 Data CentricAI](./BdTa_images/image_004.png)
 
 **DATA PIPELINE**
 
@@ -309,7 +309,7 @@ In ambiti più avanzati, si usano anche tecniche di **data retrieval intelligent
 
 ### **1.2.6 Inferenza**
 
-![Image: image_005](./BdTa_images/image_005.png)
+![1.2.6 Inferenza](./BdTa_images/image_005.png)
 
 **Inference Data Development** si riferisce alla preparazione e gestione dei dati utilizzati nella fase di inferenza di un modello di machine learning, cioè quando il modello, già addestrato, deve essere applicato a nuovi dati per fare previsioni o classificazioni.
 
@@ -411,7 +411,7 @@ In certe situazioni, per risolvere overfitting, possiamo semplicemente aumentare
 
 Un esempio è l’**errore nel tempo**. Questa misura l'errore del nostro modello, cioè quanto è scadente il nostro modello. Quindi, più bassa sarà la nostra perdita, migliori saranno le prestazioni del nostro modello.
 
-![Image: image_006](./BdTa_images/image_006.png)
+![1.3 Generalizzazione](./BdTa_images/image_006.png)
 
 In questo caso, nel lungo termine, l’errore diminuisce nel tempo, quindi il modello sta imparando.
 
@@ -419,13 +419,13 @@ Un’altra rappresentazione molto utile è quella che combina la **perdita di ad
 
 La perdita di addestramento indica quanto bene il modello si adatta ai dati di addestramento, mentre la perdita di convalida indica quanto bene il modello si adatta ai nuovi dati.
 
-![Image: image_007](./BdTa_images/image_007.png)
+![1.3 Generalizzazione](./BdTa_images/image_007.png)
 
 In questo caso, possiamo vedere invece, come all’aumentare della complessità del modello, la perdita sul training diminuisce, segno che il modello sta apprendo bene, ma dalla curva dell’**holdout** vediamo che non è in grado di generalizzare, perché l’errore aumenta. Questo significa che il modello è in overfitting e non è in grado di valutare correttamente dati mai visti. 😐
 
 L'obiettivo fondamentale dell'apprendimento automatico è indurre funzioni **generali** da esempi specifici di addestramento. La capacità di generalizzazione di un modello è strettamente legata al trade-off tra bias ed errore di test.
 
-* ![Image: image_008](./BdTa_images/image_008.png)Un modello con un **bias elevato** è eccessivamente semplificato e potrebbe non riuscire a catturare la struttura sottostante dei dati (underfitting), compromettendo la generalizzazione.
+* ![1.3 Generalizzazione](./BdTa_images/image_008.png)Un modello con un **bias elevato** è eccessivamente semplificato e potrebbe non riuscire a catturare la struttura sottostante dei dati (underfitting), compromettendo la generalizzazione.
 * Modelli con un **bias basso** sono più complessi, ma con set di addestramento piccoli possono soffrire di alta varianza e portare all'overfitting, che è l'incapacità di generalizzare a nuovi dati.
 
 L’**errore di generalizzazione (EMSE: Expected Mean Squared Error)** si può scomporre in tre componenti fondamentali:
@@ -520,7 +520,7 @@ L’attributo che fornisce la maggiore riduzione dell’entropia (cioè, più in
 
 L'**entropia** è una metrica per misurare l'impurità in un dato attributo. Specifica la casualità nei dati. In un albero decisionale, l'obiettivo è ridurre l'entropia del set di dati creando sottoinsiemi di dati più puri. Poiché l'entropia è una misura dell'impurità, diminuendo l'entropia, stiamo aumentando la purezza dei dati.
 
-![Image: image_009](./BdTa_images/image_009.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_009.png)
 
 Pi è la probabilità di selezionare casualmente un esempio nella classe i.
 
@@ -542,19 +542,19 @@ La logistic regression non è un modello di regressione, ma di classificazione (
 
 Risolvendola otteniamo:
 
-![Image: image_010](./BdTa_images/image_010.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_010.png)
 
 Il problema della logistic regression è che è spiegabile, ma difficile farlo.
 
 **k-Nearest Neighbors**
 
-![Image: image_011](./BdTa_images/image_011.png)Un **k-Nearest Neighbors** rappresenta ogni campione come un punto dati in uno spazio d-dimensionale, dove d è il numero di attributi.
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_011.png)Un **k-Nearest Neighbors** rappresenta ogni campione come un punto dati in uno spazio d-dimensionale, dove d è il numero di attributi.
 
 Data un'istanza di test, calcoliamo la sua prossimità alle istanze di training. I vicini più prossimi di k di una data istanza di test z si riferiscono ai k esempi di training più vicini a z.
 
 Importante è scegliere il valore corretto per k. Se k è troppo piccolo, allora il classificatore del vicino più prossimo potrebbe essere suscettibile di overfitting a causa del rumore, ovvero esempi etichettati in modo errato nei dati di training. D'altro canto, se k è troppo grande, il classificatore del vicino più prossimo potrebbe classificare in modo errato l'istanza di test perché il suo elenco di vicini più prossimi include esempi di training che si trovano molto lontano dal suo vicinato.
 
-![Image: image_012](./BdTa_images/image_012.png)**K-means**
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_012.png)**K-means**
 
 Il K-means è un metodo di quantizzazione vettoriale che definisce un modello in termini di un centroide, che di solito è la media di un gruppo di punti, ed è tipicamente applicato a oggetti in uno spazio continuo n-dimensionale. Il centroide non corrisponde quasi mai a un punto dati effettivo.
 
@@ -576,7 +576,7 @@ Un approccio alternativo è quello di prendere un campione di punti e di raggrup
 * il campione è relativamente piccolo, ad esempio, da poche centinaia a poche migliaia (il clustering gerarchico è costoso)
 * K è relativamente piccolo rispetto alla dimensione del campione.
 
-![Image: image_013](./BdTa_images/image_013.png)Un approccio migliore è il **K-mean++** nel quale si sceglie la posizione del primo centroide a caso e poi gli altri rimanenti si posizionando il più lontano possibile dal primo. La posizione è scelta, in modo che il nuovo centroide, abbia distanza proporzionale al quadrato della sua distanza dal centroide più vicino.
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_013.png)Un approccio migliore è il **K-mean++** nel quale si sceglie la posizione del primo centroide a caso e poi gli altri rimanenti si posizionando il più lontano possibile dal primo. La posizione è scelta, in modo che il nuovo centroide, abbia distanza proporzionale al quadrato della sua distanza dal centroide più vicino.
 
 L'**elbow plot** è una tecnica utilizzata per determinare il numero ottimale di cluster in un algoritmo di clustering.
 
@@ -596,7 +596,7 @@ La clusterizzazione gerarchica è un algoritmo di machine learning non supervisi
 
 Per la divisione si parte da un punto appartenente al proprio cluster. Dopo di che consideriamo gli elementi migliori, cioè più vicini. Quello più vicino farà parte del primo cluster. Poi per poter continuare nella clusterizzazione, per poter considerare anche i cluster, si deve trovare un modo per potere modellare il cluster. Ad esempio, se supponiamo di trovarci in uno spazio euclideo, possiamo calcolare il centroide per quel cluster. L’algoritmo continua fino a quando abbiamo raggiunto un certo numero di cluster, fino a quanto abbiamo raggiunto un unico cluster ecc… ci sono varia implementazione di questo modello
 
-![Image: image_014](./BdTa_images/image_014.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_014.png)
 
 Per certi tipi di dati, si parla di **clusteroide**, si tratta sempre di un centroide che però può non esistere perché nella realtà non esiste, come ad esempio quando i dati sono embeddings di parole, il valore medio a quel punto può rappresentare una parola non esistente.
 
@@ -608,7 +608,7 @@ Nell’approccio **center-based**, la densità è definita sulla base della dist
 
 **Definizione 1:** L’**Eps-nighborhood di un punto *p***, denominato con *Eps(p)*, è definito come: *NEps(p) = {q ∈ D | dist(p, q) ≤ Eps}*
 
-![Image: image_015](./BdTa_images/image_015.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_015.png)
 
 Ci sono tre tipi di punti:
 
@@ -638,7 +638,7 @@ Eps e MinPts sono gli iperparametri che devono essere scelti per l buon funziona
 
 La raggiungibilità diretta della densità è **simmetrica** per coppie di **punti centrali**, ma n**on simmetrico** quando sono coinvolti un punto centrale e un punto di confine.
 
-![Image: image_016](./BdTa_images/image_016.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_016.png)
 
 **Definizione 3:** Un punto p è **density-reachable** da un punto q rispettando Eps e MinPts se esiste una catena di punti p1->p2->…->pn se:
 
@@ -650,7 +650,7 @@ Questa relazione è trasnsitiva, ma non simmetrica per la condizione di **direct
 
 **Definizione 4:** Un punto p è **density connected** ad un punto q rispettando Eps e MinPts se c’è un punto ‘o’ per entrambi, p e q sono density- reacheble from o rispettando Eps e MinPts
 
-![Image: image_017](./BdTa_images/image_017.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_017.png)
 
 **Definizione 5:** Sia B un database. Un cluster C che rispetta Eps e MinPts e che non sia un sotto insieme vuoto di D se soddisfa:
 
@@ -677,7 +677,7 @@ Significa che:
 
 >>La mutual reachability distance riformula la distanza fra punti, imponendo che due punti siano “vicini” solo se entrambi stanno in zone dense.
 
-![Image: image_018](./BdTa_images/image_018.png)
+![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_018.png)
 
 * In **blu** un punto dentro a un cluster molto denso → core distance piccola.
 * In **rosso** un punto in una zona più sparsa → core distance più grande.
@@ -685,7 +685,7 @@ Significa che:
 * I cerchi rappresentano le rispettive **core distance**.
 
 La **MRD** è il massimo tra queste tre quantità.
-Quindi, anche se i due punti non sono lontanissimi nello spazio, la distanza effettiva usata da HDBSCAN viene gonfiata perché uno dei due è in una regione poco densa. ![Image: image_019](./BdTa_images/image_019.png)
+Quindi, anche se i due punti non sono lontanissimi nello spazio, la distanza effettiva usata da HDBSCAN viene gonfiata perché uno dei due è in una regione poco densa. ![MODELLI DI MACHINE LEARNIG](./BdTa_images/image_019.png)
 
 * Le **core distance** (cerchi blu e verde) sono piccole.
 * La **distanza euclidea** tra i due punti (tratteggio nero) è molto simile a queste.
@@ -775,11 +775,11 @@ Naturalmente, il bagging ha anche dei limiti, non aiuta molto quando il problema
 
 ## **3.1 Metriche di valutazione per modelli di classificazione**
 
-![Image: image_020](./BdTa_images/image_020.png)Per valutare i modelli di classificazione, vengono utilizzate diverse metriche basate la principale è l’**accuracy** che ci indica quante volte il nostro modello ha correttamente classificato un item nel nostro dataset rispetto al totale.
+![3.1 Metriche di valutazione per modelli di classificazione](./BdTa_images/image_020.png)Per valutare i modelli di classificazione, vengono utilizzate diverse metriche basate la principale è l’**accuracy** che ci indica quante volte il nostro modello ha correttamente classificato un item nel nostro dataset rispetto al totale.
 
 Non ci permette di comprendere il **contesto** nel quale stiamo operando. Da sola non va bene, conviene accompagnarla insieme alla **matrice di confusione**, le cui dimensioni dipendono dal numero di feature che abbiamo.
 
-![Image: image_021](./BdTa_images/image_021.png)
+![3.1 Metriche di valutazione per modelli di classificazione](./BdTa_images/image_021.png)
 
 ✅ **True Positive TP**🡪Il modello prevede positivo e in effetti è positivo.
 
@@ -791,7 +791,7 @@ Non ci permette di comprendere il **contesto** nel quale stiamo operando. Da sol
 
 Dalla matrice di confusione si possono calcolare varie metriche.
 
-![Image: image_022](./BdTa_images/image_022.png)
+![3.1 Metriche di valutazione per modelli di classificazione](./BdTa_images/image_022.png)
 
 La **precision** indica quante classi classificate come positive che sono effettivamente positive. È sensibile allo sbilanciamento delle classi.
 
@@ -821,7 +821,7 @@ Se **β = 1**, il risultato è l’F1-score, che bilancia Precision e Recall in 
 
 **ROC Curve e AUC**: La Curva Caratteristica Operativa del Ricevitore (ROC) traccia il tasso di veri positivi (TPR) contro il tasso di falsi positivi (FPR) a diverse soglie di classificazione. L'Area Sotto la Curva ROC (AUC) fornisce una misura aggregata delle prestazioni del classificatore. Si cerca di massimizzare i TP (recall) e di minimizzare gli FP (precision)
 
-![Image: image_023](./BdTa_images/image_023.png)
+![3.1 Metriche di valutazione per modelli di classificazione](./BdTa_images/image_023.png)
 
 ## **3.2 Metriche di valutazione per modelli di regressione**
 
@@ -953,7 +953,7 @@ L'**interpretabilità per progettazione** significa addestrare modelli intrinsec
 
 I metodi di interpretazione post-hoc possono essere **indipendenti dal modello**, come l'importanza delle caratteristiche della permutazione, oppure **specifici per modello**, come l'analisi delle caratteristiche apprese da una rete neurale. I metodi indipendenti dal modello possono essere ulteriormente suddivisi in **metodi locali** che si concentrano sull'spiegazione delle previsioni individuali, e **metodi globali** che si concentrano su dataset.
 
-![Image: image_024](./BdTa_images/image_024.png)
+![EXPLAINABLE AI](./BdTa_images/image_024.png)
 
 Le principali strategie applicate per l’interpretabilità dei modelli sono:
 
@@ -978,11 +978,11 @@ Le principali strategie applicate per l’interpretabilità dei modelli sono:
 
 Il modello di regressione cerca di imparare con che peso le varie feature prodotto l’output, che è data come somma pesata di quest’ultime.
 
-![Image: image_025](./BdTa_images/image_025.png)
+![EXPLAINABLE AI](./BdTa_images/image_025.png)
 
 ε è l’errore che si commette e si modella seconda la distribuzione gaussiana. Per trovare il miglior coefficiente si deve minimizzare la differenza dei quadrati fra il valore effettivo e quello stimato dal modello:
 
-![Image: image_026](./BdTa_images/image_026.png)
+![EXPLAINABLE AI](./BdTa_images/image_026.png)
 
 La linearità di questo modello lo rende semplice da spiegare, ed è per questo che viene usato in molti ambiti. Se il modello è quello "corretto" dipende dal fatto che le relazioni nei dati soddisfino determinati presupposti
 
@@ -1001,7 +1001,7 @@ L'interpretazione di un peso nel modello di regressione lineare dipende dal tipo
 
 L’importanza di una feature per un modello lineare può essere spiegata tramite il suo t-student, che misura il peso stimato scalato in base al suo errore standard
 
-![Image: image_027](./BdTa_images/image_027.png) ![Image: image_028](./BdTa_images/image_028.png)
+![EXPLAINABLE AI](./BdTa_images/image_027.png) ![EXPLAINABLE AI](./BdTa_images/image_028.png)
 
 * SE() è l’errore assoluto, che indica quanto precisa è la stima
 
@@ -1009,13 +1009,13 @@ L'importanza di una caratteristica aumenta con l'aumentare del peso, maggiore è
 
 Le feature spesso sono misurate con scale diverse e quindi per rendere i pesi stimati più comparabili, si scalano. Le informazioni sui pesi possono essere visualizzate in un **weighted plot**
 
-![Image: image_029](./BdTa_images/image_029.png)
+![EXPLAINABLE AI](./BdTa_images/image_029.png)
 
 Ma analizzare le feature da sole non è abbastanza, in quanto ci possono essere delle relazioni fra loro che possono influenzare la decisione del modello. Inoltre, i pesi dipendono dalla scala delle caratteristiche e saranno diversi se si ha una caratteristica che misura. Il peso cambierà, ma gli effetti effettivi sui dati non cambieranno. È anche importante conoscere la distribuzione della caratteristica nei dati perché, se si ha una varianza molto bassa, significa che quasi tutte le istanze hanno contributi simili da questa caratteristica.
 
 L’**effect plot** visualizza quanto le combinazioni di pesi e feature contribuiscono alle predizioni- L’effect è calcolato come:
 
-![Image: image_030](./BdTa_images/image_030.png) ![Image: image_031](./BdTa_images/image_031.png)
+![EXPLAINABLE AI](./BdTa_images/image_030.png) ![EXPLAINABLE AI](./BdTa_images/image_031.png)
 
 Si fissa un punto di riferimento nello spazio delle feature (tipicamente la media o un'istanza reale), si varia una singola feature lungo un intervallo plausibile, si rimanda tutto al modello e si osserva come cambia la predizione. Un'interpretazione degli effetti specifici dell'istanza ha senso solo in confronto alla distribuzione dell'effetto per ciascuna caratteristica.
 
@@ -1023,11 +1023,11 @@ Si fissa un punto di riferimento nello spazio delle feature (tipicamente la medi
 
 Nell’interpretazione della logistic regression i pesi non influenzano la probabilità:
 
-![Image: image_032](./BdTa_images/image_032.png)
+![EXPLAINABLE AI](./BdTa_images/image_032.png)
 
 La regressione logistica è moltiplicativa, cioè a livello di probabilità, la regressione logistica non è lineare nelle features. Questo significa che un aumento di un'unità nelle features non aumenta la probabilità di , ma invece cambia la probabilità moltiplicatamente di
 
-![Image: image_033](./BdTa_images/image_033.png)
+![EXPLAINABLE AI](./BdTa_images/image_033.png)
 
 Una variazione di una caratteristica di un'unità modifica il rapporto di probabilità (moltiplicativo) di un fattore di exp(). Potremmo anche interpretarlo così: Un cambiamento in di un'unità aumenta il logaritmico odds ratio del valore del corrispondente peso. Ad esempio, se hai probabilità di 2, significa che la probabilità per Y=1 è il doppio di Y=0. Se hai un peso (logaritmic odds ratio) di 0,7, allora aumenta la caratteristica rispettivamdnte di un'unità moltiplica le probabilità per exp(0,7) (circa 2), e le probabilità cambiano a 4.
 
@@ -1079,7 +1079,7 @@ Gli alberi con profondità inferiori e meno nodi sono più facili da interpretar
 
 Questo è uno degli algoritmi più semplici e alla base dei molti altri. Consiste nell’andare a fissare una istanza di una feature e modifichiamo il suo valore nel dominio di essa, lasciando fisse le altre features. In questo modo vediamo come variano le predizione man mano che una certa feature cambia. Plottando i cambiamente otteniamo delle curve che ci mostrano quant’è sensibile al predizione al variare della feature che stiamo modificando.
 
-![Image: image_034](./BdTa_images/image_034.png)
+![EXPLAINABLE AI](./BdTa_images/image_034.png)
 
 Questo grafico mostra come la predizione cambia, andando a modificare i valori per una certa feature di una istanza del nostro dataset.
 
@@ -1091,7 +1091,7 @@ Confrontando tutte le caratteristiche affiancate con un asse y condiviso, possia
 
 Una soluzione migliore è ICE, che si tratta di una variazione di CPP, ma che illustra i cambiamenti per tutte le istanze del dataset, sempre al variare di una unica feature lasciando le altre fisse. Quindi otteniamo tante CPP lines che ci danno una maggiore interpretabilità del modello.
 
-![Image: image_035](./BdTa_images/image_035.png)Dai plot, si è in grado di vedere se la coerenza di curve al cambiamento (zone più fiite) e le variazioni. Avolte può essere difficile stabilire se le curve ICE differiscono tra i punti dati perché partono da previsioni diverse. Una soluzione semplice è centrare le curve in un certo punto della caratteristica e visualizzare solo la differenza nella previsione fino a quel punto. Il grafico risultante è chiamato grafico **ICE centrato** (**c-ICE**). Ancorare le curve all'estremità inferiore della caratteristica è una buona scelta
+![EXPLAINABLE AI](./BdTa_images/image_035.png)Dai plot, si è in grado di vedere se la coerenza di curve al cambiamento (zone più fiite) e le variazioni. Avolte può essere difficile stabilire se le curve ICE differiscono tra i punti dati perché partono da previsioni diverse. Una soluzione semplice è centrare le curve in un certo punto della caratteristica e visualizzare solo la differenza nella previsione fino a quel punto. Il grafico risultante è chiamato grafico **ICE centrato** (**c-ICE**). Ancorare le curve all'estremità inferiore della caratteristica è una buona scelta
 
 Questo tipo di plot ha però gli stessi problemi di CPP
 
@@ -1103,7 +1103,7 @@ LIME è traina un modello basandosi sulle istanze nell’intorno del punto che s
 
 Questa può essere spiegata matematicamente tramite:
 
-![Image: image_036](./BdTa_images/image_036.png)
+![EXPLAINABLE AI](./BdTa_images/image_036.png)
 
 L’explanation per l’istanza x è il modello g che minimizza la loss L che misura quanto vicina è la explaination alla predizione del modello originale f^, mentre la complessità Ω(g) è mantenuta bassa.
 
@@ -1121,7 +1121,7 @@ Il modo in cui LIME genera le variazioni dei dati dipende dal tipo di dato.
 
 Nel caso di dati tabulari, LIME crea nuovi campioni perturbando singolarmente ogni caratteristica, partendo da una distribuzione normale con media e deviazione standard ricavate dalla caratteristica. I campioni LIME non vengono prelevati attorno all'istanza di interesse, ma dal centro di massa dei dati di training, il che è problematico. Tuttavia, aumenta la probabilità che il risultato per alcune delle previsioni dei punti campione differisca dal punto dati di interesse e che LIME possa apprendere almeno una spiegazione.
 
-![Image: image_037](./BdTa_images/image_037.png)
+![EXPLAINABLE AI](./BdTa_images/image_037.png)
 
 Definire un intorno significativo attorno a un punto è difficile. LIME utilizza un kernel di smoothing esponenziale per definire l'intorno. Un kernel di smoothing è una funzione che accetta due istanze di dati e restituisce una misura di prossimità. La larghezza del kernel determina la grandezza dell'intorno:
 
@@ -1149,7 +1149,7 @@ I counterfactual model soffrono dell'**effetto Rashomon**. Ogni controfattuale r
 
 Wachter, Mittelstadt e Russell propongono di minimizzare la funzione di loss così definita:
 
-![Image: image_038](./BdTa_images/image_038.png)
+![EXPLAINABLE AI](./BdTa_images/image_038.png)
 
 dove:
 
@@ -1157,7 +1157,7 @@ dove:
 * y’ è l’output desiderato dall’utente
 * d(x, x’) è la distanza tra l’istanza originale e il contraffattuale, calcolata tramite la distanza di Manhattan definita:
 
-![Image: image_039](./BdTa_images/image_039.png)![Image: image_040](./BdTa_images/image_040.png)
+![EXPLAINABLE AI](./BdTa_images/image_039.png)![EXPLAINABLE AI](./BdTa_images/image_040.png)
 
 MAD serve a scalare tute le feature per renderle confrontabili. La MAD è l'equivalente della varianza di una feature, ma invece di usare la media come centro e sommare sulle distanze al quadrato, usiamo la mediana come centro e sommiamo sulle distanze assolute.
 
@@ -1229,19 +1229,19 @@ Il valore di Shapley ϕ misura l'importo che i giocatori riceveranno. Questo ass
 
 **Simmetria** : i giocatori *i* e *j* che contribuiscono in egual misura a tutti i sottoinsiemi della coalizione *S* ricevono la stessa quota.
 
-![Image: image_041](./BdTa_images/image_041.png)
+![EXPLAINABLE AI](./BdTa_images/image_041.png)
 
 In parole povere, questo assioma significa che se *tu* ed *io* contribuiamo sempre con la stessa somma a tutte le sotto-coalizioni, allora *tu* ed *io* dovremmo ricevere la stessa somma.
 
 **Linearità** : siano *(N, v* ₁ *)* e *(N, v* ₂ *)* due giochi di coalizione; i valori dei giochi possono essere combinati in modo additivo.
 
-![Image: image_042](./BdTa_images/image_042.png)
+![EXPLAINABLE AI](./BdTa_images/image_042.png)
 
 Questa regola viene utilizzata per definire come distribuire i payoff di un gioco costruito combinando due giochi in modo lineare. Supponiamo di avere due giochi con gli stessi giocatori *N* ma con funzioni valore diverse *v* ₁ e *v* ₂. Supponiamo di definire un nuovo gioco cooperativo per il quale la funzione valore non è altro che la somma di queste due funzioni valore *v* ₁ + *v* ₂ *.* Questo assioma afferma che il valore di Shapley del nostro nuovo gioco può essere calcolato semplicemente sommando il valore di Shapley di ciascun gioco.
 
 **Giocatore fittizio** : Chi non contribuisce non riceve nulla.
 
-![Image: image_043](./BdTa_images/image_043.png)
+![EXPLAINABLE AI](./BdTa_images/image_043.png)
 
 Quest'ultimo assioma è di per sé piuttosto semplice da comprendere. Sebbene possa sollevare legittimi interrogativi etici quando viene utilizzato in ambiti come l'economia (si è lavorato molto su come modificarlo), in ambiti come l'apprendimento automatico, quest'ultimo assioma non pone tali problemi quando si cerca, ad esempio, di misurare il contributo delle variabili alle previsioni di un modello.
 
@@ -1249,9 +1249,9 @@ Quest'ultimo assioma è di per sé piuttosto semplice da comprendere. Sebbene po
 
 Dato un insieme di giocatori *N* e una funzione valore *v* , il valore Shapley del giocatore *i* è dato da:
 
-![Image: image_044](./BdTa_images/image_044.png)
+![EXPLAINABLE AI](./BdTa_images/image_044.png)
 
-![Image: image_045](./BdTa_images/image_045.png)
+![EXPLAINABLE AI](./BdTa_images/image_045.png)
 
 per un sottoinsieme *S* , il peso è il *prodotto* del numero di permutazioni di *S* e del numero di permutazioni del complemento di *S* e *i* (cioè; N\{S∪{i}}
 
@@ -1264,13 +1264,13 @@ Per introdurre la notazione, supponiamo di essere in una partita con quattro gio
 
 Con questa nuova natazione, il valore di Shapley per il giocatore *i* è definito come la media del suo contributo marginale su tutte le permutazioni in σ:
 
-![Image: image_046](./BdTa_images/image_046.png)
+![EXPLAINABLE AI](./BdTa_images/image_046.png)
 
 Dove in questa equazione, *σ* ⱼ si estende su tutte le | *N* |! permutazioni dei giocatori nell'insieme *N* e *Q(σ* ⱼ *, i) è* l'insieme dei giocatori predecessori di *i* in *σ* ⱼ.
 
 Di seguito forniremo due esempi che mostrano come utilizzare questo metodo per calcolare il valore di Shapley.
 
-![Image: image_047](./BdTa_images/image_047.png)
+![EXPLAINABLE AI](./BdTa_images/image_047.png)
 
 **Global Model-Agnostic Methods**
 
@@ -1278,7 +1278,7 @@ Di seguito forniremo due esempi che mostrano come utilizzare questo metodo per c
 
 Il **partial dependence plot** (PDP o PD) mostra l'effetto marginale che una o due caratteristiche hanno sul risultato previsto di un modello di apprendimento automatico. Un grafico a dipendenza parziale può mostrare se la relazione tra il target e una caratteristica è lineare, monotona o più complessa.
 
-![Image: image_048](./BdTa_images/image_048.png)
+![EXPLAINABLE AI](./BdTa_images/image_048.png)
 
 * sono le feature per cui plottare il PDP
 * le altre usate dal modello
@@ -1287,7 +1287,7 @@ Il PDP funziona calcolando la probabilità marginale rispetto alla distribuzione
 
 La funzione può anche essere stimata con il metodo di Monte Carlo:
 
-![Image: image_049](./BdTa_images/image_049.png)
+![EXPLAINABLE AI](./BdTa_images/image_049.png)
 
 Che è l’equivalente di aggregare tutte le curve delle ICE plot
 
@@ -1311,7 +1311,7 @@ I tre suggeriscono di splittare il dataset a metà e swappare i valori delle fea
 
 Stimare il PFI su dati non utilizzati per l'addestramento del modello per evitare risultati eccessivamente ottimistici, soprattutto con modelli di overfitting. Il PFI sui dati di addestramento può erroneamente evidenziare caratteristiche irrilevanti come importanti a causa dell'overfitting del modello.
 
-![Image: image_050](./BdTa_images/image_050.png)
+![EXPLAINABLE AI](./BdTa_images/image_050.png)
 
 Essendo che ci sono caratteristiche che fra loro sono dipendenti, lo shuffling può produrre punti irrealisti o improbabili che poi verranno usati per il calcolo della PFI. La versione marginale ignora queste dipendenze => versione condizionale che campiona dalla distribuzione ) invece che da quella marginale. In questo modo abbiamo punti più reali.
 
@@ -1324,7 +1324,7 @@ L'importanza delle caratteristiche condizionali ha un'interpretazione diversa da
 
 Il LOCO, è simile alla PFI, ma i valori inziali della feature j vengono sostituiti alla media, mediana o zero aggirando il riaddestramento del modello base F. L’errore di previsione del modello Fj riaddestrato su j viene confrontato con l’errore di predizione del modello F, rimuovendo una variabile per volta e ri-addestrando il modello per osservare quanto peggiorano le prestazioni. Misura quanto ogni singola variabile contribuisce alla performance del modello.
 
-![Image: image_051](./BdTa_images/image_051.png)
+![EXPLAINABLE AI](./BdTa_images/image_051.png)
 
 # **FAIRNESS**
 
@@ -1336,7 +1336,7 @@ Questo è un problema perché il modello trovando questi pattern discriminatori 
 * **tecnici**, che dipende dalle decisioni che facciamo quando prepariamo il modello per l’addestramento. Facciamo assunzioni sbagliate, non comprendiamo bene o dati e li manipoliamo in modo sbagliato, realtà poco o per nulla modellate ecc…
 * **emergenti**, derivanti da distorsioni che nei dati non sono stati notati e che emergono quando li usano per addestrare il modello
 
-**![Image: image_052](./BdTa_images/image_052.png)**
+**![FAIRNESS](./BdTa_images/image_052.png)**
 
 I modelli di ML non sono delle pipeline neutre, il problema nasce già quando effettuiamo una misurazione del mondo che osserviamo perché aggiungiamo soggettività che vanno ad inficiare le decisioni del modello visto che si allena su quei dati che sono contaminati da nostre assunzioni e incomprensioni.
 
@@ -1362,11 +1362,11 @@ l(0, 1) = l(1, 0) = 1 TP=TN
 
 l(1, 1) = l(0, 0) = 0. FN=FP
 
-![Image: image_053](./BdTa_images/image_053.png)
+![FAIRNESS](./BdTa_images/image_053.png)
 
 (L’1/2 dipende dalla definizione della loss, può essere diveso)
 
-![Image: image_054](./BdTa_images/image_054.png)
+![FAIRNESS](./BdTa_images/image_054.png)
 
 dove:
 
@@ -1386,7 +1386,7 @@ Un particolare gruppo demografico (𝐴 = 𝑎) può essere sovrarappresentato o
 
 Formalmente significa:
 
-![Image: image_055](./BdTa_images/image_055.png)
+![FAIRNESS](./BdTa_images/image_055.png)
 
 **Equalized odds**
 
@@ -1400,7 +1400,7 @@ Garantisce che il modello **tratta equamente l’informazione tra gruppi**, perc
 
 **Bias Mitigation**
 
-![Image: image_056](./BdTa_images/image_056.png)
+![FAIRNESS](./BdTa_images/image_056.png)
 
 Gli **algoritmi di pre-elaborazione** comportano la modifica del set di dati prima dell'addestramento del modello per rimuovere o ridurre il bias presente nei dati. Gli algoritmi di pre-elaborazione sono utili quando il bias nei dati è noto o può essere facilmente identificato. Il principale vantaggio della pre-elaborazione è che è indipendente dal modello, permettendo flessibilità nella scelta dei classificatori in base ai requisiti applicativi.
 
@@ -1503,7 +1503,7 @@ Se la confidenza della regola supera la **soglia minima di confidenza** predefin
 
 **Potatura basata sulla confidenza**: se una regola ha una bassa confidenza, tutte le regole generate da essa che hanno lo stesso antecedente ma un conseguente più ampio avranno una confidenza non superiore.
 
-![Image: image_057](./BdTa_images/image_057.png)
+![APRIORI ALGORITHM](./BdTa_images/image_057.png)
 
 IL problema dell’algoritmo a priori è la quantità di memoria di cui ha bisogno per memorizzare i singoli elementi e le coppie
 
@@ -1517,7 +1517,7 @@ Bit = 1 →bucket è frequente; Bit = 0 →bucket è poco frequente
 
 Alla regola della monotonicità, non si considerano frequenti anche gli hash che non superano una certa soglia di supporto. Però non possiamo dire che, se l’hash non è frequente anche i singoli lo sono.
 
-![Image: image_058](./BdTa_images/image_058.png) ![Image: image_059](./BdTa_images/image_059.png)
+![PCY (Park, Chen, and Yu) ALGORITHM](./BdTa_images/image_058.png) ![PCY (Park, Chen, and Yu) ALGORITHM](./BdTa_images/image_059.png)
 
 #### **LIMITED-PASS ALGORTIHM**
 
@@ -1561,7 +1561,7 @@ Una prima misura di similarità è quella di Jaccard. La similarità di Jaccard 
 
 Questa misura può essere applicata in molte applicazioni, una di queste è la similarità fra i documenti.
 
-![Image: image_060](./BdTa_images/image_060.png)
+![Finding Similar Items](./BdTa_images/image_060.png)
 
 ## **5.1 Shingling**
 
@@ -1579,7 +1579,7 @@ Anche con un k adeguato le operazioni da svolgere possono essere troppe e quindi
 
 Una soluzione potrebbe essere quella di applicare la classica funzione di hashing, ma questa non conserva la similarità durante la trasformazione.
 
-![Image: image_061](./BdTa_images/image_061.png)![Image: image_062](./BdTa_images/image_062.png)
+![5.2 Hashing Shingles](./BdTa_images/image_061.png)![5.2 Hashing Shingles](./BdTa_images/image_062.png)
 
 Una soluzione migliore è quella
 
@@ -1596,7 +1596,7 @@ Essendo che la matrice è sparsa perché ci sono elementi che non hanno niente i
 
 sim\_jaccard= ==
 
-![Image: image_063](./BdTa_images/image_063.png)
+![5.2 Hashing Shingles](./BdTa_images/image_063.png)
 
 Consideriamo la probabilità h(D1) = h(D2). Data una permutazione random delle righe e procedendo dall’alto, la probabilità di incontrare una riga di tipo X prima di Y è . Se la prima riga è X, allora sicuramente h(D1) = h(D2).; se la prima è Y l'insieme con un 1 ottiene quella riga come valore minhash, mentre l'insieme con uno 0 in quella riga ottiene sicuramente una riga più in basso nell'elenco permutato. Quindi, sappiamo che h(S1) ≠ h(S2) se incontriamo per la prima volta una riga di tipo Y.
 
@@ -1617,13 +1617,13 @@ Invece di scegliere N permutazioni casuali di righe, scegliamo N a caso funzioni
   + Se ha 0 nella riga *r*, non fare nulla.
   + se ha 1 nella riga *r*, allora per ogni *i* = 1, 2, . . ., n sostituiamo a SIG(i,c) il minore tra il valore corrente di SIG(i, c) e Hi(r).
 
-![Image: image_064](./BdTa_images/image_064.png)
+![5.2 Hashing Shingles](./BdTa_images/image_064.png)
 
-![Image: image_065](./BdTa_images/image_065.png)![Image: image_066](./BdTa_images/image_066.png)![Image: image_067](./BdTa_images/image_067.png)
+![5.2 Hashing Shingles](./BdTa_images/image_065.png)![5.2 Hashing Shingles](./BdTa_images/image_066.png)![5.2 Hashing Shingles](./BdTa_images/image_067.png)
 
-![Image: image_068](./BdTa_images/image_068.png)![Image: image_069](./BdTa_images/image_069.png)![Image: image_070](./BdTa_images/image_070.png)
+![5.2 Hashing Shingles](./BdTa_images/image_068.png)![5.2 Hashing Shingles](./BdTa_images/image_069.png)![5.2 Hashing Shingles](./BdTa_images/image_070.png)
 
-![Image: image_071](./BdTa_images/image_071.png)
+![5.2 Hashing Shingles](./BdTa_images/image_071.png)
 
 Più permutazioni facciamo e più ci avviciniamo alla similarità di Jaccard. Se non ne abbiamo abbastanza facciamo delle approssimazioni
 
@@ -1633,7 +1633,7 @@ Questa tecnica può essere velocizzata facendo un troncamente del numero di perm
 
 Anche con queste ottimizzazioni, trovare documenti simili può essere computazionalmente complesso se il numero di coppie di documenti è troppo alto, anche se non ci sono troppi documenti.
 
-![Image: image_072](./BdTa_images/image_072.png)Con la tecnica di **locality-sensitive hashing** (**LSH**) siamo in grado di ridurre i confronti che dobbiamo effettuare per trovare i documenti simili.
+![5.3 Locality-Sensitive Hashing](./BdTa_images/image_072.png)Con la tecnica di **locality-sensitive hashing** (**LSH**) siamo in grado di ridurre i confronti che dobbiamo effettuare per trovare i documenti simili.
 
 L’idea alla base è di dividere la matrice delle signatures in ***b*** **bande** ognuno con ***r*** **righe**.Ogni banda ha una propria funzione di hash che prende i vettori ***r*** e gli hasha in un **bucket** il cui numero viene scelto sulla base delle performance, facendo varie prove. I documenti che hanno la stessa signature, ma che appartengono a bande diverse, non saranno hashate nello stesso bucket.
 
@@ -1657,7 +1657,7 @@ Cambiare e permette di regolare il **punto di soglia** di similarità:
 * più bande → più permissivo,
 * più righe per banda → più severo.
 
-![Image: image_073](./BdTa_images/image_073.png)
+![5.3 Locality-Sensitive Hashing](./BdTa_images/image_073.png)
 
 **Parametri consigliati**
 
@@ -1689,7 +1689,7 @@ I **modelli di information/text retrieval** permettono all’utente di formulare
 
 Quindi dato un insieme ***C*** di documenti dai quali si costruirà il vocabolario ***V*** del modello di retrieval, l’obiettivo è quello che data una query o un insieme di query ***Q*** di ottenere i documenti rilevanti per quella query ***R(q)***. Di solito si considera un’approssimazione ***R’(q)*** perché la rilevanza è un criterio abbastanza soggettivo sulla base della persona che analizza i documenti.
 
-![Image: image_074](./BdTa_images/image_074.png)
+![Text Analysis](./BdTa_images/image_074.png)
 
 In generale i documenti vengono rappresentate tramite una **matrice termine documenti** o **bag of word**, dove sulle colonne troviamo i documenti e sulle righe le parole del vocabolario. Nella intersezione è rappresentata una informazione sulla presenza o meno della parola in quel documento.
 
@@ -1707,31 +1707,31 @@ Avere la frequenza come rappresentazione è un problema perché ci sono parole c
 
 Definiamo la frequenza di una parola nella collezione di documenti come:
 
-![Image: image_075](./BdTa_images/image_075.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_075.png)
 
 La **document frequency *ni*** di un termine ki è il numero di documenti in cui appare. È utile a capire la genericità/specificità di un termine nella collezione. Un modo per rappresentare la frequenza è quello del **TF-IDF term frequency- Inverse document frequency** che penalizza le parole troppo frequenti in modo da far scendere di ranking i documenti che le contengono in modo di avere in come documenti più rilevanti, più specifici.
 
-![Image: image_076](./BdTa_images/image_076.png)La frequenza può essere normalizzata perché altrimenti troppo dipendente dalla lunghezza dei documenti e quindi verrebbero considerati più importanti anche se non lo sono.
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_076.png)La frequenza può essere normalizzata perché altrimenti troppo dipendente dalla lunghezza dei documenti e quindi verrebbero considerati più importanti anche se non lo sono.
 
-![Image: image_077](./BdTa_images/image_077.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_077.png)
 
 Ci sono altre tecniche di normalizzazione come **BM25 (Best Matching 25) Transformation**. Il termine cresce **non linearmente** con la frequenza in modo da evitare di dare troppo peso ai termini ripetuti. Idocumenti lunghi non vengono penalizzati né favoriti eccessivamente.
 
-![Image: image_078](./BdTa_images/image_078.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_078.png)
 
 La TF viene attenuata grazie all’IDF che misura quanto un termine è informativo, cioè quanto aiuta a distinguere i documenti. Per ogni documelnto la IDF è definita come:
 
-![Image: image_079](./BdTa_images/image_079.png)![Image: image_080](./BdTa_images/image_080.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_079.png)![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_080.png)
 
 Il peso per ogni parola è definito come:
 
-![Image: image_081](./BdTa_images/image_081.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_081.png)
 
 Nello spazio vettoriale il documento è rappresentato come
 
-![Image: image_082](./BdTa_images/image_082.png)![Image: image_083](./BdTa_images/image_083.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_082.png)![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_083.png)
 
-![Image: image_084](./BdTa_images/image_084.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_084.png)
 
 Utilizziamo come misura di similarità la **cosine** **similarity** perché è indipendente dalla lunghezza del documento; quindi, documenti simili anche se hanno lunghezze diverse saranno considerati lo stesso importanti. Usando metriche come la distanza euclidea o Manhattan, se un documento fosse troppo lungo rispetto alla query potrebbe non essere considerato simile e quindi irrilevante.
 
@@ -1743,7 +1743,7 @@ La lunghezza di un documento può essere un problema perché sarebbero i favorit
 
 L’idea è che i documenti più lunghi non dovrebbero essere penalizzati o favoriti in modo lineare. La **pivoted normalization** cerca un punto di equilibrio, **pivot**, nella lunghezza media dei documenti.
 
-![Image: image_085](./BdTa_images/image_085.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_085.png)
 
 * Se , il fattore di normalizzazione ≈ 1 → nessuna correzione.
 * Se , il denominatore cresce → il peso viene ridotto.
@@ -1758,14 +1758,14 @@ In altre parole:
   + Se invece impostiamo **b** a un valore diverso da zero, il valore del normalizzatore sarà più alto per i documenti più lunghi della media, e più basso per quelli più corti.
   + Regolando **b** (da 0 a 1), possiamo quindi controllare il grado di normalizzazione della lunghezza.
 
-![Image: image_086](./BdTa_images/image_086.png)
+![6.2 MODELLO A SPAZI VETTORIALI](./BdTa_images/image_086.png)
 
 ## **6.3 MODELLI PROBABILISTICI**
 
 Nei **modelli probabilistici**, la funzione di ranking viene definita sulla base della **probabilità che un determinato documento *d* sia rilevante per una query *q***, cioè
 dove **R ∈ {0, 1}** è una variabile casuale binaria che indica la rilevanza (1 = rilevante, 0 = non rilevante).
 
-![Image: image_087](./BdTa_images/image_087.png)La distribuzione delle frequenze delle parole è **fortemente sbilanciata**:
+![6.3 MODELLI PROBABILISTICI](./BdTa_images/image_087.png)La distribuzione delle frequenze delle parole è **fortemente sbilanciata**:
 
 * poche parole hanno **frequenze molto alte**,
 * mentre **molte parole** compaiono **con frequenze molto basse**.
@@ -1789,35 +1789,35 @@ I modelli di linguaggio sono modelli probabilistici che assegnano una probabilit
 
 L’obiettivo è calcolare la probabilità di una frase che è definita come:
 
-![Image: image_088](./BdTa_images/image_088.png)
+![6.3.1 Language model](./BdTa_images/image_088.png)
 
 E quindi la probabilità che una parola appaia date le precedenti:
 
-![Image: image_089](./BdTa_images/image_089.png)
+![6.3.1 Language model](./BdTa_images/image_089.png)
 
 Per calcolare la probabilità condizionata, applichiamo la **chain rule per le probabilità** definita come:
 
-![Image: image_090](./BdTa_images/image_090.png)
+![6.3.1 Language model](./BdTa_images/image_090.png)
 
-![Image: image_091](./BdTa_images/image_091.png)
+![6.3.1 Language model](./BdTa_images/image_091.png)
 
 Dal punto di vista computazionale è troppo complesso da fare per via dell’elevato numero di frasi che possiamo avere per definire la probabilità condizionata. Una soluzione secondo l’**assunzione Markoviana** è che la probabilità di una parola dipende solo da un numero limitato di parole precedenti e no da tutte. In questo caso:
 
-![Image: image_092](./BdTa_images/image_092.png)![Image: image_093](./BdTa_images/image_093.png)
+![6.3.1 Language model](./BdTa_images/image_092.png)![6.3.1 Language model](./BdTa_images/image_093.png)
 
 dove k indica il numero di parole precedenti che consideriamo per produrre la prossima. Quindi usiamo un approccio basato su N-grammi. Questa semplificazione a dei limiti perché perdiamo delle informazioni di contesto, considerandone uno limitato, perché alcune parole all’interno del testo possono dipendere anche se sono molto lontano fra loro.
 
 Per il calcolo della probabilità nel caso degli N-grammi, la calcoliamo tramite la **Maximum likehood estimate MLE**, definita come:
 
-![Image: image_094](./BdTa_images/image_094.png)
+![6.3.1 Language model](./BdTa_images/image_094.png)
 
-![Image: image_095](./BdTa_images/image_095.png)
+![6.3.1 Language model](./BdTa_images/image_095.png)
 
 Il limite della MLE e che, se un N-gramma non è mai apparso allora la MLE=0. Allora usiamo lo **stimatore di Laplace** che consiste nell’aggiungere a tutte le probabilità una piccola quantità per evitare valori nulli
 
-![Image: image_096](./BdTa_images/image_096.png)
+![6.3.1 Language model](./BdTa_images/image_096.png)
 
-![Image: image_097](./BdTa_images/image_097.png)
+![6.3.1 Language model](./BdTa_images/image_097.png)
 
 Un secondo problema è che effettuando dei prodotti il calcolo computazionale per contesti molto lunghi può essere pesante. Allora si trasformarmi il prodotto in somma passando in uno spazio logaritmico.
 
@@ -1853,7 +1853,7 @@ tale che |q| = *n*. La funzione di punteggio o classificazione è quindi la prob
 
 Ila funzione di punteggio del documento per una certa query è definita come:
 
-![Image: image_098](./BdTa_images/image_098.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_098.png)
 
 Utilizzando il logaritmo manteniamo l'ordine di questi documenti e contemporaneamente risolviamo il problema dell'underflow.
 
@@ -1877,13 +1877,13 @@ Un'idea molto utile per il recupero è quella di lasciare che la probabilità di
 
 Formalmente:
 
-![Image: image_099](./BdTa_images/image_099.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_099.png)
 
 Se la parola venisse visualizzata nel documento, la probabilità sarebbe scontata
 
 Stima MLE *prevista.* Altrimenti, se la parola non viene visualizzata nel documento, lasceremoche la probabilità sia proporzionale alla probabilità della parola nella raccolta *p(w* | *C)*, con il coefficiente *αd* che controlla la quantità di massa di probabilità che assegniamo. Sostituendo otteniamo:
 
-![Image: image_100](./BdTa_images/image_100.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_100.png)
 
 In questa formula, abbiamo una somma su tutte le parole di query, scritta sotto forma di somma sul vocabolario del corpus, ma in realtà stiamo sommando le parole di query, poiché ogni parola è ponderata in base alla sua frequenza nella query.
 
@@ -1898,7 +1898,7 @@ Possiamo quindi riscrivere la seconda somma (delle parole di query non trovate i
 
 Questo è in realtà molto utile, poiché parte della somma su tutti w ∈ V può ora essere scritta come |q| log αd. Inoltre, la somma delle parole di query corrispondenti in d è in termini di parole che osserviamo nella query. Proprio come nel modello dello spazio vettoriale, ora siamo in grado di calcolare una somma di termini nell'intersezione del vettore di query e del vettore del documento.
 
-![Image: image_101](./BdTa_images/image_101.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_101.png)
 
 Se analizziamo più approfonditamente questa riscrittura, possiamo vedere come ci offrirebbe due vantaggi.
 
@@ -1939,17 +1939,17 @@ Se impostiamo μ a una costante, l'effetto è che un documento lungo otterrebbe 
 
 Questo smoothing può essere inteso come un'interpolazione dinamica dei coefficienti. Un altro modo per comprendere questa formula, ancora più facile da ricordare, è riscrivere questo metodo di smoothing in questa forma
 
-![Image: image_102](./BdTa_images/image_102.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_102.png)
 
-![Image: image_103](./BdTa_images/image_103.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_103.png)
 
-![Image: image_104](./BdTa_images/image_104.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_104.png)
 
-![Image: image_105](./BdTa_images/image_105.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_105.png)
 
-![Image: image_106](./BdTa_images/image_106.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_106.png)
 
-![Image: image_107](./BdTa_images/image_107.png)
+![6.3.2 The Query Likelihood Retrieval Model](./BdTa_images/image_107.png)
 
 # **Computational Lexical Semantics**
 
@@ -1986,7 +1986,7 @@ Nella **linguistica computazionale** si adotta una logica simile: il **significa
 
 Per rappresentare tutto questo si usa **WordNet** un database lessicale che crea un grafo fra le parole e le relazioni che esistono fra loro.
 
-![Image: image_108](./BdTa_images/image_108.png)Ogni nodo è chiamato **synset** ed è un raggruppamento di parole che hanno significato simile. NON rappresenta un concetto, anche se lo si può intendere dalle parole che appartengono al synset. Ogni synset è formato da un **glossis** che fornisce definizioni, esempi di uso e il PoS. Sno presenti anche le *relazioni* con le altre parole che sono modellate dagli archi.
+![7.1 WORDNET](./BdTa_images/image_108.png)Ogni nodo è chiamato **synset** ed è un raggruppamento di parole che hanno significato simile. NON rappresenta un concetto, anche se lo si può intendere dalle parole che appartengono al synset. Ogni synset è formato da un **glossis** che fornisce definizioni, esempi di uso e il PoS. Sno presenti anche le *relazioni* con le altre parole che sono modellate dagli archi.
 
 WordNet è alla base di molti compiti NLP:
 
@@ -2043,23 +2043,23 @@ Ci sono due principali modi di rappresentazione degli embeddings:
 
 Rappresentiamo tramite una matrice **term-document** quanto spesso la parola occorre nel documento, oppure tramite una **term-term matrix** che rappresenta come le parole co-occorrono fra loro.
 
-![Image: image_109](./BdTa_images/image_109.png)![Image: image_110](./BdTa_images/image_110.png)
+![7.2.1 Rappresentazione vettoriali sparse](./BdTa_images/image_109.png)![7.2.1 Rappresentazione vettoriali sparse](./BdTa_images/image_110.png)
 
 La matrice è di dimensione VxD, dove sulle colonne ci sono i documenti, mentre sulle righe le parole del vocabolario. Nelle intersezioni troviamo il numero di volte che la parola appare nel documento, la frequenza.
 
 La matrice **term-context matrix** è di dimensione VxV. Nelle celle della matrice è rappresentato il numero di volte che le parole co-occorrono nello stesso documento.
 
-![Image: image_111](./BdTa_images/image_111.png)
+![7.2.1 Rappresentazione vettoriali sparse](./BdTa_images/image_111.png)
 
 Entrambe le rappresentazioni si traducono in vettori nello spazio e per rappresentare le frequenze possiamo usare la TF-IDF e come misura di similarità, la cosine similarity. Un’altra rappresentazione può essere quella della **pointise mutual information** che misura quanto spesso due eventi x e y occorrono comparando cosa ci aspetteremmo se fossero indipendenti. La PMIè definita come :
 
 La PMI va a [-inf; +inf]. Valori negativi indicano che la co-occorrenza avviene meno di quanto ci aspettiamo, ma non ci da informazioni utili per creare le relazioni semantiche. Allora con Le co-occorrenze rare o casuali non vengono amplificate negativamente, evitando rumore nella matrice. Le co-occorrenze rare o casuali non vengono amplificate negativamente, evitando rumore nella matrice.
 
-![Image: image_112](./BdTa_images/image_112.png)
+![7.2.1 Rappresentazione vettoriali sparse](./BdTa_images/image_112.png)
 
 Se avessimo una matrice term-context, fij è il numero di volte che la parola occorre nel contesto.
 
-![Image: image_113](./BdTa_images/image_113.png)
+![7.2.1 Rappresentazione vettoriali sparse](./BdTa_images/image_113.png)
 
 Con queste rappresentazioni otteniamo **vettori sparsi e lunghi**, perché ogni parola co-occorre solo con una parte limitata del vocabolario. Questo rende i calcoli **pesanti e poco efficienti**.
 
@@ -2093,7 +2093,7 @@ dove:
 4. V matrice delle **relazioni tra documenti e concetti**, di dimensione NxK.
 5. M sono i documenti, N i termini e K i concetti che corrisponde al rank(A)
 
-![Image: image_114](./BdTa_images/image_114.png)
+![7.2.2 Latent semantic analysis](./BdTa_images/image_114.png)
 
 La SVD trova le **direzioni principali** in cui i dati variano maggiormente e le separa dal “rumore”. In pratica:
 
@@ -2102,13 +2102,13 @@ La SVD trova le **direzioni principali** in cui i dati variano maggiormente e le
 
 Ogni parola o documento viene proiettato in uno **spazio semantico di dimensione** . Le **componenti principali** catturano le associazioni semantiche più forti. Le informazioni irrilevanti o casuali vengono eliminate
 
-![Image: image_115](./BdTa_images/image_115.png)Invece di usare due coordinate (x,y) per descrivere le posizioni dei punti, usiamo solo una coordinata z • La posizione del punto è la sua posizione lungo il vettore v1, ma come lo scegliamo? Ridurciamo al minimo l'errore di ricostruzione
+![7.2.2 Latent semantic analysis](./BdTa_images/image_115.png)Invece di usare due coordinate (x,y) per descrivere le posizioni dei punti, usiamo solo una coordinata z • La posizione del punto è la sua posizione lungo il vettore v1, ma come lo scegliamo? Ridurciamo al minimo l'errore di ricostruzione
 
-![Image: image_116](./BdTa_images/image_116.png)
+![7.2.2 Latent semantic analysis](./BdTa_images/image_116.png)
 
 U :Fornisce le coordinate dei punti nell'asse di proiezione
 
-![Image: image_117](./BdTa_images/image_117.png)
+![7.2.2 Latent semantic analysis](./BdTa_images/image_117.png)
 
 Usando solo i primi **k** valori singolari, si ottiene una **matrice ridotta** , chiamata , in cui ogni riga (una per parola) ha **k dimensioni**.
 
@@ -2144,7 +2144,7 @@ Si utilizza la regressione logistica per addestrare un classificatore in grado d
 
 I pesi appresi dal modello diventano le rappresentazioni vettoriali (embeddings) delle parole.
 
-![Image: image_118](./BdTa_images/image_118.png)
+![7.2.3 Word embeddings](./BdTa_images/image_118.png)
 
 Si addestra un classificatore a cui vengono forniti coppie (parola, contesto), in modo che il modello assegni a ciascuna coppia una probabilità che essa rappresenti un contesto:
 
@@ -2158,7 +2158,7 @@ Per la similarità calcoliamo la cosine similarity visto che sono vettori che pe
 
 La funzione di loss usato è la seguente:
 
-![Image: image_119](./BdTa_images/image_119.png)
+![7.2.3 Word embeddings](./BdTa_images/image_119.png)
 
 Usiamo lo **stochastic gradient descent (SGD)** per addestrare il modello e ottenere gli embedding per ogni parola target *t* e per ogni parola di contesto che vengono modificati iterativamente per massimizzare la funzione di loss.
 
@@ -2179,7 +2179,7 @@ Una proprietà semantica fondamentale degli **embedding** è la loro capacità d
 
 In pratica, le relazioni semantiche si manifestano **come relazioni geometriche tra vettori**.Ad esempio, nel celebre caso:
 
-![Image: image_120](./BdTa_images/image_120.png)Questo significa che la differenza tra *king* e *man* rappresenta una relazione concettuale (“essere di genere maschile”), e aggiungendo *woman* si ottiene un termine semanticamente analogo ma femminile (*queen*).
+![7.2.3 Word embeddings](./BdTa_images/image_120.png)Questo significa che la differenza tra *king* e *man* rappresenta una relazione concettuale (“essere di genere maschile”), e aggiungendo *woman* si ottiene un termine semanticamente analogo ma femminile (*queen*).
 
 Gli embedding quindi non memorizzano solo le parole, ma anche **le relazioni latenti** tra di esse come genere, tempo verbale, grado, o categorie concettuali — in modo puramente **vettoriale e continuo**.
 
@@ -2187,7 +2187,7 @@ Gli embedding quindi non memorizzano solo le parole, ma anche **le relazioni lat
 
 È possibile creare modelli di linguaggio più complessi rispetto al semplice LM basato sulla probabilità bayesiana in cui bisognava modellare esplicitamente la distribuzione e la dipendenza fra le parole. Con le NN è possibile apprendere una funzione che modella dinamicamente la distribuzione delle parole e le relazioni che esistono fra esse.
 
-![Image: image_121](./BdTa_images/image_121.png)
+![LLM](./BdTa_images/image_121.png)
 
 Un primo approccio consisteva nell’andare a creare un dataset da porre in input alla rete che si basa su statistiche della frase messa in input. Il principale problema era la creazione del dataset che non sempre rappresentava informazioni utili per il problema da risolvere.
 
@@ -2199,11 +2199,11 @@ Una soluzione migliore è stata quella di porre in input gli embeddings delle pa
 
 I LM modellavano la probabilità di apparire di una parola data una certa sequenza di parole apparse in precedenza. Lo stesso viene fatto con le NN nella fase di forward della rete, ma stavolta le parole sono gli embeddings che permettono una maggiore generalizzazione.
 
-![Image: image_122](./BdTa_images/image_122.png)
+![LLM](./BdTa_images/image_122.png)
 
 L’input (o più) può essere considerato con una rappresentazione one-hot e moltiplicandolo per la matrice dei pesi degli embeddings selezioniamo la rega rilevante per quella parola. In questo modo creiamo l’embeddings layer che facendolo processare dalla rete produrrà la probabilità della distribuzione sulle parole.
 
-![Image: image_123](./BdTa_images/image_123.png)
+![LLM](./BdTa_images/image_123.png)
 
 A ogni passo temporale t la rete calcola un embedding d-dimensionale per ciascuno degli N token di contesto (moltiplicando un vettore one-hot per la matrice di embedding E) e concatena i tre per ottenere l'embedding e. Questo embedding e viene moltiplicato per la matrice dei pesi W e quindi viene applicata una funzione di attivazione elemento per elemento per produrre il livello nascosto h, che viene poi moltiplicato per un'altra matrice dei pesi U. Un livello softmax predice a ogni nodo di output i la probabilità che la parola successiva wt sia la parola del vocabolario Vi.
 
@@ -2219,7 +2219,7 @@ Alla classica architettura del trasformer viene aggiunta un’altra componente, 
 
 **Language Modelling Head** che ha il compito di produrre una distribuzione di probabilità sui token del vocabolario per la prossima parola.
 
-![Image: image_124](./BdTa_images/image_124.png)
+![LLM](./BdTa_images/image_124.png)
 
 La prima componente è un linear layer che ha il compito di fare una proiezione dall’output che rappresenta l’ultima componente dell’embeddings prodotto dall’ultimo layer del trasformer ([1xd]) al vettore di logit, o score vectore, che ha un singolo score per ogni token del vocabolario ([1xV]).
 
@@ -2237,7 +2237,7 @@ Possiamo usare queste probabilità per fare cose come assegnare una probabilità
 
 Il modo più semplice per generare token è quella della **greedy deconding** con il quale prendiamo la parola con la probabilità maggiore:
 
-![Image: image_125](./BdTa_images/image_125.png)
+![LLM](./BdTa_images/image_125.png)
 
 Fa una scelta localmente ottimale, indipendentemente dal fatto che si riveli o meno la scelta migliore a posteriori. Questo rende il modello estremamente prevedibile e il testo risulta essere generico e ripetitivo.
 
@@ -2245,11 +2245,11 @@ Si può optare per un **random sampling** che estrae **casualmente** una parola 
 
 Introduce **variazione e creatività** nella generazione e permette di evitare che il testo si blocchi su ripetizioni monotone, cosa che succede con il greedy decoding. Anche se può generare parole **improbabili o incoerenti** e di conseguenza la qualità del testo può essere molto variabile, specialmente se le probabilità sono uniformi o simili tra molte parole.
 
-![Image: image_126](./BdTa_images/image_126.png)
+![LLM](./BdTa_images/image_126.png)
 
 Un’altra tecnica è quella del **temperature sampling** che consiste nello scalare la distribuzione di probabilità prodotta dalla softmax di un fattore .
 
-![Image: image_127](./BdTa_images/image_127.png)
+![LLM](./BdTa_images/image_127.png)
 
 Il risultato è che abbiamo meno probabilità di generare token con una probabilità molto bassa e più probabilità di generare token con una probabilità più alta.
 
@@ -2287,17 +2287,17 @@ Invece, l’**encoder-decoder** accetta come input una sequenza di token e resti
 
 dall'input. Le architetture encoder-decoder vengono utilizzate anche per il riconoscimento vocale, dove l'input è costituito da token che rappresentano il parlato e l'output da token che rappresentano il testo.
 
-![Image: image_128](./BdTa_images/image_128.png)
+![LLM](./BdTa_images/image_128.png)
 
 **Pretraining LLM**
 
 Il pretraining del modello (SSL) consiste nell’allenare il modello su una grande quantità di corpora text, che non è necessario etichettare, per imparare le relazioni che esistono fra le parole. L’obiettivo è sempre quello di minimizzare la funzione di loss che per un LLM è definita come:
 
-![Image: image_129](./BdTa_images/image_129.png)
+![LLM](./BdTa_images/image_129.png)
 
 è la distrubuzione per conoscere la parola successiva ed è rappresentatacome un one-hot vector che avrà 1 per la parola che predirà. Quindi al tempo t la CEL può essere semplificata come la negative log probability che il modello assegni alla prossima parola:
 
-![Image: image_130](./BdTa_images/image_130.png)
+![LLM](./BdTa_images/image_130.png)
 
 Ad ogni posizione t dell’input il modello prende la sequenza e la usa per calcolare la distribuzione per . Per la , diamo al modello la sequenza per stima la sua probabilità. Questa idea secondo cui forniamo sempre al modello la sequenza cronologica corretta per predire la parola successiva ed è chiamata **teacher forcing**.
 

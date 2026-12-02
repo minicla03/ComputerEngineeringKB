@@ -12,11 +12,11 @@ I grafi sono strutture matematiche discrete che rappresentano insiemi di oggetti
 
 Un grafo in cui ogni arco collega due vertici diversi e in cui nessun arco collega la stessa coppia di vertici è chiamato **grafo semplice**, quindi un grafo semplice è un grafo che non contiene né loop (archi che collegano un vertice a se stesso) né archi multipli (più di un arco che collega la stessa coppia di vertici).
 
-![alt text](./assets/image.png)
+![Graph Theory](./assets/image.png)
 
 I grafi che possono avere più archi che collegano gli stessi vertici sono chiamati **multigrafi**. Quando ci sono m archi diversi associati alla stessa coppia non ordinata di vertici ${u, v}$, diciamo anche che ${u, v}$ è un arco di molteplicità $m$.
 
-![alt text](./assets/image-1.png)
+![Graph Theory](./assets/image-1.png)
 
 Un arco che collega un vertice a se stesso è chiamato **loop**. Un grafo che può avere loop è chiamato **pseudografo**.
 
@@ -58,7 +58,7 @@ Il **grado totale di un vertice** $v$, definito come la somma del suo grado entr
 Un grafo semplice $G = (V, E)$ si dice **bipartito** se l'insieme dei suoi vertici $V$ può essere partizionato in due sottoinsiemi disgiunti $V_1$ e $V_2$ tali che ogni arco in $E$ colleghi un vertice di $V_1$ con un vertice di $V_2$.
 In termini formali, per ogni arco $\{u, v\} \in E$, si ha che:$u \in V_1$ e $v \in V_2$, oppure$u \in V_2$ e $v \in V_1$.Quando questa condizione è soddisfatta, la coppia $(V_1, V_2)$ viene chiamata bipartizione dell'insieme dei vertici $V$.2.
 
-![alt text](image.png)
+![Bipartite Graphs](image.png)
 
 La caratteristica distintiva di un grafo bipartito è che non esistono archi che colleghino due vertici appartenenti allo stesso sottoinsieme. Se $u, w \in V_1$, allora $\{u, w\} \notin E$. Se $v, z \in V_2$, allora $\{v, z\} \notin E$. In pratica, i vertici all'interno di $V_1$ (o $V_2$) non comunicano mai direttamente, ma solo attraverso i vertici dell'altro sottoinsieme. Questa struttura è particolarmente utile in molte applicazioni, come la modellazione di relazioni tra due gruppi distinti di entità (ad esempio, studenti e corsi, o clienti e prodotti).
 

@@ -39,7 +39,7 @@ La **Self-conistency** si basa sul concetto che i compiti di ragionamento comple
 
 Questa tecnica, migliora la CoT, basato su un greedy coding, introducendo un processo di decodifica più robusto che *campiona* molteplici catene di pensiero e *seleziona* la risposta più coerente tra quelle generate.
  
-![alt text](image-2.png){width=70% height=70%}
+![Self-consistency with CoT (CoT-SC)](image-2.png){width=70% height=70%}
 
 Si base sul concetto che più modi di pensare che portano alla stessa risposta corretta aumentano la probabilità che quella risposta sia effettivamente corretta. Inoltre, evita la ripetitività e l'ottimalità locale che affliggono la decodifica avida, mitigando al contempo la stocasticità di una singola generazione campionata. La CoT-SC è una tecnica non supervisionata quindi, non richiede annotazioni umane aggiuntive ed evita qualsiasi addestramento aggiuntivo, modelli ausiliari o messa a punto. 
 

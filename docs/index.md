@@ -2,6 +2,9 @@
 type: master-moc
 tags: [hub, directory]
 created: 2026-02-12
+hide:
+  - navigation
+  - toc
 ---
 
 # 🌐 Engineering KB: Master MOC
@@ -11,43 +14,60 @@ created: 2026-02-12
 
 Benvenuto nel punto di ingresso centrale del tuo secondo cervello tecnico. Questa mappa collega tutte le macro-aree della tua conoscenza.
 
----
-
 ## 🏗️ Aree Principali
 
-### 1. [[./10_Theory/Theory_MOC.md]]
+<div class="grid cards" markdown>
 
-Fondamenta scientifiche e teoriche.
+-   ### 📐 Teoria
 
-### 2. [[./20_Languages/Languages_MOC]]
+    ---
 
-Linguaggi di programmazione e sintassi core.
+    Fondamenta scientifiche e teoriche: algoritmi, strutture dati, reti, sicurezza.
 
-### 3. [[Frameworks_Tools_MOC]]
+    [[Theory_MOC|Apri l'area →]]
 
-Ecosistemi di sviluppo e strumenti specifici.
+-   ### 💻 Linguaggi
 
-### 4. [[Software_Engineering_MOC]]
+    ---
 
-Architettura del software e qualità del codice.
+    Linguaggi di programmazione e sintassi core.
 
-### 5. [[Artificial_Intelligence_MOC]]
+    [[Languages_MOC|Apri l'area →]]
 
-Machine Learning, Deep Learning e AI .
+-   ### 🧰 Framework e Tool
 
-- [[0_Graph_Analytics_MOC]]
-- [[Deep_Learning_MOC]]
-- [[0-Computer_Vision_MOC]]
+    ---
 
----
+    Ecosistemi di sviluppo e strumenti: Android, Spring, Gradle, Maven.
+
+    [[Frameworks_Tools_MOC|Apri l'area →]]
+
+-   ### 🏛️ Software Engineering
+
+    ---
+
+    Architettura del software, design pattern, DevOps e versionamento.
+
+    [[Software_Engineering_MOC|Apri l'area →]]
+
+-   ### 🤖 Intelligenza Artificiale
+
+    ---
+
+    [[0_Agentic_AI_MOC|Agentic AI]] · [[0-Computer_Vision_MOC|Computer Vision]] · [[Deep_Learning_MOC|Deep Learning]] · [[0_Graph_Analytics_MOC|Graph Analytics]] · [[Machine_Learning_MOC|Machine Learning]]
+
+    [[Artificial_Intelligence_MOC|Apri l'area →]]
+
+-   ### 🧬 AI for Biology
+
+    ---
+
+    Self-supervised learning, MIL, foundation model per la patologia computazionale, GNN, apprendimento multimodale.
+
+    [[1_Self_supervised_learning|Inizia dalla prima nota →]]
+
+</div>
 
 ## 📝 Operatività Quotidiana
 
-- **[[00_Inbox]]**: Note rapide e bozze da elaborare.
-- **[[98_Project_Journal]]**: Log delle decisioni tecniche e post-mortem dei progetti.
-
----
-
-## 🛠️ Sistema (Meta)
-
-- **[[99_Meta_MOC]]**: Gestione di template e configurazioni della KB.
+- **[[2026_Learning_Log|Learning Log 2026]]**: log delle decisioni tecniche e dei progetti.

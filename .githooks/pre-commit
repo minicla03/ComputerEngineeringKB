@@ -1,0 +1,17 @@
+#!/bin/sh
+# Hook pre-commit della KB. Attivazione (una volta sola, per clone):
+#   git config core.hooksPath .githooks
+# Comprime le immagini in stage, sistema le descrizioni "alt text", aggiorna il
+# menu del sito e controlla le note modificate. Blocca solo per ERRORI.
+# Per saltarlo una tantum: git commit --no-verify
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+for py in python python3 py; do
+  if command -v "$py" >/dev/null 2>&1; then
+    exec "$py" kb_site.py precommit
+  fi
+done
+
+echo "pre-commit: Python non trovato, controlli saltati." >&2
+exit 0

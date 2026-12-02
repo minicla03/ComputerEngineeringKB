@@ -1,51 +1,51 @@
+"""Crea lo scheletro della KB (cartelle e MOC) dentro docs/.
+
+Non sovrascrive mai file esistenti: si può rilanciare senza rischi.
+"""
+
 import os
 
+ROOT = os.path.dirname(os.path.abspath(__file__))
+DOCS = os.path.join(ROOT, "docs")
+
+# { "cartella relativa a docs/": ["file1.md", ...] }
+STRUCTURE = {
+    "00_Inbox": ["README.md"],
+    "10_Theory": ["Theory_MOC.md"],
+    "20_Languages": ["Languages_MOC.md"],
+    "30_Frameworks_Tools": ["Frameworks_Tools_MOC.md"],
+    "40_Software_Engineering": ["Software_Engineering_MOC.md"],
+    "50_Artificial_Intelligence": ["Artificial_Intelligence_MOC.md"],
+    "98_Project_Journal": ["2026_Learning_Log.md"],
+    "Templates": ["Technical_Note_Template.md"],
+}
+
+NOTE = "# {title}\n\n> Stato: #seed\n\n## Note\n\n- Inizia a scrivere qui...\n"
+
+
 def create_kb_structure():
-    # Definizione della struttura: { "percorso/cartella": ["file1.md", "file2.md"] }
-    structure = {
-        "00_Inbox": ["README.md"],
-        "10_Theory/Algorithms": ["Complexity_Basics.md"],
-        "10_Theory/Data_Structures": ["Trees_and_Graphs.md"],
-        "20_Languages/Python": ["Python_MOC.md"],
-        "20_Languages/Rust": ["Rust_MOC.md"],
-        "30_Frameworks_Tools/Android/assets": [],
-        "30_Frameworks_Tools/Android": ["Android_MOC.md"],
-        "40_Design_Patterns": ["SOLID_Principles.md", "Architecture_Overview.md"],
-        "50_Project_Journal": ["2026_Learning_Log.md"],
-        "99_Meta/Templates": ["Technical_Note_Template.md"]
-    }
+    print("🚀 Inizializzazione Engineering Knowledge Base in docs/ ...")
 
-    print("🚀 Inizializzazione Engineering Knowledge Base...")
-
-    for folder, files in structure.items():
-        # Crea la cartella (e le parent folder se necessario)
-        os.makedirs(folder, exist_ok=True)
-        print(f"📁 Creata cartella: {folder}")
-
-        # Crea i file iniziali
-        for file in files:
-            file_path = os.path.join(folder, file)
+    for folder, files in STRUCTURE.items():
+        path = os.path.join(DOCS, folder)
+        os.makedirs(path, exist_ok=True)
+        print(f"📁 Cartella: docs/{folder}")
+        for name in files:
+            file_path = os.path.join(path, name)
             if not os.path.exists(file_path):
+                title = name.removesuffix(".md").replace("_", " ")
                 with open(file_path, "w", encoding="utf-8") as f:
-                    f.write(f"# {file.replace('.md', '').replace('_', ' ')}\n\n"
-                            f"> Stato: #seed\n\n"
-                            f"## Note\n- Inizia a scrivere qui...")
-                print(f"  📄 Creato file: {file}")
+                    f.write(NOTE.format(title=title))
+                print(f"  📄 Creato: {name}")
 
-    # Creazione file speciali nella root
-    files_root = {
-        "index.md": "# 🧠 Engineering Knowledge Base\n\nBenvenuto nel tuo secondo cervello.",
-        ".gitignore": ".vscode/\n*.exe\n.DS_Store\nnode_modules/",
-        "README.md": "# Engineering KB\n\nGestito con Foam e VS Code."
-    }
+    index = os.path.join(DOCS, "index.md")
+    if not os.path.exists(index):
+        with open(index, "w", encoding="utf-8") as f:
+            f.write("# 🧠 Engineering Knowledge Base\n\nBenvenuto nel tuo secondo cervello.\n")
+        print("📝 Creato: docs/index.md")
 
-    for name, content in files_root.items():
-        if not os.path.exists(name):
-            with open(name, "w", encoding="utf-8") as f:
-                f.write(content)
-            print(f"📝 Creato file di sistema: {name}")
+    print("\n✅ Struttura completata. Poi: python kb_site.py nav per aggiornare il menu.")
 
-    print("\n✅ Struttura completata con successo. Buon coding!")
 
 if __name__ == "__main__":
     create_kb_structure()

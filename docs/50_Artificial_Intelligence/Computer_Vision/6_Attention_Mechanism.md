@@ -10,7 +10,7 @@ Attention can be cinsudere as a measure of similarity computed between a **Query
 
 The computing of attentio are base on the **Scaled Dot-Product Attention**.
 
-![alt text](./assets/image-59.png){width=100% height=50%}
+![Attention Working](./assets/image-59.png){width=100% height=50%}
 
 The input sequence be represented by a matrix $X \in \mathbb{R}^{N \times d}$, where $N$ is the sequence length (number of tokens or patches) and $d$ is the embedding dimension.
 
@@ -47,7 +47,7 @@ $$Z = AV$$
 
 Each row in the output matrix $Z \in \mathbb{R}^{N \times d_v}$ is a weighted sum of the values, where the weights dictate which parts of the sequence are most relevant.
 
-![alt text](./assets/image-58.png)
+![Attention Working](./assets/image-58.png)
 
 !!!note General Formulation of Attention
     The attention mechanism can be generalized to allow for different input sequences for Queries, Keys, and Values. In this case, we have:
@@ -71,11 +71,11 @@ The concatenated result is passed through a linear projection using a learned we
 
 Attention mechanisms take as input all the element of sequences of variable length and produce output sequences of the same length, making them highly flexible for various tasks. The sequence length $N$ determines the dimensions of the attention matrix ($N \times N$), but the learned parameters (the weight matrices $W_Q, W_K, W_V$) are completely independent of $N$. 
 
-![alt text](./assets/image-60.png){width=100% height=50%}
+![Caratheristics of Attention](./assets/image-60.png){width=100% height=50%}
 
 This allow to have an **infinite receptive field**: each output element can attend to all input elements, regardless of their position in the sequence. This is a significant advantage over traditional convolutional or recurrent architectures, which have limited receptive fields and may struggle to capture long-range dependencies.
 
-![alt text](./assets/image-61.png){width=100% height=20%}
+![Caratheristics of Attention](./assets/image-61.png){width=100% height=20%}
 
 ## Positional Encodings
 

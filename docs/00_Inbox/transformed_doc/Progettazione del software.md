@@ -21,9 +21,9 @@ Il progetto ha due dimensioni di gestione:
 
 Mentre la parte tecnica è per lo più lineare, quella gestionale è ciclica e continua per tutta la vita del progetto, perché sulla base di come evolve le varie parti definite possono variare, modificando la gestione.
 
-![Image: image_001](./Progettazione%20del%20software_images/image_001.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_001.png)
 
-![Image: image_002](./Progettazione%20del%20software_images/image_002.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_002.png)
 
 La buona riuscita del progetto non dipende solo dal raggiungimento dell’obiettivo intrinseco del progetto, cioè, soddisfare il cliente nel tempo e con le risorse a disposizione, ma anche da un serie di fattori che il project manager deve considerare. È necessario che effettui una buona attività di monitoraggio del lavoro, valutando specialmente i **rischi** in cui si può incorrere durante la vita del progetto. Un buon project manager deve saper anticipare i rischi e avere già una soluzione pronta per risolverli.
 
@@ -137,21 +137,21 @@ Nel corso del tempo sono state create delle tecniche grafiche per mostrare quest
 
 **METODO GANTT**
 
-**![Image: image_003](./Progettazione%20del%20software_images/image_003.png)CONSIDERAZIONI:**
+**![Progettazione del software](./Progettazione%20del%20software_images/image_003.png)CONSIDERAZIONI:**
 B non può essere anticipato perché ha come vincolo per l’avvio la fine di A; quindi, è possibili solo ritardare il suo avvio. Però possiamo anticipare A, e di conseguenza anticipare B
 
 **CONSIDERAZIONI:**
-anche in questo caso, B non può essere anticipato perché ha come vincolo per l’avvio l’inizio di A; quindi, è possibili solo ritardare il suo avvio![Image: image_004](./Progettazione%20del%20software_images/image_004.png). Però possiamo anticipare A, e di conseguenza anticipare B
+anche in questo caso, B non può essere anticipato perché ha come vincolo per l’avvio l’inizio di A; quindi, è possibili solo ritardare il suo avvio![Progettazione del software](./Progettazione%20del%20software_images/image_004.png). Però possiamo anticipare A, e di conseguenza anticipare B
 
-![Image: image_005](./Progettazione%20del%20software_images/image_005.png)**CONSIDERAZIONI:**
+![Progettazione del software](./Progettazione%20del%20software_images/image_005.png)**CONSIDERAZIONI:**
 la fine di B non può essere anticipato perché ha come vincolo per la fine, l’inizio di A; quindi, è possibili solo anticipare il suo avvio, ma per finire deve aspettare ad A
 
 **CONSIDERAZIONI:**
-B non può essere finire in anticipato perché ha come vincolo per la fine, la fine di A; quindi, è possibili solo anticipare il suo avvio![Image: image_006](./Progettazione%20del%20software_images/image_006.png).
+B non può essere finire in anticipato perché ha come vincolo per la fine, la fine di A; quindi, è possibili solo anticipare il suo avvio![Progettazione del software](./Progettazione%20del%20software_images/image_006.png).
 
 Ad ogni legame di precedenza può essere associato un **ritardo** (**lag**) che può essere anche negativo, quindi un **anticipo.**
 
-![Image: image_007](./Progettazione%20del%20software_images/image_007.png)![Image: image_008](./Progettazione%20del%20software_images/image_008.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_007.png)![Progettazione del software](./Progettazione%20del%20software_images/image_008.png)
 
 Fatto tutto questo è possibile andare a definire la **pianificazione**; quindi, estendere questi schemi con previsioni su quanto tempo è necessario per compiere ogni singola task. Guardando lo schema complessivo, in certe situazioni, è possibile posticipare alcuni task senza ritardi sull’intero progetto; oppure è anche possibili anticiparle e concludere prima (obv si pensa sempre in peggio e mai in meglio 😐)
 
@@ -180,7 +180,7 @@ Effettuato lo scheduling può accadere che alcuni task abbiano margini di ritard
 
 – **Task critici** e **cammino critico**
 
-![Image: image_009](./Progettazione%20del%20software_images/image_009.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_009.png)
 
 **Free slack**: ritardo massimo con il quale un task può essere attivato senza che
 
@@ -203,7 +203,7 @@ Un altro modo per rappresentare le relazioni fra le attività è il **PERT-CPM**
 Le regole di costruzione del grafo:
 
 1. Ogni attività è rappresentata da un solo arco orientato
-2. ![Image: image_010](./Progettazione%20del%20software_images/image_010.png)![Image: image_011](./Progettazione%20del%20software_images/image_011.png)Non possono esistere attività differenti con gli stessi nodi di arrivo e partenza, non ci devono essere archi paralleli
+2. ![Progettazione del software](./Progettazione%20del%20software_images/image_010.png)![Progettazione del software](./Progettazione%20del%20software_images/image_011.png)Non possono esistere attività differenti con gli stessi nodi di arrivo e partenza, non ci devono essere archi paralleli
    Un modo per raggirare questo è quello di usare i **dummy arc**, che non hanno valore temporale, ma servono solo per superare il problema degli archi paralleli e per dare migliore chiarezza fra le precedenze
 3. La correttezza delle relazioni di precedenza costruite può essere verificata eseguendo ogni volta che si aggiunge un’attività i seguenti controlli:
 
@@ -218,7 +218,7 @@ Il grafo AOA mette in evidenza:
 * l’esistenza di attività che possono essere eseguite in parallelo
 * la presenza di eventi di sincronizzazione nel progetto
 
-![Image: image_012](./Progettazione%20del%20software_images/image_012.png)In alternativa le relazioni di precedenza (in modo più intuitivo) possono essere descritte da un grafo **Activity-On-Node**.
+![Progettazione del software](./Progettazione%20del%20software_images/image_012.png)In alternativa le relazioni di precedenza (in modo più intuitivo) possono essere descritte da un grafo **Activity-On-Node**.
 
 **La fase di scheduling**
 
@@ -256,13 +256,13 @@ L’attività (i, j) è sul CP se:
 
 La lunghezza del CP corrisponde al tempo minimo necessario per completare il progetto.
 
-![Image: image_013](./Progettazione%20del%20software_images/image_013.png) ![Image: image_014](./Progettazione%20del%20software_images/image_014.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_013.png) ![Progettazione del software](./Progettazione%20del%20software_images/image_014.png)
 
-![Image: image_015](./Progettazione%20del%20software_images/image_015.png) ![Image: image_016](./Progettazione%20del%20software_images/image_016.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_015.png) ![Progettazione del software](./Progettazione%20del%20software_images/image_016.png)
 
-![Image: image_017](./Progettazione%20del%20software_images/image_017.png) ![Image: image_018](./Progettazione%20del%20software_images/image_018.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_017.png) ![Progettazione del software](./Progettazione%20del%20software_images/image_018.png)
 
-![Image: image_019](./Progettazione%20del%20software_images/image_019.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_019.png)
 
 I **margini** (**float**) sono un insieme di quantità associate ad ogni attività che indicano con quale margine un’attività può essere spostata nel tempo ed in che modo tale spostamento influenza le altre attività. Ci sono tre tipi di float:
 
@@ -296,7 +296,7 @@ Supponendo che tutte le attività precedenti completino il più tardi possibile 
 
 completando il più tardi possibile (i, j) e dovendo far iniziare le attività che iniziano con l’evento j il prima possibile
 
-![Image: image_020](./Progettazione%20del%20software_images/image_020.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_020.png)
 
 I float indicano quale possibilità di manovra si ha nel ritardare l’inizio di un’attività o nel farne crescere la durata senza influenzarne altre
 
@@ -323,23 +323,23 @@ Se D = durata dell'assegnamento al task, P = allocazione percentuale giornaliera
 * P = G / 8
 * C = P \* D (giornata di lavoro = 8 ore)
 
-![Image: image_021](./Progettazione%20del%20software_images/image_021.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_021.png)
 
 Per risolvere i problemi di conflitto:
 
 1. **Cambiamenti delle allocazioni o aggiunta di risorse**, soluzione semplice ma non sempre è possibile e poi aumenterebbero i costi.
 2. **Ritardo di un task**, la scelta dei task da ritardare tra quelli che hanno causato il conflitto possono essere diverse:
 
-* ![Image: image_022](./Progettazione%20del%20software_images/image_022.png)Vengono ritardati prima i task con lo slack più alto: in questo modo si ottimizza la durata complessiva di svolgimento del progetto
+* ![Progettazione del software](./Progettazione%20del%20software_images/image_022.png)Vengono ritardati prima i task con lo slack più alto: in questo modo si ottimizza la durata complessiva di svolgimento del progetto
 * Ad ogni task viene assegnata una priorità e si ritardano prima quelli a più bassa priorità e con lo slack più alto: in questo caso si ha un controllo sulla sequenza dei task ma può accadere che la durata complessiva del progetto risulti allungata
 
-1. ![Image: image_023](./Progettazione%20del%20software_images/image_023.png)**Divisione degli assegnamenti e dei task**, Una soluzione del conflitto
+1. ![Progettazione del software](./Progettazione%20del%20software_images/image_023.png)**Divisione degli assegnamenti e dei task**, Una soluzione del conflitto
 
 consiste nel dividere il task A in due sottoattività per far sì che B possa essere correttamente schedulato. Si noti che un meccanismo di questo tipo provoca un ritardo nelle schedule complessivo
 
 1. **Allocazione non uniforme**,
 
-![Image: image_024](./Progettazione%20del%20software_images/image_024.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_024.png)
 
 **STRUTTURE ORGANIZZATIVE**
 
@@ -361,9 +361,9 @@ Lo svantaggio di questa struttura è che è difficile gestire in parallelo più 
 
 Il direttore responsabile è colui che organizza e gestisce le varie aree ed è il diretto responsabile di ciò che viene fatto dalle varie direzioni.
 
-![Image: image_025](./Progettazione%20del%20software_images/image_025.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_025.png)
 
-![Image: image_026](./Progettazione%20del%20software_images/image_026.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_026.png)
 
 **Organizzazione per progetti** Vengono creati organizzazioni di tipo funzionale per ogni progetto. Il vantaggio è che il PM riesce più semplicemente a fare la pianificazione delle attività che devono essere svolte, mentre risulta più difficile quella delle risorse, visto che ogni progetto è separato quindi un lavoratore potrebbe essere coinvolto su più progetti.
 
@@ -378,7 +378,7 @@ Vi è la possibilità di raccordo tra il contributo specialistico del singolo e 
 
 dimensioni della matrice
 
-![Image: image_027](./Progettazione%20del%20software_images/image_027.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_027.png)
 
 **STRUTTURE ORGANIZZATIVE DEL TEAM**
 
@@ -441,7 +441,7 @@ La gestione e responsabilità delle risorse umane (HR) comprende tutte le attivi
 
 Con l’**Organization Breakdown Structure** (**OBS)** si definiscono le responsabilità di progetto. Le OBS sono usate dal PM di realizzare un sistema coerente di deleghe nella gestione del progetto stesso. È una struttura organizzativa di progetto ottenuta attraverso la ripartizione gerarchica dei diversi livelli di responsabilità funzionale.
 
-![Image: image_028](./Progettazione%20del%20software_images/image_028.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_028.png)
 
 Quindi per ogni attività funzionale, nell’organigramma viene anche specificato il responsabile di quella attività funzionale. È utile per ufficializzare chi sono i responsabili in modo da migliorare la comunicazione fra le varie parti che partecipano al progetto.
 
@@ -453,7 +453,7 @@ Il WBS permette di evidenziare le interrelazioni tra le varie componenti element
 
 Fatto il WBS si crea la RAM che illustra le responsabilità di progetto.
 
-![Image: image_029](./Progettazione%20del%20software_images/image_029.png)Per ufficializzare le responsabilità delle fasi di
+![Progettazione del software](./Progettazione%20del%20software_images/image_029.png)Per ufficializzare le responsabilità delle fasi di
 
 progetto e delle *deliverable*.
 
@@ -483,11 +483,11 @@ Sulla base del WBS possono essere assegnati per ogni attività i costi e di sape
 
 ricava prende il nome di **COST BREAKDOWN STRUCTURE** (**CBS**). La **CBS** consente di ottenere una scomposizione del costo complessivo del progetto nelle diverse voci di costo da sostenere per la realizzazione del progetto stesso, dando quindi un’idea del costo del progetto scomposto per parti dello stesso.
 
-![Image: image_030](./Progettazione%20del%20software_images/image_030.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_030.png)
 
 È possibile operare una **scomposizione del costo PER FASI del CICLO di VITA**. Si parla in tal caso di **Lifecycle Cost** o**LCC**(Costo del Ciclo di Vita) ed è un modello che trova applicazione nella gestione di **sistemi complessi**
 
-![Image: image_031](./Progettazione%20del%20software_images/image_031.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_031.png)
 
 La Normativa **ISO 15288” System *Engineering – System LifecycleProcess”****,*descrive 5 fasi nelle quali si articola il ciclo di vita di un sistema:
 
@@ -497,7 +497,7 @@ La Normativa **ISO 15288” System *Engineering – System LifecycleProcess”**
 4. utilizzo;
 5. ritiro.
 
-![Image: image_032](./Progettazione%20del%20software_images/image_032.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_032.png)
 
 ***LCC = LCCA*** *(Lifecycle Cost of Acquisition) +* ***LCCO*** *(Lifecycle Cost of Ownership) +* ***LCCR*** *(Lifecycle Cost of Retirement)*
 
@@ -507,7 +507,7 @@ L’elemento principale delle attività di pianificazione e controllo di progett
 
 WBS da svolgere (WBE) e le risorse allocate a tale WBE derivanti dalla OBS. Il CA è quindi ilblocco di attività a cui è possibile attribuire unoscopo specifico e delle stime di tempo, costo erischio.
 
-![Image: image_033](./Progettazione%20del%20software_images/image_033.png)Il CA è quindi da un lato, il blocco informativo principale per la pianificazione del progetto, dall’altro, è anche l’unità di analisi principale del processo di controllo.
+![Progettazione del software](./Progettazione%20del%20software_images/image_033.png)Il CA è quindi da un lato, il blocco informativo principale per la pianificazione del progetto, dall’altro, è anche l’unità di analisi principale del processo di controllo.
 
 In particolare, le stime dei tempi, dei costi e dei rischi di progetto si ottengono attraverso un processo di aggregazione successiva, che parte dalle stime effettuate a livello di CA. Aggregando i costi dei singoli CA si otterrà il **costo totale di** **progetto**; aggregando i tempi dei singoli CA, si otterrà **il tempo totale di progetto**; aggregando le stime dei rischi dei singoli CA si otterrà, mediante opportuni calcoli statistici, **il rischio totale di** **progetto**.
 
@@ -537,7 +537,7 @@ Si devono definire tre variabili alla data di osservazione:
 
 Il **BCWS/PV** è il costo previsto del lavoro programmato per un determinato periodo. È definito come:
 
-![Image: image_034](./Progettazione%20del%20software_images/image_034.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_034.png)
 
 dove:
 
@@ -547,13 +547,13 @@ dove:
 
 Il costo totale del progetto viene rappresentato su una curva a S, chiamata **baseline dei costi**, ottenuta dall’aggregazione dei costi stimati delle singole attività schedulate **o work package** nel tempo. La **baseline di progetto** sarà determinata dalle aggregazioni delle baseline dei differenti control accounts.
 
-La baseline di progetto assume normalmente la forma ad S, dato che solitamente nelle prime fasi del progetto (pianificazione) vi è una spesa ridotta. ![Image: image_035](./Progettazione%20del%20software_images/image_035.png)Successivamente tale curva cresce più velocemente in corrispondenza della fase di esecuzione nella quale si sostengono i maggiori costi. La curva, infine, rallenta la propria crescita quando ci avviciniamo alla fase di chiusura in cui le attività sono focalizzate sulla verifica di quanto fatto in precedenza e sul rilascio dell’output di progetto
+La baseline di progetto assume normalmente la forma ad S, dato che solitamente nelle prime fasi del progetto (pianificazione) vi è una spesa ridotta. ![Progettazione del software](./Progettazione%20del%20software_images/image_035.png)Successivamente tale curva cresce più velocemente in corrispondenza della fase di esecuzione nella quale si sostengono i maggiori costi. La curva, infine, rallenta la propria crescita quando ci avviciniamo alla fase di chiusura in cui le attività sono focalizzate sulla verifica di quanto fatto in precedenza e sul rilascio dell’output di progetto
 
 Secondo il Metodo EVM, il controllo di progetto (in termini di tempo e costi) va effettuato nella fase di esecuzione, prendendo in considerazione oltre alla curva BCWS un’altra curva che deriva dalla contabilità aziendale detta **ACWP (Actual Cost of Work Performed)** anche chiamata AC, che indica **quanto è stato speso in un dato istante per un certo** **Control Account (costo attuale alla data di misurazione).** **Actual Cost (AC) o Actual Cost of Work Performed (ACWP)**
 
 L’**ACWP/AC** è il costo effettivo sostenuto in un determinato periodo. È definito come:
 
-![Image: image_036](./Progettazione%20del%20software_images/image_036.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_036.png)
 
 dove
 
@@ -561,7 +561,7 @@ dove
 * Rut,i sono le risorse utilizzate al tempo t per la i-esima attività;
 * CUSi è il costo unitario sostenuto per la i-esima attività.
 
-![Image: image_037](./Progettazione%20del%20software_images/image_037.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_037.png)
 
 Tracciando LA BCWS e ACWP si può definire il **BV** (**Budget Variance**) che indica se alla data corrente si è speso di più o di meno rispetto a budget
 
@@ -577,7 +577,7 @@ Questa misura non vuol dire che si sta spendendo di meno, il progetto stai andan
 
 Insieme a questo definiamo il BCWP/EV che esprime il costo previsto del lavoro effettivo svolto in un determinato periodo. È dato da:
 
-![Image: image_038](./Progettazione%20del%20software_images/image_038.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_038.png)
 
 dove:
 
@@ -587,7 +587,7 @@ dove:
 
 È più complesso da determinare perché difficile se definire se si è in ritardo o in anticipo. Tracciando tutte le curve in un unico plot possiamo definire altri valori.
 
-![Image: image_039](./Progettazione%20del%20software_images/image_039.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_039.png)
 
 **Cost Variance 🡪**CV = EV – AC
 
@@ -652,7 +652,7 @@ Un **investimento** è l’impiego di un flusso di ricchezza, acquisita o prodot
 
 **VAN - Valore Attuale Netto** L’investimento di capitale in un progetto ha un costo iniziale e determina flussi di cassa (positivi e negativi) distribuiti nel tempo di realizzazione del progetto stesso. Il **VAN** rappresenta la differenza (somma algebrica) tra la sommatoria dei flussi di cassa generati da un investimento in un certo orizzonte temporale ed il costo iniziale dell’investimento stesso. In sostanza è un valore attuale “corretto” dall’importo dell’investimento iniziale.
 
-![Image: image_040](./Progettazione%20del%20software_images/image_040.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_040.png)
 
 **VAN > 0 🡪** significa che i flussi di cassa generati dal progetto, una volta attualizzati, superano l’investimento iniziale. L’impresa non solo recupera il capitale speso, ma ottiene anche un rendimento aggiuntivo.
 
@@ -660,7 +660,7 @@ Un **investimento** è l’impiego di un flusso di ricchezza, acquisita o prodot
 
 **VAN = 0** 🡪l’investimento è in equilibrio: genera un rendimento esattamente pari al tasso di sconto utilizzato, ma non produce un guadagno netto.
 
-![Image: image_041](./Progettazione%20del%20software_images/image_041.png)**TIR - Tasso Interno di Rendimento** Rappresenta l’indice di redditività finanziaria di un investimento; Un progetto andrebbe perseguito quando il TIR è maggiore del costo del finanziamento del progetto o un tasso minimo di rendimento dello stesso (chiamato *hurdle rate*).
+![Progettazione del software](./Progettazione%20del%20software_images/image_041.png)**TIR - Tasso Interno di Rendimento** Rappresenta l’indice di redditività finanziaria di un investimento; Un progetto andrebbe perseguito quando il TIR è maggiore del costo del finanziamento del progetto o un tasso minimo di rendimento dello stesso (chiamato *hurdle rate*).
 
 Matematicamente, è definito come il
 
@@ -670,11 +670,11 @@ VAN pari a zero;
 
 Si calcola risolvendo l’equazione del VAN rispetto as *i* troviamo il tasso i per avere VAN=0
 
-![Image: image_042](./Progettazione%20del%20software_images/image_042.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_042.png)
 
 **PBP - Payback Period** È il periodonecessario ad un investimento per recuperare tutto il capitaleimpiegato. Scelgo gli investimenti con PBP inferiore ad uno standard diriferimento. **Tra due progetti/investimenti alternativi scelgo quello con PBP minore.** Il PBP è quindi quel particolare t (numero di periodi) tale che:
 
-![Image: image_043](./Progettazione%20del%20software_images/image_043.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_043.png)
 
 Possiamo fermarci a calcolarlo quando otteniamo il primo anno positivo
 
@@ -716,7 +716,7 @@ Il **Project Financing (PF)** è una modalità di finanziamento impiegata per la
 
 Elemento distintivo del Project Financing è la creazione di una **società veicolo** (**Special Purpose Vehicle**, **SPV**), costituita appositamente per gestire il progetto in tutte le sue fasi dalla contrattualizzazione al finanziamento, fino alla gestione operativa. Tale società rappresenta il fulcro dell’operazione: detiene i diritti e gli obblighi contrattuali, gestisce i flussi finanziari e garantisce che il progetto si sostenga economicamente principalmente attraverso i ricavi generati dalla stessa iniziativa, riducendo così il rischio diretto per i soggetti promotori.
 
-![Image: image_044](./Progettazione%20del%20software_images/image_044.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_044.png)
 
 **STIMA DEI COSTI DEL SOFTWARE**
 
@@ -750,7 +750,7 @@ La LOC è semplice da calcolare, ma il modo in cui si calcola cambia a seconda d
 
 È stata inventata una metrica empirica che poi nel tempo è stata resa più formale e accettata da tutti che si chiama **Function Point FP**.
 
-![Image: image_045](./Progettazione%20del%20software_images/image_045.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_045.png)
 
 Questa si basa nell’andare a valutare il sw dal punto di vista dell’utente finale, andando a definire 5 params:
 
@@ -773,7 +773,7 @@ La **metrica Function Point (FP)** presenta alcuni limiti che ne riducono l’ef
 Il **backfiring** è una tecnica utilizzata per convertire i Function Points (FP) in linee di codice (LOC, Lines of Code) o viceversa. Il metodo si fonda sull’utilizzo di fattori di conversione empirici, ottenuti da analisi statistiche su progetti reali.
 Ogni linguaggio di programmazione ha un proprio rapporto medio LOC/FP, che rappresenta quante linee di codice sono necessarie, in media, per implementare un Function Point.
 
-![Image: image_046](./Progettazione%20del%20software_images/image_046.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_046.png)
 
 Dove:
 
@@ -822,7 +822,7 @@ Un’applicazione può usare un ILF o EIF in vari processi, ma l’ILF o l’EIF
 
 Contando queste informazioni si definiscono le complessità sulla base di tabelle di conversione.
 
-![Image: image_047](./Progettazione%20del%20software_images/image_047.png)![Image: image_048](./Progettazione%20del%20software_images/image_048.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_047.png)![Progettazione del software](./Progettazione%20del%20software_images/image_048.png)
 
 **Funzioni di tipo transazione**
 
@@ -852,19 +852,19 @@ Fatti i conteggi ci sono le tabelle di conversione per ognuno delle tre transazi
 
 **Input esterni**
 
-![Image: image_049](./Progettazione%20del%20software_images/image_049.png)![Image: image_050](./Progettazione%20del%20software_images/image_050.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_049.png)![Progettazione del software](./Progettazione%20del%20software_images/image_050.png)
 
 **Output esterni**
 
-![Image: image_051](./Progettazione%20del%20software_images/image_051.png)![Image: image_052](./Progettazione%20del%20software_images/image_052.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_051.png)![Progettazione del software](./Progettazione%20del%20software_images/image_052.png)
 
 **Query esterne**
 
 Per le query, si valutano separatamente gli FTR e i DET relativi ai parametri di input, campi sul quale applichiamo delle condizioni che ritornano un output, che comprende, i campi della interrogazione che vogliamo ricevere (paragono query SQL). Si valutano le complessità di entrambi e si sceglie la maggiore
 
-![Image: image_053](./Progettazione%20del%20software_images/image_053.png)![Image: image_054](./Progettazione%20del%20software_images/image_054.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_053.png)![Progettazione del software](./Progettazione%20del%20software_images/image_054.png)
 
-![Image: image_055](./Progettazione%20del%20software_images/image_055.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_055.png)
 
 **FASE3-Determinazione dei FP adjusted**
 
@@ -947,7 +947,7 @@ Ci sono tre tipi di modelli basati su quanto precisi si vuole essere e questi si
 
 Sulla base della complessità cambiano i coefficienti corretti da applicare al modello per le stime.
 
-![Image: image_056](./Progettazione%20del%20software_images/image_056.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_056.png)
 
 **Assunzioni:**
 
@@ -961,13 +961,13 @@ Sulla base della complessità cambiano i coefficienti corretti da applicare al m
 
 **I 15 COEFFICIENTI CORRETTIVI**
 
-![Image: image_057](./Progettazione%20del%20software_images/image_057.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_057.png)
 
-![Image: image_058](./Progettazione%20del%20software_images/image_058.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_058.png)
 
-![Image: image_059](./Progettazione%20del%20software_images/image_059.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_059.png)
 
-![Image: image_060](./Progettazione%20del%20software_images/image_060.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_060.png)
 
 La metrica delle **Linee di Codice (LOC)** presenta diverse limitazioni. Innanzitutto, è presenta una **insufficienza nella definizione dell’unità di misura**, poiché il conteggio delle linee di codice può variare a seconda dello stile di programmazione o delle convenzioni adottate. Inoltre, le LOC sono **legate solo indirettamente agli obiettivi del committente**, risultando più rappresentative delle scelte implementative che delle reali funzionalità richieste. Questa caratteristica rende difficile anche il **confronto tra applicazioni simili**, soprattutto se sviluppate da team differenti o con tecnologie diverse.
 
@@ -983,7 +983,7 @@ conoscenza.
 
 (Boehm et al., 1995) -formulazione classica: se la stima iniziale è mesi-uomo, l’effort reale può cadere nell’intervallo al momento della consegna.
 
-![Image: image_061](./Progettazione%20del%20software_images/image_061.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_061.png)
 
 All’inizio il progetto ha molte incognite: requisiti instabili, tecnologia nuova, rischi architetturali, dipendenze esterne. Questo genera ampia variabilità nelle stime.
 
@@ -1061,15 +1061,15 @@ Il **modello di Putnam** è utile per stimare sforzo, tempo e costi nei progetti
 
 L’ipotesi base è che l’allocazione delle risorse durante il ciclo di vita del progetto segue l’andamento della curva di Rayleigh. Definiamo:
 
-![Image: image_062](./Progettazione%20del%20software_images/image_062.png)![Image: image_063](./Progettazione%20del%20software_images/image_063.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_062.png)![Progettazione del software](./Progettazione%20del%20software_images/image_063.png)
 
 Integrandola abbiamo:
 
-![Image: image_064](./Progettazione%20del%20software_images/image_064.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_064.png)
 
 **STIMA DEL PEAK LABOUR**
 
-![Image: image_065](./Progettazione%20del%20software_images/image_065.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_065.png)
 
 **LABOUR PEAK**
 
@@ -1083,13 +1083,13 @@ Fino al peak manning le attivita’ svolte sono specifiche, design e sviluppo.
 
 **ESEMPIO**
 
-![Image: image_066](./Progettazione%20del%20software_images/image_066.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_066.png)
 
 **STIMA DELLA DIFFICOLTÀ**
 
 La pendenza nell’origine del man power effort è detta **difficulty**
 
-![Image: image_067](./Progettazione%20del%20software_images/image_067.png)![Image: image_068](./Progettazione%20del%20software_images/image_068.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_067.png)![Progettazione del software](./Progettazione%20del%20software_images/image_068.png)
 
 si concentra su un valore e rimane il valore
 
@@ -1099,13 +1099,13 @@ si concentra su un valore e rimane il valore
 
 Il parametro D0 è chiamato **incremento del lavoro** o **velocità di accelerazione del lavoro**. D0 ha una grande influenza sulla forma della curva di distribuzione del lavoro. Maggiore è D0, più ripida è la curva di distribuzione del lavoro, più rapida è l'accelerazione della crescita del lavoro.
 
-![Image: image_069](./Progettazione%20del%20software_images/image_069.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_069.png)
 
 C(td) -> **STIMA DELLO SFORZO**
 
-![Image: image_070](./Progettazione%20del%20software_images/image_070.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_070.png)
 
-![Image: image_071](./Progettazione%20del%20software_images/image_071.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_071.png)
 
 La curva dell’intero progetto può essere suddivisa tra **development subcyclee** test e **validation subcycle**, entrambe rappresentate da una curva di norden/rayleigh
 
@@ -1123,15 +1123,15 @@ Il modello di Putnam suddivide il ciclo di vita del software in tre fasi princip
    * Supporto, manutenzione, correzioni.
    * Sforzo più ridotto ma distribuito nel tempo
 
-![Image: image_072](./Progettazione%20del%20software_images/image_072.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_072.png)
 
 **SOFTWARE EQUATION**
 
 Definizione di due parametri importanti dei progetti software K e td e, mediante la funzione di Rayleigh, osservare come il lavoro cambia nel tempo; ora discutere le relazioni tra K e d t e i prodotti software, ovvero trovare le relazioni tra il costo del lavoro K e il tempo di sviluppo d t e la scala del software consegnato S.
 
-![Image: image_073](./Progettazione%20del%20software_images/image_073.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_073.png)
 
-![Image: image_074](./Progettazione%20del%20software_images/image_074.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_074.png)
 
 **SIZE PROJECT**
 
@@ -1139,29 +1139,29 @@ Definizione di due parametri importanti dei progetti software K e td e, mediante
 * Medium-scale project tra18.000 –70.000 NCSS
 * Large-scale project > 70.000 NCSS
 
-![Image: image_075](./Progettazione%20del%20software_images/image_075.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_075.png)
 
-![Image: image_076](./Progettazione%20del%20software_images/image_076.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_076.png)
 
-![Image: image_077](./Progettazione%20del%20software_images/image_077.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_077.png)
 
 **MODELLO DI STIMA DI S DI PUTNAM**
 
-![Image: image_078](./Progettazione%20del%20software_images/image_078.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_078.png)
 
-![Image: image_079](./Progettazione%20del%20software_images/image_079.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_079.png)
 
-![Image: image_080](./Progettazione%20del%20software_images/image_080.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_080.png)
 
-![Image: image_081](./Progettazione%20del%20software_images/image_081.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_081.png)
 
-![Image: image_082](./Progettazione%20del%20software_images/image_082.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_082.png)
 
-![Image: image_083](./Progettazione%20del%20software_images/image_083.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_083.png)
 
-![Image: image_084](./Progettazione%20del%20software_images/image_084.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_084.png)
 
-![Image: image_085](./Progettazione%20del%20software_images/image_085.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_085.png)
 
 **RUP e OpenUP**
 
@@ -1171,7 +1171,7 @@ Il RUP modifica la waterfall, dando più flessibilità alla gestione del progett
 
 **P1**-È centrato sull’architettura (**architecture-centric**) e al **riuso**, cioè, è finalizzato alla produzione di un’architettura robusta, che descriva esattamente gli aspetti strategici di come il sistema è suddiviso in componenti e come questi interagiscono e sono dislocati sulle piattaforme hardware.
 
-![Image: image_086](./Progettazione%20del%20software_images/image_086.png)Si chiama Rational per l’azienda che lo ha sviluppato, sono i 3 tizi che hanno anche definito le notazioni UML per la progettazione del software nei suoi vari aspetti di vita/gestione.
+![Progettazione del software](./Progettazione%20del%20software_images/image_086.png)Si chiama Rational per l’azienda che lo ha sviluppato, sono i 3 tizi che hanno anche definito le notazioni UML per la progettazione del software nei suoi vari aspetti di vita/gestione.
 
 Le fasi del RUP sono 4:
 
@@ -1196,15 +1196,15 @@ cambiamento pervenute durante l’iterazione e si aggiornano il piano di
 
 progetto e definisce il piano dell’iterazione successiva.
 
-![Image: image_087](./Progettazione%20del%20software_images/image_087.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_087.png)
 
-![Image: image_088](./Progettazione%20del%20software_images/image_088.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_088.png)
 
-![Image: image_089](./Progettazione%20del%20software_images/image_089.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_089.png)
 
-![Image: image_090](./Progettazione%20del%20software_images/image_090.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_090.png)
 
-![Image: image_091](./Progettazione%20del%20software_images/image_091.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_091.png)
 
 **DISCIPLINE/DIMENSIONALITÀ**
 
@@ -1215,7 +1215,7 @@ Il processo RUP integra due diverse prospettive:
 
 In una iterazione si eseguono tutte le discipline. Le due prospettive sono rispettivamente articolate su sei e tre **core workflow**
 
-![Image: image_092](./Progettazione%20del%20software_images/image_092.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_092.png)
 
 **Business Modelling** consiste nel capire come funziona l’organizzazione in cui il software dovrà operare. Prima di scrivere una riga di codice, serve una mappa chiara di obiettivi, processi e attori.
 
@@ -1353,11 +1353,11 @@ Da questi nacquero dei movimenti che hanno in comune alcune caratteristiche:
 * **Semplicità prima di tutto** scrivere codice semplice e che sia utile, non implementare funzionalità non richieste ma solo quelle necessarie
 * **Le persone al centro, non il processo.** Le competenze del team sono la risorsa più importante. Il gruppo deve avere la libertà di trovare il proprio modo efficace di collaborare, senza essere soffocato da procedure eccessivamente rigide.
 
-![Image: image_093](./Progettazione%20del%20software_images/image_093.png)**EXTREME PROGRAMMING**
+![Progettazione del software](./Progettazione%20del%20software_images/image_093.png)**EXTREME PROGRAMMING**
 
-![Image: image_094](./Progettazione%20del%20software_images/image_094.png)L’**extreme programming** è una metodologia agile, sviluppata da Kent Beck, applicata al codice e al rilascio continuo, adatta progetti in continuo cambiameto
+![Progettazione del software](./Progettazione%20del%20software_images/image_094.png)L’**extreme programming** è una metodologia agile, sviluppata da Kent Beck, applicata al codice e al rilascio continuo, adatta progetti in continuo cambiameto
 
-![Image: image_095](./Progettazione%20del%20software_images/image_095.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_095.png)
 
 Un problema della metodologia waterfall era che la fase di Requirements richiedeva troppo tempo per essere svolta con il rischio che una volta conclusa i requisiti fossero già cambiati e che ce ne sia accorgesse solo quando si iniziava la effettiva implementazione.
 
@@ -1415,7 +1415,7 @@ Si definisce anche lo:
 * **stop doing**, se fermarsi dall’implementare la story che si è realizzata nel ciclo appena concluso;
 * **continue doing**, se impiegare un altro sprint per realizzare la story del ciclo precedente, in quanto non conclusa
 
-**![Image: image_096](./Progettazione%20del%20software_images/image_096.png)**
+**![Progettazione del software](./Progettazione%20del%20software_images/image_096.png)**
 
 In generale il ciclo di scrum non si cancella mai una volta avviato, ma in certi casi come
 
@@ -1427,11 +1427,11 @@ SOLO il product owner può cancellare lo sprint.
 
 Per organizzre il ciclo di scrum, spesso, si utilizza il **KanBan**, un grafico che mostra l’andamento temporale dell’evoluzione dello sprint. Rappresenta ogni fase del lavoro all’interno dello Sprint. Le colonne tipiche sono “To Do”, “In Progress”, “Review”, “Done”.
 
-![Image: image_097](./Progettazione%20del%20software_images/image_097.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_097.png)
 
 Un altro schema utile è il **burndown chart** che mostra quanto lavoro resta da completare nello Sprint e se il team sta procedendo al ritmo necessario per finirlo in tempo.
 
-![Image: image_098](./Progettazione%20del%20software_images/image_098.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_098.png)
 
 Una linea ideale “di tendenza” scende dritta verso lo zero. La linea reale mostra il ritmo effettivo del team. L’aggiornamento della stima reale viene modificata ogni giorno sulla base de progressi della task e di quello che si è riusciti a fare e non.
 
@@ -1461,9 +1461,9 @@ Si possono aggiungere più persone al team, ma anche avere team molto numero, ti
   + – necessità di integrazione tecnica;
   + rischi che influenzano la delivery complessiva.
 
-![Image: image_099](./Progettazione%20del%20software_images/image_099.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_099.png)
 
-![Image: image_100](./Progettazione%20del%20software_images/image_100.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_100.png)
 
 **DevOps**
 
@@ -1500,7 +1500,7 @@ Questa attività di integrazione deve essere fatta quante più volte possibile p
 
 Per evitare questo problema, gli sviluppatori del metodo Extreme Programming hanno proposto l’uso della **continuous integration** (**CI**) che consiste nel creare e testare una versione integrata del sistema ogni volta che un cambiamento viene caricato nel repository condiviso del codice del sistema. Al completamento dell’operazione di caricamento (**push**), il repository invia un messaggio al server di integrazione affinché effettui la build di una nuova versione del prodotto.
 
-![Image: image_101](./Progettazione%20del%20software_images/image_101.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_101.png)
 
 In un ambiente di integrazione continua, gli sviluppatori devono accertarsi di non “rompere la build”, ovvero di non caricare nel repository del progetto codice che, una volta integrato, causi il fallimento di qualche test e intralci il lavoro di altri sviluppatori. Se dovesse accadere, la priorità dev’essere scoprire il problema e risolverlo così che il normale sviluppo possa proseguire. Per evitare di rompere la build è sempre bene adottare un approccio di “integrazione doppia”, cioè, integrare e testare sul proprio computer prima di caricare (push) il codice nel repository del progetto che attiverà il server di integrazione.
 
@@ -1550,7 +1550,7 @@ Il **Continuous Deployment** prevede invece che anche il rilascio nell’ambient
 
 precedenti della deployment pipeline
 
-![Image: image_102](./Progettazione%20del%20software_images/image_102.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_102.png)
 
 **Strategie di deployment e rilascio**
 
@@ -1567,11 +1567,11 @@ dell’ambiente di produzione ciascun ambiente è composto da un insieme di serv
 
 Sulla base del settaggio del load balance, il traffico verrà rediretto verso la nuova versione. La vecchia versione, nel frattempo, viene mantenuta in caso la nuova dovesse dare problemi.
 
-![Image: image_103](./Progettazione%20del%20software_images/image_103.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_103.png)
 
 **Canary releasing** La nuova versione del software viene distrubuita solo un piccolo sottoinsieme di utenti e su questi viene fatto il monitoraggio del nuovo sistema. Se non ci sono problemi, allora la nuova versione delsoftware viene rilasciata via via su tutti i server dell’ambiente,
 
-![Image: image_104](./Progettazione%20del%20software_images/image_104.png)![Image: image_105](./Progettazione%20del%20software_images/image_105.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_104.png)![Progettazione del software](./Progettazione%20del%20software_images/image_105.png)
 
 **A/B testing.** Può essere considerato una variante del cosiddetto **canary releasing**. A differenza di altri approcci, qui l’esperimento viene condotto direttamente in **ambiente di produzione**, tra gli utenti reali dell’azienda. Questo significa che, anziché limitarsi a simulazioni o ambienti di test, le modifiche vengono osservate mentre l’applicazione è effettivamente in uso, garantendo dati estremamente concreti e rappresentativi.
 
@@ -1704,7 +1704,7 @@ In un BPD ci sono 4 categorie di elementi possibili:
 * **Swimlanes**: fungono da contenitori visivi che raggruppano le attività in categorie separate, evidenziando diversi ambiti di responsabilità o funzionali.
 * **Artifacts**: forniscono informazioni aggiuntive su come documenti, dati e altri oggetti vengono utilizzati e aggiornati all’interno del processo.
 
-![Image: image_106](./Progettazione%20del%20software_images/image_106.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_106.png)
 
 **Activies**
 
@@ -1713,21 +1713,21 @@ Le attività sono le azioni che vengono svolte all’interno del processo.
 I task sono attività semplici che non possono essere ulteriormente scomponibili all’interno del processo; ci sono anche le **sub-process** che sono attività più complesse che possono essere scomponibili in più task secondarie, possono essere:
 
 * **embedded**, che possono essere usate solo nel processo che sono state definite
-* **indipendent**, che possono essere usate in più processi una volta definiti![Image: image_107](./Progettazione%20del%20software_images/image_107.png)![Image: image_108](./Progettazione%20del%20software_images/image_108.png)
+* **indipendent**, che possono essere usate in più processi una volta definiti![Progettazione del software](./Progettazione%20del%20software_images/image_107.png)![Progettazione del software](./Progettazione%20del%20software_images/image_108.png)
 
 **Eventi**
 
-![Image: image_109](./Progettazione%20del%20software_images/image_109.png)Gli eventi rappresentano qualcosa che accade all’interno del processo e che possono influenzare il flusso del processo.
+![Progettazione del software](./Progettazione%20del%20software_images/image_109.png)Gli eventi rappresentano qualcosa che accade all’interno del processo e che possono influenzare il flusso del processo.
 
 **INIZIO** **FINE**
 
-![Image: image_110](./Progettazione%20del%20software_images/image_110.png)![Image: image_111](./Progettazione%20del%20software_images/image_111.png)Tutti i precessi hanno un evento di inizio e uno di fine. Sia l’inizio che la fine possono coincidere con il verificarsi di un evento, come l’arrivo/spedizione di un messaggio, un’attesa di un certo periodo di tempo ecc.
+![Progettazione del software](./Progettazione%20del%20software_images/image_110.png)![Progettazione del software](./Progettazione%20del%20software_images/image_111.png)Tutti i precessi hanno un evento di inizio e uno di fine. Sia l’inizio che la fine possono coincidere con il verificarsi di un evento, come l’arrivo/spedizione di un messaggio, un’attesa di un certo periodo di tempo ecc.
 
-![Image: image_112](./Progettazione%20del%20software_images/image_112.png)![Image: image_113](./Progettazione%20del%20software_images/image_113.png)All’interno del processo ci sono essere degli eventi intermedi che modificano il normale flusso lineare del processo e lo possono influenzare in base al loro verificarsi. Nel caso in cui l'Intermediate Event sia attaccato al bordo di una attività, l'attività deve essere interrotta al verificarsi dell'evento.
+![Progettazione del software](./Progettazione%20del%20software_images/image_112.png)![Progettazione del software](./Progettazione%20del%20software_images/image_113.png)All’interno del processo ci sono essere degli eventi intermedi che modificano il normale flusso lineare del processo e lo possono influenzare in base al loro verificarsi. Nel caso in cui l'Intermediate Event sia attaccato al bordo di una attività, l'attività deve essere interrotta al verificarsi dell'evento.
 
 **Gateway**
 
-![Image: image_114](./Progettazione%20del%20software_images/image_114.png)I gateway sono elementi che controllano il flusso dell’attività all’interno del processo in base al verificarsi di certe condizioni.
+![Progettazione del software](./Progettazione%20del%20software_images/image_114.png)I gateway sono elementi che controllano il flusso dell’attività all’interno del processo in base al verificarsi di certe condizioni.
 
 * **Exclusive Data-Based (XOR)**: prende un solo percorso alternativo, sulla base di condizioni logiche che si devono verificare
 * **Exclusive Event-based**: il percorso dipende da un evento in arrivo, non da condizioni logiche.
@@ -1739,7 +1739,7 @@ Per tutti può essere definito un percorso di default che viene indicato con una
 
 **Connettori**
 
-![Image: image_115](./Progettazione%20del%20software_images/image_115.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_115.png)
 
 Il sequence flow non può essere usato per attraversare i pool o le sub-task dell’activity. Se è necessario che comunichino si devono usare i message flow tra i bordi del pool per la comunicazione, ma questi non sono permessi all’interno dello stesso pool, si devono usare i sequence flow.
 
@@ -1755,7 +1755,7 @@ La metodologia consente di sviluppare e definire degli Artifact particolari, in 
 
 In ogni caso non sono parte del normale flusso di processo, ma sono associati ad altri elementi parte della metodologia.
 
-![Image: image_116](./Progettazione%20del%20software_images/image_116.png)![Image: image_117](./Progettazione%20del%20software_images/image_117.png) ![Image: image_118](./Progettazione%20del%20software_images/image_118.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_116.png)![Progettazione del software](./Progettazione%20del%20software_images/image_117.png) ![Progettazione del software](./Progettazione%20del%20software_images/image_118.png)
 
 **Swimlanes**
 
@@ -1763,9 +1763,9 @@ Swimlane serve a partizionare ed organizzare le attività di un processo.
 
 Ci sono due tipi di Swimlane: Pool and Lane.
 
-![Image: image_119](./Progettazione%20del%20software_images/image_119.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_119.png)
 
-![Image: image_120](./Progettazione%20del%20software_images/image_120.png)![Image: image_121](./Progettazione%20del%20software_images/image_121.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_120.png)![Progettazione del software](./Progettazione%20del%20software_images/image_121.png)
 
 Pool rappresentano i partecipanti al processo. Lane rappresentano partizioni di un Pool. Un Sequence Flow può attraversare il bordo di un Pool.
 
@@ -1795,7 +1795,7 @@ Le categorie di elementi che costituiscono un sistema informativo sono essenzial
 
 Le informazioni ruotano specialmente attorno ai processi aziendali, in quanto comportano uno scambio di informazioni fra più ruoli che appartengono ad aree diverse. Quindi anche il ciclo di vita della informazione può essere modellato così.
 
-![Image: image_122](./Progettazione%20del%20software_images/image_122.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_122.png)
 
 Avremo, quindi, un evento (azione di un processo esterno al SI) che produce dati, che vengono memorizzati/trasformati e che possono essere “messi in retroazione” per altri eventi che possono avere bisogno di quelle informazioni per i loro processi.
 
@@ -1821,7 +1821,7 @@ Mentre in una **modellazione per** **processo**, ogni aspetto dell’azienda è 
 
 Da alta modularità perché ciascun modulo è finalizzato al supporto di specifiche categorie di processi e alta **integrabilità**.
 
-![Image: image_123](./Progettazione%20del%20software_images/image_123.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_123.png)
 
 Vantaggi
 
@@ -1851,7 +1851,7 @@ Un’organizzazione si può rappresentare come un insieme di attività che posso
 2. **tattico**
 3. **operativo**
 
-![Image: image_124](./Progettazione%20del%20software_images/image_124.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_124.png)
 
 **Livello Operativo** Questo livello riguarda le **operazioni correnti** dell'azienda, che consistono nell'esecuzione delle attività che permettono all'azienda di funzionare.
 
@@ -2004,11 +2004,11 @@ Uso di uno schema universalmente accettato
 
 **Orizzonte temporale**
 
-![Image: image_125](./Progettazione%20del%20software_images/image_125.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_125.png)
 
 **Visione Statica/Tradizionale 🡪** i SI si concentravano sull'elaborazione e la memorizzazione dei dati grezzi e delle transazioni. Servivano al management per avere una visione d'insieme dell'andamento, basandosi prevalentemente su **dati storici** e report periodici. Questi sistemi erano utili per la conoscenza di ciò che era **già intercorso storicamente** o ciò che l'azienda stava raggiungendo in **tempo reale**.
 
-![Image: image_126](./Progettazione%20del%20software_images/image_126.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_126.png)
 
 **Visione Statica/Tradizionale 🡪** il SI è concepito come un alleato che supporta le decisioni future attraverso la capacità di **simulazione e previsione** e non più come un semplice strumento di memorizzazione.
 
@@ -2024,7 +2024,7 @@ L'obiettivo strategico è quindi quello di ottenere un sistema informativo che s
 
 L'obiettivo principale dell'analisi della Catena del Valore è identificare le aree di miglioramento all'interno dell'organizzazione per aumentare il **vantaggio competitivo** e, di conseguenza, massimizzare i margini di profitto.
 
-**![Image: image_127](./Progettazione%20del%20software_images/image_127.png)**
+**![Progettazione del software](./Progettazione%20del%20software_images/image_127.png)**
 
 Il principio centrale è che le attività svolte, come l’assemblaggio dei prodotti o la formazione dei dipendenti, creano valore per il cliente e costituiscono le **fondamenta del vantaggio competitivo**.
 
@@ -2035,7 +2035,7 @@ Il modello di Porter scompone le attività di un'impresa in due categorie princi
 * **attività primarie**
 * **attività di supporto**
 
-![Image: image_128](./Progettazione%20del%20software_images/image_128.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_128.png)
 
 **Attività primarie** Attività che contribuiscono direttamente alla creazione dell'output (prodotti e servizi) di un'organizzazione.
 
@@ -2075,7 +2075,7 @@ Porter identifica quattro driver che permettono di rilevare il livello dell’in
 
 La misurazione dei quattro driver deve essere effettuata sia analizzando il prodotto, che il processo. Il risultato ottenuto permette di classificare le imprese in una matrice con quattro quadranti: la **Griglia dell’Intensità Informativa di Porter e Millar**, che profila l’intensità informativa del business aziendale incrociando intensità informativa del prodotto e del processo. Può essere considerata una estensione della Catena del Valore.
 
-![Image: image_129](./Progettazione%20del%20software_images/image_129.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_129.png)
 
 Tale matrice mostra come il fabbisogno informativo (I) di un SI sia proporzionale all’intensità informativa del prodotto (IO) e del processo (IP)
 
@@ -2112,7 +2112,7 @@ Le ERP seguono quello che è chiamato **Paradigma ERP** che stabilisce tre carat
 
 I dati risultano sempre sincronizzati, poiché non esistono copie ridondanti che possono divergere nel tempo. Ogni aggiornamento è tracciabile, rendendo possibile sapere chi ha modificato cosa e quando.
 
-![Image: image_130](./Progettazione%20del%20software_images/image_130.png) ![Image: image_131](./Progettazione%20del%20software_images/image_131.png)
+![Progettazione del software](./Progettazione%20del%20software_images/image_130.png) ![Progettazione del software](./Progettazione%20del%20software_images/image_131.png)
 
 Tracciare significa non solo registrare i dati, ma anche poter risalire a **ciò che ha determinato un aggiornamento della base di dati** e **a chi lo ha effettuato**. La tracciabilità, quindi, va oltre il semplice valore memorizzato e include il contesto che ne giustifica la modifica.
 

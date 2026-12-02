@@ -396,7 +396,7 @@ ORDER BY score DESC
 
 # Formula 1
 
-![alt text](visualisation.png)
+![Formula 1](visualisation.png)
 
 1. Elenco piloti con squadra e nazionalità
 Restituisce per ogni pilota il nome, la nazionalità e il nome del team per cui corre.

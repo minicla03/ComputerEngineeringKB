@@ -18,7 +18,7 @@ Definiamo $L$ come la matrice di adiacenza (o **citation matrix**) del nostro gr
 
 Il **Bibliographic Coupling** (accoppiamento bibliografico) e la **Co-citation** (co-citazione) sono due metriche strutturali utilizzate nella network analysis per quantificare la similarità semantica tra documenti. Invece di impiegare tecniche di Natural Language Processing sui testi, questi metodi estraggono relazioni latenti operando puramente sull'algebra lineare del grafo delle citazioni.
 
-![alt text](image-14.png){width=50% height=50%}
+![Co-Citation e Bibliographic Coupling](image-14.png){width=50% height=50%}
 
 BC è una misura di similarità tra due documenti che citano, mentre CC è una misura di similarità tra due documenti citati. In BC, la similarità si basa sul numero di riferimenti condivisi, mentre in CC si basa sul numero di volte che due documenti sono citati insieme da altri documenti.
 

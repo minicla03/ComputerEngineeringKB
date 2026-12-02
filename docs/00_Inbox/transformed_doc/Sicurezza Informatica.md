@@ -1,4 +1,4 @@
-![Image: image_001](./Sicurezza%20Informatica_images/image_001.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_001.png)
 
 **SICUREZZA INFORMATICA**
 
@@ -145,7 +145,7 @@ Le **superfici di attacco** tramite cui si può ricevere un attacco sono:
 
 **ingegneria sociale** 🡪tecniche sociologiche, psicologiche per manipolare le persone e farle fare quello che serve per raggiungere i propri scopi sfruttando la complessità dell’essere umano agendo sul piano psicologico sfruttando la fiducia che c’è fra i rapporti umani o i **bias cognitivi**, cioè le **devianze** delle persone. Tutti noi possiamo essere target perché possiamo avere denaro o dati che possono essere venduti. Il motivo per cui si spente tempo per trovare tecniche per fregare le persone invece che cercare le vulnerabilità è che la rete **PULLULA DI POLLI DA FOTTERE**, non tutti sono a conoscenza dei rischi che si possono correre in rete.
 
-![Image: image_002](./Sicurezza%20Informatica_images/image_002.png)**Phishing-Social-Baiting-Dumpster Diving-Piggybacking-FakeNews-ClickBaiting-Denigration-Clicktivismo-Grooming-Happy slapping- Outing e trickery-Scam-Dating Online**
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_002.png)**Phishing-Social-Baiting-Dumpster Diving-Piggybacking-FakeNews-ClickBaiting-Denigration-Clicktivismo-Grooming-Happy slapping- Outing e trickery-Scam-Dating Online**
 
 In generale per tutti questi attacchi bisogna non credere a tutto quello che troviamo in rete ed essere più critici e non far vincere la curiosità pensando di avere tutto sotto controllo e di saper gestire la situazione perché non conosciamo l’altra parte.
 
@@ -323,7 +323,7 @@ locale vengano svuotati.
 
 In alternativa, alcuni malware criptano i dati dell’utente e richiedono di pagare un riscatto per ottenere la chiave necessaria al recupero di tali informazioni (**ransomware**).
 
-![Image: image_003](./Sicurezza%20Informatica_images/image_003.png)**PACKET SNIFFING**
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_003.png)**PACKET SNIFFING**
 
 Lo **sniffing** consiste nell’intercettazione dei dati che transitano in una rete: può essere svolta sia per scopi sia per scopi illeciti per rubare informazioni.
 
@@ -347,7 +347,7 @@ Un attacco **DoS** (**Denial of Service**) è una tecnica informatica utilizzata
 
 * **saturare la banda** l'attaccante invia un traffico elevato in modo da occupare tutta la larghezza di banda disponibile, impedendo il normale accesso degli utenti.
 * **esaurire le risorse** il server viene inondato di richieste, consumando RAM, CPU e altre risorse, fino a bloccare il sistema.
-* **sfruttare le vulnerabilità** alcuni attacchi DoS sfruttano bug nei software per causare crash o malfunzionamenti. ![Image: image_004](./Sicurezza%20Informatica_images/image_004.png)Questo viene realizzato con malware che prendono il controllo di una macchina, **bot** (robot) o **zombie**, che poi viene utilizzata per lanciare o gestire attacchi che sono difficili da ricondurre al creatore del bot stesso. Il bot viene in genere installato su centinaia o migliaia di computer appartenenti a terzi ignari. L’insieme dei bot (**botnet**) è in grado di agire in modo coordinato per realizzare un attacco. Il motivo della botnet è che gli attuali sistemi di sicurezza, quando si vedono arrivare troppe richieste da parte di singolo host, sono in grado di riconosce l’attacco DoS e quindi di rilasciare le risorse per evitare il disservizio. Un altro motivo è, l’attaccante, in questo modo si può nascondere, perché usa un **handler zombie**, un server centrale che comanda i dispositivi zombie della botnet e fra i tanti dispositivi zombie è difficile risalire a lui. Alcuni attacchi DoS, usano **attacchi di riflessione** che consistono nello sfruttare una vulnerabilità nelle configurazioni di rete e nei protocolli di comunicazione per inviare traffico dannoso verso un bersaglio, senza che l'attaccante stesso debba generare direttamente tutto il traffico, aumentando l'effetto dell'attacco.
+* **sfruttare le vulnerabilità** alcuni attacchi DoS sfruttano bug nei software per causare crash o malfunzionamenti. ![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_004.png)Questo viene realizzato con malware che prendono il controllo di una macchina, **bot** (robot) o **zombie**, che poi viene utilizzata per lanciare o gestire attacchi che sono difficili da ricondurre al creatore del bot stesso. Il bot viene in genere installato su centinaia o migliaia di computer appartenenti a terzi ignari. L’insieme dei bot (**botnet**) è in grado di agire in modo coordinato per realizzare un attacco. Il motivo della botnet è che gli attuali sistemi di sicurezza, quando si vedono arrivare troppe richieste da parte di singolo host, sono in grado di riconosce l’attacco DoS e quindi di rilasciare le risorse per evitare il disservizio. Un altro motivo è, l’attaccante, in questo modo si può nascondere, perché usa un **handler zombie**, un server centrale che comanda i dispositivi zombie della botnet e fra i tanti dispositivi zombie è difficile risalire a lui. Alcuni attacchi DoS, usano **attacchi di riflessione** che consistono nello sfruttare una vulnerabilità nelle configurazioni di rete e nei protocolli di comunicazione per inviare traffico dannoso verso un bersaglio, senza che l'attaccante stesso debba generare direttamente tutto il traffico, aumentando l'effetto dell'attacco.
 
 **DoS: SYN FLOODING**
 
@@ -637,11 +637,11 @@ Tutti questi problemi hanno portato a realizzare algoritmi di codifica molto com
 
 Oggi la crittografica moderna si basa ancora sul cifrare a blocchi, realizzati combinando blocchi di sostituzione e permutazione. Non c’è logica dietro queste funzioni, sono solo operazioni fatte con un certo criterio. Il vantaggio è che sono semplici da realizzare anche a livello hardware.
 
-![Image: image_005](./Sicurezza%20Informatica_images/image_005.png)![Image: image_006](./Sicurezza%20Informatica_images/image_006.png)![Image: image_007](./Sicurezza%20Informatica_images/image_007.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_005.png)![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_006.png)![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_007.png)
 
 **Cifrari a blocchi**
 
-![Image: image_008](./Sicurezza%20Informatica_images/image_008.png)Nella cifratura a blocchi il testo viene diviso in blocchi di N byte che vengono cifrati in maniera indipendente dagli altri blocchi.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_008.png)Nella cifratura a blocchi il testo viene diviso in blocchi di N byte che vengono cifrati in maniera indipendente dagli altri blocchi.
 
 Se nel divide in blocchi il testo, se non dovesse coprire gli N bit, viene aggiunto del **padding** per riempiere il blocco.
 
@@ -654,7 +654,7 @@ Sono cifrari **monoalfabetici**, cioè, che usano una sola chiave pe cifrare tut
 
 **DES**
 
-![Image: image_009](./Sicurezza%20Informatica_images/image_009.png)Il DES (Data Encryption Standard) è un algoritmo di cifratura a chiave simmetrica pubblicato che usa chiavi a 56 bit per cifrare blocchi di testo da 64 bit.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_009.png)Il DES (Data Encryption Standard) è un algoritmo di cifratura a chiave simmetrica pubblicato che usa chiavi a 56 bit per cifrare blocchi di testo da 64 bit.
 
 Gli input dell’algoritmo di cifratura sono un blocco di testo in chiaro di dimensione 2w bit e una chiave K. Il blocco di testo in chiaro è suddiviso in due metà, LE0 e RE0. Le due metà dei dati attraversano *n round* di elaborazione e poi si combinano per produrre il blocco di testo cifrato. Ciascun round *i* ha come input LEi−1 e REi−1 provenienti dal round precedente, e anche una sottochiave *Ki* che deriva dalla K complessiva. In generale, le sottochiavi *Ki* differiscono da K e tra di loro.
 
@@ -683,7 +683,7 @@ Per ogni round, si eseguono i seguenti passaggi:
 
 Questo processo viene ripetuto per tutti i 16 round, producendo così **16 sottochiavi K₁, K₂, ..., K₁₆**, ciascuna diversa ma derivata dalla chiave iniziale.
 
-![Image: image_010](./Sicurezza%20Informatica_images/image_010.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_010.png)
 
 Il **Triple DES (3DES)** è un'evoluzione del DES pensata per migliorare la sicurezza, visto che era diventato vulnerabile agli attacchi brute force.
 
@@ -748,15 +748,15 @@ Le principali modalità di concatenazione sono:
 
 **Block chaining** Prevede che ogni blocco di testo in chiaro venga prima combinato, tramite operazione XOR, con il blocco di testo precedentemente cifrato, e dopo cifrato con la chiave. Il primo blocco viene invece XORato con un valore dell’IV. Questo approccio rende la cifratura **polialfabetica**, cioè anche se la chiave resta invariata, ogni blocco produce un output diverso grazie alla dipendenza dai blocchi precedenti. Un limite è che non consente la cifratura parallela: ogni blocco deve attendere la cifratura di quello che lo precede, rallentando il processo in sistemi ad alta velocità o in contesti di streaming.
 
-![Image: image_011](./Sicurezza%20Informatica_images/image_011.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_011.png)
 
-**Feedback** Consente invece di effettuare la cifratura **byte per byte** (o anche bit per bit). In questo schema si utilizza un **registro a scorrimento**, inizializzato con un IV, il cui contenuto viene cifrato a ogni passo. Il primo byte (o bit) dell’output cifrato viene poi XORato con il carattere del testo in chiaro per ottenere il testo cifrato. Questo risultato viene poi reinserito nel registro, che scorre, influenzando così i passaggi successivi. Anche in questo caso si ottiene un comportamento polialfabetico, ma con la flessibilità di operare a livello di singoli caratteri. Tuttavia, un errore in un singolo bit del testo cifrato può influenzare la decifratura di più byte consecutivi (di solito 8), fino a quando il byte corrotto esce dal registro. Un limite di questo metodo è che se un bit del testo cifrato viene invertito casualmente durante la trasmissione, gli 8 byte che ![Image: image_012](./Sicurezza%20Informatica_images/image_012.png)vengono decifrati mentre il byte corrotto si trova nel registro a scorrimento risulteranno anch’essi corrotto, ma non appena il byte corrotto esce dal registro a scorrimento verrà nuovamente generato del testo in chiaro corretto
+**Feedback** Consente invece di effettuare la cifratura **byte per byte** (o anche bit per bit). In questo schema si utilizza un **registro a scorrimento**, inizializzato con un IV, il cui contenuto viene cifrato a ogni passo. Il primo byte (o bit) dell’output cifrato viene poi XORato con il carattere del testo in chiaro per ottenere il testo cifrato. Questo risultato viene poi reinserito nel registro, che scorre, influenzando così i passaggi successivi. Anche in questo caso si ottiene un comportamento polialfabetico, ma con la flessibilità di operare a livello di singoli caratteri. Tuttavia, un errore in un singolo bit del testo cifrato può influenzare la decifratura di più byte consecutivi (di solito 8), fino a quando il byte corrotto esce dal registro. Un limite di questo metodo è che se un bit del testo cifrato viene invertito casualmente durante la trasmissione, gli 8 byte che ![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_012.png)vengono decifrati mentre il byte corrotto si trova nel registro a scorrimento risulteranno anch’essi corrotto, ma non appena il byte corrotto esce dal registro a scorrimento verrà nuovamente generato del testo in chiaro corretto
 
-![Image: image_013](./Sicurezza%20Informatica_images/image_013.png)**Stream** Si parte da un IV che viene cifrato con la chiave per produrre un primo blocco di output. Questo blocco viene poi ricifrato per generare il blocco successivo, e così via. Si ottiene così una sequenza pseudo-casuale di blocchi detta **keystream**, che viene poi XORata con il testo in chiaro per ottenere il testo cifrato. La decodifica avviene generando lo stesso keystream e applicando la stessa XOR. Il vantaggio è che un errore di trasmissione non si propaga oltre il bit corrotto, rendendola adatta a canali rumorosi o inaffidabili.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_013.png)**Stream** Si parte da un IV che viene cifrato con la chiave per produrre un primo blocco di output. Questo blocco viene poi ricifrato per generare il blocco successivo, e così via. Si ottiene così una sequenza pseudo-casuale di blocchi detta **keystream**, che viene poi XORata con il testo in chiaro per ottenere il testo cifrato. La decodifica avviene generando lo stesso keystream e applicando la stessa XOR. Il vantaggio è che un errore di trasmissione non si propaga oltre il bit corrotto, rendendola adatta a canali rumorosi o inaffidabili.
 
 **Counter** Permette non solo una cifratura **in parallelo**, ma anche un **accesso casuale ai blocchi cifrati**. Il funzionamento prevede che si parta da un IV iniziale, al quale si aggiunge un contatore incrementale per ogni blocco. Ogni valore del contatore viene cifrato con la chiave per generare un blocco di keystream, da XORare poi con il corrispondente blocco di testo in chiaro. Poiché i valori del contatore possono essere pre-generati, consente un'elevata parallelizzazione ed efficienza. L’unico vincolo è che ogni IV utilizzato con una stessa chiave deve essere **unico**, altrimenti si compromette la sicurezza del sistema.
 
-![Image: image_014](./Sicurezza%20Informatica_images/image_014.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_014.png)
 
 **SCAMBIO DELLE CHIAVI**
 
@@ -791,14 +791,14 @@ Un **Key Translation Center** **(KTC)** trasferisce chiavi simmetriche per la co
 
 Un **Key Distribution Center** (**KDC**) genera e distribuisce le chiavi di sessione. L’entità A invia una richiesta al KDC per una chiave simmetrica da usare come chiave di sessione per la comunicazione con B. Il KDC genera una chiave di sessione simmetrica, e poi cifra la chiave di sessione con la chiave master che condivide con A e la invia ad A. Il KDC cifra anche la chiave di sessione con la chiave master che condivide con B e la invia a B. Oppure, invia entrambi i valori di chiave cifrati ad A, e A inoltra a B la chiave di sessione cifrata con la chiave master condivisa dal KDC e da B.
 
-![Image: image_015](./Sicurezza%20Informatica_images/image_015.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_015.png)
 
 Anche se una TTP può semplificare e rafforzare la fiducia tra le parti, **introduce un punto di fallimento** cioè
 
 * Se la TTP viene compromessa, l’intero sistema può essere a rischio.
 * la **fiducia** è un elemento esterno alla tecnologia: si basa su un fornitore di chiavi che spesso è un’azienda e che quindi non è detto che agisca in modo leale e trasparenza.
 
-![Image: image_016](./Sicurezza%20Informatica_images/image_016.png)Il fatto che una sola entità possa avere accesso a tutte queste informazioni, se decidesse (o venisse costretta), potrebbe monitorare, controllare o manipolare le comunicazioni di milioni di persone.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_016.png)Il fatto che una sola entità possa avere accesso a tutte queste informazioni, se decidesse (o venisse costretta), potrebbe monitorare, controllare o manipolare le comunicazioni di milioni di persone.
 
 Questa **centralizzazione del potere e dell’accesso** è vista con grande sospetto in ambiti governativi, aziendali ad alto rischio ecc.
 
@@ -902,7 +902,7 @@ messaggio usando la chiave pubblica di Alice;
 
 1. quando Alice riceve il messaggio, lo decifra usando la propria chiave privata. Nessun altro può decifrare il messaggio perché soltanto Alice è a conoscenza della propria chiave privata.
 
-![Image: image_017](./Sicurezza%20Informatica_images/image_017.png)![Image: image_018](./Sicurezza%20Informatica_images/image_018.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_017.png)![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_018.png)
 
 Tutti i partecipanti hanno accesso alle chiavi pubbliche, mentre le chiavi private sono generate in proprio da ogni partecipante e di quindi non è mai richiesta la distribuzione. Finché la chiave privata di un utente rimane protetta e segreta, le comunicazioni in ingresso sono sicure. In qualunque momento, un sistema può cambiare la propria chiave privata e pubblicare la corrispondente chiave pubblica per rimpiazzare quella vecchia.
 
@@ -923,7 +923,7 @@ Questo però non garantisce la confidenzialità, quindi può essere intercettato
 
 È però possibile fornire sia la funzione di autenticazione che la confidenzialità tramite un doppio utilizzo dello schema a chiave pubblica; si comincia cifrando un messaggio, usando la chiave privata del mittente. Ciò fornisce la firma digitale. Quindi, si cifra nuovamente usando al chiave pubblica del destinatario. Il testo cifrato finale può essere decifrato solo dal legittimo destinatario, che è l’unico a possedere la chiave privata corrispondente. Quindi è ottenuta la confidenzialità. Lo svantaggio di questo approccio è che l’algoritmo a chiave pubblica, che è di suo complesso, deve essere eseguito quattro volte invece di due per ogni comunicazione.
 
-![Image: image_019](./Sicurezza%20Informatica_images/image_019.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_019.png)
 
 I principali algoritmi di crittografia asimmetrica includono:
 
@@ -974,7 +974,7 @@ Cioè, *e* e *d* sono inversi moltiplicativi modulo φ(n). Secondo le regole del
 1. Deve essere relativamente semplice calcolare Me mod n e Cd mod n per qualsiasi M < n.
 2. Non sia fattibile determinare *d* dati *e* ed *n*
 
-![Image: image_020](./Sicurezza%20Informatica_images/image_020.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_020.png)
 
 La crittografia asimmetrica può essere impiegata per creare cripto-sistemi più complessi che permettono di garantire alcuni principi della CIA.
 
@@ -995,7 +995,7 @@ Una firma digitale è un valore calcolato con un algoritmo crittografico e assoc
 * Deve essere computazionalmente infattibile falsificare.
 * Deve essere agevole mantenerne una copia in memoria.
 
-![Image: image_021](./Sicurezza%20Informatica_images/image_021.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_021.png)
 
 * Alice usa la sua chiave privata DA per calcolare DA(P) e poi cifra ciò che ha ottenuto con la chiave pubblica del destinatario Bob, ottenendo EB(DA(P))
 * Bob, alla ricezione, effettua il percorso inverso, applicando prima la sua chiave privata e poi quella pubblica del sender Alice, cioè DB(EA(P))
@@ -1006,7 +1006,7 @@ Da questo si capisce che il mittente deve esser per forza Alice perché, ha usat
 
 ❌non è assicurata l’integrità, perché terzi possono intromettersi nella comunicazione
 
-![Image: image_022](./Sicurezza%20Informatica_images/image_022.png)I dati devono rimanere invariati se qualcuno gli altera cambia anche la firma. Quindi quando il destinatario riceve il messaggio la confronta con la sua firma, questa non corrisponde. L’attaccante potrebbe pensare di rigenerare la chiave, ma questo è difficile computazionalmente,
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_022.png)I dati devono rimanere invariati se qualcuno gli altera cambia anche la firma. Quindi quando il destinatario riceve il messaggio la confronta con la sua firma, questa non corrisponde. L’attaccante potrebbe pensare di rigenerare la chiave, ma questo è difficile computazionalmente,
 
 Quindi l’importante è rendere segreta la firma, il messaggio può essere anche in chiaro. DELLA PRIVACY CE NE FOTTIAMO.
 
@@ -1033,11 +1033,11 @@ Il digest è mandato in chiaro, quindi chi si intromette, potrebbe modificare il
 1. Il codice hash è cifrato, usando la cifratura a chiave pubblica, con la chiave privata del mittente. Fornisce anche una firma digitale, perché solo il mittente potrebbe aver prodotto il codice hash cifrato.
 2. Se si vuole ottenere sia la confidenzialità che la firma digitale, allora il messaggio più il codice hash cifrato con la chiave privata possono essere cifrati usando una chiave simmetrica segreta
 
-![Image: image_023](./Sicurezza%20Informatica_images/image_023.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_023.png)
 
 **Pretty Good Privacy** Pretty Good Privacy (PGP) è un sistema di crittografia e firma digitale che garantisce la riservatezza, l'integrità e l'autenticità per proteggere le comunicazioni via email.
 
-![Image: image_024](./Sicurezza%20Informatica_images/image_024.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_024.png)
 
 PGP combina sia **crittografia simmetrica** che **crittografia asimmetrica** (a chiave pubblica e privata).
 
@@ -1096,7 +1096,7 @@ Il certificato per la chiave pubblica di Bob include informazioni uniche di iden
 
 Queste informazioni vengono poi firmate calcolando un valore hash delle informazioni (SHA-1) e generando una firma digitale usando il valore hash e la chiave privata della CA. Bob può quindi trasmettere questo certificato ad altri utenti, o allegare l certificato a qualsiasi documento o blocco di dati che firma. Chiunque abbia bisogno di usare la chiave pubblica di Bob può essere sicuro che la chiave pubblica contenuta nel certificato di Bob sia valida perché il certificato è firmato dalla CA fidata.
 
-![Image: image_025](./Sicurezza%20Informatica_images/image_025.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_025.png)
 
 **FORMATO CA**
 
@@ -1145,7 +1145,7 @@ per la sua chiave pubblica.
 
 un server, un processo o qualsiasi elemento) che può essere identificato nel nome del soggetto di un certificato di chiave pubblica.
 
-![Image: image_026](./Sicurezza%20Informatica_images/image_026.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_026.png)
 
 In una **Public Key Infrastructure (PKI)**, quando un'entità vuole ottenere la chiave pubblica di un'altra per comunicare in modo sicuro, non si fida ciecamente della chiave ricevuta. È necessario **verificare l’autenticità** della chiave pubblica attraverso una catena di certificati digitali firmati.
 
@@ -1183,7 +1183,7 @@ Si usano chiavi diverse, scelta casualmente, per ciascuna nuova connessione pe m
 
 *core dump* cade nelle mani sbagliate.
 
-![Image: image_027](./Sicurezza%20Informatica_images/image_027.png)Per aggiungere casualità gli protocolli di autenticazione prevedono di lanciare una **sfida** fra le parti che desiderano comunicare. La parte che avvia la comunicazione invia, un numero casuale all’altra parte, la quale provvede a trasformarlo tramite una regola ed a restituirlo.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_027.png)Per aggiungere casualità gli protocolli di autenticazione prevedono di lanciare una **sfida** fra le parti che desiderano comunicare. La parte che avvia la comunicazione invia, un numero casuale all’altra parte, la quale provvede a trasformarlo tramite una regola ed a restituirlo.
 Il numero casuale impiegato è detto **nounce** e ciò rende molto più difficile gli attacchi.
 
 L’**AP in chiaro** consiste che una parte manda all’altra un messaggio dicendo chi è, quindi l’autenticazione avviene tramite scambio di username. Questo protocollo ha il problema che il ricevente non ha la certezza che chi manda il messaggio sia effettivamente la persona con la quale voleva comunicare, perché essendo il messaggio in chiaro può essere facilmente intercettato.
@@ -1205,7 +1205,7 @@ Possiamo provare con **AP a due vie con sfida**. Supponiamo Alice e Bob abbiano 
 
 Il protocollo contiene cinque messaggi. È possibile ridurre il numero di messaggi scambiati facendo iniziare ad Alice la senza aspettare che sia Bob a farlo. Bob invia la sua richiesta mentre risponde a quella di Alice. L’intero protocollo si riduce quindi a tre messaggi, invece di cinque.
 
-![Image: image_028](./Sicurezza%20Informatica_images/image_028.png)![Image: image_029](./Sicurezza%20Informatica_images/image_029.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_028.png)![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_029.png)
 
 Essendo che non si conosce la chiave non sarebbe possibile cifrare i nounce.
 
@@ -1218,7 +1218,7 @@ A questo punto Trudy ha l’informazione mancante e può completare la prima ses
 
 SI SONO AUTOFOTTUTI!!!
 
-![Image: image_030](./Sicurezza%20Informatica_images/image_030.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_030.png)
 
 Le quattro regole generali seguenti sono spesso di aiuto.
 
@@ -1259,15 +1259,15 @@ Dal punto di vista della sicurezza:
 * Trudy **non può richiedere il calcolo di un digest su dati scelti**
 * **Non può nemmeno calcolare un HMAC valido**, perché non ha accesso alla chiave segreta KAB.
 
-![Image: image_031](./Sicurezza%20Informatica_images/image_031.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_031.png)
 
-![Image: image_032](./Sicurezza%20Informatica_images/image_032.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_032.png)
 
 Ripensandoci meglio, dopotutto forse questo algoritmo non serve a nulla: per parlare con *n* persone in questo modo servono *n* chiavi. Queste informazioni devono essere distribuite o scambiate in maniera sicura e devono essere mantenute segrete, ma questo può essere un problema.
 
 Si può introdurre un centro di distribuzione delle chiavi o **KDC**. Ogni utente ha una singola chiave condivisa con il KDC e la gestione dell’autenticazione e della chiave di sessione sono gestite dal KDC.
 
-![Image: image_033](./Sicurezza%20Informatica_images/image_033.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_033.png)
 
 1. Alice sceglie una chiave di sessione *Ks* e indica al KDC che vuole comunicare con Bob usando *Ks.*
 2. Questo messaggio viene cifrato usando la chiave segreto che Alice condivide (solamente) con KDC, *KA.*
@@ -1287,7 +1287,7 @@ Nel frattempo, Trudy è tornata alle sue vecchie abitudini e intercetta i messag
 
 Per bloccare gli attacchi di ripetizione si può aggiungere al messaggio un timestampin modoc che quelli scaduti vengono immediatamente scartati dal
 
-![Image: image_034](./Sicurezza%20Informatica_images/image_034.png)destinatario. Il problema di questo approccio è che su una rete gli orologi non sono mai sincronizzati; quindi, si deve prevedere un intervallo di tempo in cui il timestamp rimane valido.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_034.png)destinatario. Il problema di questo approccio è che su una rete gli orologi non sono mai sincronizzati; quindi, si deve prevedere un intervallo di tempo in cui il timestamp rimane valido.
 
 Trudy può ripetere il messaggio durante questo intervallo e farla franca.
 
@@ -1307,7 +1307,7 @@ Ogni messaggio contiene il numero casuale del ricevitore, come prova che il mess
 
 comunicare. Al primo scambio di dati, ognuno dei due può vedere che l’altro è in possesso di un’identica copia di *Ks,* quindi l’autenticazione è completata.
 
-![Image: image_035](./Sicurezza%20Informatica_images/image_035.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_035.png)
 
 **KERBEROS**
 
@@ -1331,7 +1331,7 @@ AS è simile a un KDC, nel senso che condivide una password segreta con ogni ute
 
 Se Trudy tenta di fare il login con il nome di Alice, la password che inserirà sarà sbagliata e la workstation potrà accorgersene in quanto la parte standard del messaggio 2 non sarà corretta.
 
-![Image: image_036](./Sicurezza%20Informatica_images/image_036.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_036.png)
 
 Dopo il login, Alice può chiedere alla workstation di contattare il file server Bob.
 
@@ -1378,13 +1378,13 @@ La mutua autenticazione si può eseguire anche usando la crittografia a chiave p
 
 Che cosa può fare Trudy per cercare di forzare questo protocollo? Può fabbricare il messaggio 3 e cercare d’ingannare Bob facendogli spedire un messaggio ad Alice. Alice, però, vedrà un *RA* che non ha spedito e quindi non procederà ulteriormente. Trudy non può falsificare il messaggio 7 di ritorno a Bob, perché non conosce né *RB* né *KS,* e non può saperli senza avere la chiave privata di Alice. Quindi Trudy non riesce a fare niente.
 
-![Image: image_037](./Sicurezza%20Informatica_images/image_037.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_037.png)
 
 **Comunicazioni sicure e interazioni**
 
 Anche il modello ISO/OSI, per la comunicazione in rete, può essere reso sicuro nei suoi vari livelli, andando ad estendere il protocollo con altri layer che implementano la sicurezza.
 
-![Image: image_038](./Sicurezza%20Informatica_images/image_038.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_038.png)
 
 **TLS/SSL**
 
@@ -1524,7 +1524,7 @@ Serve un meccanismo di gestione delle chiavi detto **Internet Security Associati
 
 Le **politiche di sicurezza** sono applicate a ogni pacchetto IP che transita da una sorgente a una destinazione. La politica IPsec è determinata principalmente dall’interazione di due banche dati, la banca dati **Security Association Database SAD** e la banca dati **Security Policy Database SPD**.
 
-![Image: image_039](./Sicurezza%20Informatica_images/image_039.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_039.png)
 
 **Flusso generale**
 
@@ -1593,7 +1593,7 @@ IPsec cerca nel SPD una corrispondenza con questo pacchetto.
   + Se la politica è **BYPASS**, allora non vi è alcuna successiva elaborazione IPsec; il pacchetto viene inoltrato alla rete per essere trasmesso.
   + Se la politica è **PROTECT**, allora viene eseguita una ricerca nel SAD per trovare una voce corrispondente. Se non viene trovata nessuna voce, allora viene invocato IKE per creare un’associazione di sicurezza con le chiavi appropriate e vi si inserisce una voce. La voce corrispondente nel SAD determina l’elaborazione di questo pacchetto. Può essere eseguita la cifratura, l’autenticazione o entrambe, e può essere utilizzata la modalità **trasporto** o **tunnel**, dopodiché il pacchetto viene inoltrato alla rete per essere trasmesso.
 
-![Image: image_040](./Sicurezza%20Informatica_images/image_040.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_040.png)
 
 **Pacchetti in ingresso**
 Un pacchetto IP in ingresso innesca l’elaborazione IPsec.
@@ -1607,7 +1607,7 @@ IPsec determina, esaminando il campo **IP Protocol** (IPv4) o **Next Header** (I
   + Se non viene trovata alcuna corrispondenza, il pacchetto viene scartato.
   + In caso contrario, IPsec applica l’elaborazione appropriata ESP o AH. Successivamente, l’header IP viene elaborato e rimosso, e il contenuto del pacchetto viene consegnato al livello immediatamente superiore, come il TCP.
 
-![Image: image_041](./Sicurezza%20Informatica_images/image_041.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_041.png)
 
 IPsec può essere utilizzato in una modalità scelta fra le due possibili.
 
@@ -1617,7 +1617,7 @@ Nella **modalità tunnel** l’intero pacchetto IP, intestazione compresa, viene
 
 **Formato pacchetto AH (modalità trasporto)**
 
-![Image: image_042](./Sicurezza%20Informatica_images/image_042.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_042.png)
 
 Il formato dei pacchetti dell'Authentication Header (AH) è un'intestazione aggiuntiva utilizzata per fornire autenticazione e controllo dell'integrità ai pacchetti IP, senza però garantire la segretezza (cifratura).
 
@@ -1637,7 +1637,7 @@ Il controllo di integrità copre alcuni campi dell'intestazione IP, in particola
 
 **Formato dei pacchetti ESP**
 
-![Image: image_043](./Sicurezza%20Informatica_images/image_043.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_043.png)
 
 Un pacchetto ESP è costituito da un'intestazione (header) e, opzionalmente, un **trailer**, che incapsulano altri dati. Il formato include i campi:
 
@@ -1676,7 +1676,7 @@ Fornisce protezione principalmente ai protocolli di livello superiore (es. TCP, 
 
 Una Virtual Private Network (VPN) è una rete privata, mappata su rete pubblica, costituita da **circuiti virtuali** che consentono di restringere la comunicazione ad un dato insieme di host. La comunicazione fra i dispositivi che fanno parte della VPN può avvenire solo attraversando certi nodi, che devo anche’essi appartenere alla VPN. SI viene a creare una **connessione logica diretta** fra due host sopra al percorso fisico effettivo. Per creare le VPN si puà sfruttare il livello di rete IP e si implementa realizzando la comunicazione con la modalità tunnel di IPSec.
 
-![Image: image_044](./Sicurezza%20Informatica_images/image_044.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_044.png)
 
 Prima di attraversare il tunnel VPN che si tra fra due dispositivi che le appartengono, il pacchetto del mittente, viene incapsulato in un nuovo datagram IP il cui indirzzo di destinazione è il router all’estramità del tunnel, mentre l’IP sorgente è il router che fa da frontiera al mittente. Se le comunicazioni sono anche cifrate, la VPN diventa una sottorete sicura. Sfruttando il meccanismo del **tunneling** è difficile risalire a chi invia il messaggio e al destinatario, perché chi intercetta il messaggio vedrebbe gli IP dei router e il pacchetto originale è nascosto.
 
@@ -1713,7 +1713,7 @@ Secure/Multipurpose Internet Mail Extension (S/MIME) è un miglioramento della s
 **Finalità e Servizi Principali** S/MIME affronta diverse minacce alla sicurezza della posta elettronica, fornendo i seguenti servizi:
 
 * **Autenticazione**: Garantisce l'identità del mittente. Questo viene realizzato tramite firme digitali, che utilizzano l'algoritmo RSA/SHA-256. Un codice hash del messaggio viene creato con SHA-256, cifrato con la chiave privata del mittente e incluso nel messaggio. Il destinatario decifra il digest del messaggio con la chiave pubblica del mittente e lo confronta con un digest calcolato indipendentemente.
-* **Confidenzialità (Segretezza)**: Protegge il contenuto del messaggio da divulgazioni non autorizzate. La confidenzialità è ottenuta cifrando i messaggi, solitamente con AES-128 in modalità CBC, utilizzando una chiave di sessione monouso generata in modo pseudocasuale dal mittente per ogni messaggio. Questa chiave di sessione viene a sua volta cifrata con la chiave pubblica del destinatario e inclusa nel messaggio. Il destinatario recupera la chiave di sessione con la propria chiave privata e poi decifra il contenuto del messaggio. Non è necessario un protocollo di scambio chiavi di sessione tradizionale, dato che ogni messaggio è un ![Image: image_045](./Sicurezza%20Informatica_images/image_045.png)![Image: image_046](./Sicurezza%20Informatica_images/image_046.png)evento indipendente.
+* **Confidenzialità (Segretezza)**: Protegge il contenuto del messaggio da divulgazioni non autorizzate. La confidenzialità è ottenuta cifrando i messaggi, solitamente con AES-128 in modalità CBC, utilizzando una chiave di sessione monouso generata in modo pseudocasuale dal mittente per ogni messaggio. Questa chiave di sessione viene a sua volta cifrata con la chiave pubblica del destinatario e inclusa nel messaggio. Il destinatario recupera la chiave di sessione con la propria chiave privata e poi decifra il contenuto del messaggio. Non è necessario un protocollo di scambio chiavi di sessione tradizionale, dato che ogni messaggio è un ![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_045.png)![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_046.png)evento indipendente.
 * **Integrità dei Dati**: Assicura che il messaggio non sia stato alterato durante il trasferimento. Ciò è garantito dal codice hash (digital signature) che, se confrontato con il digest ricavato, rivela eventuali modifiche.
 * **Non-Ripudio**: Fornisce la prova che il mittente ha inviato il messaggio, impedendogli di negarlo in seguito.
 * **Compressione**: Offre la possibilità di comprimere un messaggio per risparmiare spazio durante la trasmissione e l'archiviazione. La compressione può essere applicata in qualsiasi ordine rispetto alle operazioni di firma e cifratura, sebbene sia sconsigliata per i dati binari già cifrati.
@@ -1741,7 +1741,7 @@ Questo attacco funziona perché le query e le risposte DNS sono correlate tramit
 
 Il problema è che il truffatore deve azzeccare il numero di sequenza per realizzare l’attacco e individuarlo è abbastanza semplice.
 
-![Image: image_047](./Sicurezza%20Informatica_images/image_047.png)**Trudy invia una richiesta DNS** al server DNS di una vittima per un nome appartenente a un dominio controllato da Trudy.
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_047.png)**Trudy invia una richiesta DNS** al server DNS di una vittima per un nome appartenente a un dominio controllato da Trudy.
 
 Il server DNS della vittima, non avendo l'informazione in cache, **contatta il server DNS autoritativo** del dominio di Trudy.
 
@@ -1848,13 +1848,13 @@ Il formato del MPDU si differenzia in base ai vari protocolli MAC in uso. In gen
 
 I campi che precedono il campo MSDU costituiscono l’header MAC, mentre il campo che segue il campo MSDU è detto trailer MAC. L’header e il trailer contengono informazioni di controllo che accompagnano il campo dati e che vengono utilizzate dal protocollo MAC.
 
-![Image: image_048](./Sicurezza%20Informatica_images/image_048.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_048.png)
 
 **Logical Link Control** **LLC** − Sono responsabili non solo del rilevamento degli errori tramite il CRC, ma anche del ripristino da tali errori ritrasmettendo i frame danneggiati. Nell’architettura del protocollo LAN queste due funzioni vengono suddivise tra i livelli MAC e LLC. Il livello MAC è responsabile del rilevamento degli errori e dell’eliminazione di eventuali frame contenenti errori. Il livello LLC tiene facoltativamente traccia di quali frame sono stati ricevuti in modo corretto e ritrasmette quelli che falliscono
 
 **Servizi IEEE 802.11**
 
-![Image: image_049](./Sicurezza%20Informatica_images/image_049.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_049.png)
 
 **FASI OPERTIVE**
 
@@ -1872,7 +1872,7 @@ operazioni che permettono di generare e distribuire le chiavi crittografiche all
 
 zione terminale attraverso l’AP. L’ombreggiatura e l’icona relativa al modulo di cifratura stanno a indicare che il trasferimento sicuro dei dati riguarda solamente la STA e l’AP; non è prevista una protezione end-to-end.
 
-![Image: image_050](./Sicurezza%20Informatica_images/image_050.png)**Termine della connessione** – L’AP e la STA si scambiano i frame. Durante
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_050.png)**Termine della connessione** – L’AP e la STA si scambiano i frame. Durante
 
 questa fase si interrompe la connessione protetta per poi ripristinare la connessione allo stato originale
 
@@ -1971,7 +1971,7 @@ I firewall utilizzano quattro tecniche principali per controllare gli accessi:
 3. **Politiche di default**: *Default = discard* (ciò che non è espressamente permesso è proibito - più conservativa) o *Default = forward* (ciò che non è espressamente proibito è permesso - meno sicura ma più facile da usare).
 4. **Debolezze**: Non esaminano i dati degli strati superiori, quindi non possono prevenire attacchi che sfruttano vulnerabilità specifiche delle applicazioni. La funzionalità di logging è limitata. Non supportano schemi avanzati di autenticazione utente. Sono vulnerabili ad attacchi che sfruttano problemi delle specifiche TCP/IP (es. spoofing degli indirizzi a livello di rete). Sono suscettibili a violazioni di sicurezza dovute a configurazioni errate.
 
-![Image: image_051](./Sicurezza%20Informatica_images/image_051.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_051.png)
 
 **Attacchi e contromisure**:
 
@@ -1996,7 +1996,7 @@ I firewall utilizzano quattro tecniche principali per controllare gli accessi:
   + La funzione di sicurezza consiste nel determinare quali connessioni sono permesse.
   + Tipico in situazioni in cui l'amministratore si fida degli utenti interni, gestendo il sovraccarico di analisi solo per le connessioni in ingresso.
 
-![Image: image_052](./Sicurezza%20Informatica_images/image_052.png)
+![Sicurezza Informatica](./Sicurezza%20Informatica_images/image_052.png)
 
 **Reti DMZ (Demilitarized Zone)**:
 

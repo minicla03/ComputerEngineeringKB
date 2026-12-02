@@ -32,15 +32,15 @@ This dataset collect diverse histopathology image and contains:
 
 The WSIs are first processed to identify tissue regions and remove background and then divided in 800 non-overlappign tiles/WSI. To have very fine grained detail of the image a 256x256 x20 magnification is applied. At the end, extract 512x512 for high resolution FT.
 
-![alt text](image-13.png){height=50%}
+![Dataset: Mass-100k](image-13.png){height=50%}
 
 UNI uses self-supervised learning, meaning that the model can learn useful visual representations without requiring a human-provided class label for every training image and to this rely on DINOv2 architecture.
 
-![alt text](image-12.png){height=50%}
+![Dataset: Mass-100k](image-12.png){height=50%}
 
 Once UNI has been pre-trained, the encoder can be used for several different downstream tasks.
 
-![alt text](image-15.png){height=50% width=50%}
+![Dataset: Mass-100k](image-15.png){height=50% width=50%}
 
 ## Downstream tasks
 
@@ -67,14 +67,14 @@ The prototype method needs a similarity/distance measure between embeddings. Euc
 
 The Last one is the _Slide-Level Classification_ where the input is the WSI, not patches.The task consist of predicting a diagnosis or category for the entire WSI.
 
-![alt text](image-16.png){height=50%}
+![Downstream tasks](image-16.png){height=50%}
 
 However, the WSI is too large to directly feed into UNI. So, WSI are before preprocessed using a MIL technique (like CLAM or similar) that convert each tile in an instance and UNI prodice an embedding for each go them. An aggregator (AMBIL Attention-Based Multiple Instance Learning) combine them into a slide-level representation and then is fed to a classifier.
 
 ## Results
 
-![alt text](image-17.png){height=50%}
-![alt text](image-18.png){height=50%}
+![Results](image-17.png){height=50%}
+![Results](image-18.png){height=50%}
 
 Each square is the token processed by ViT. Increasing thre resolution we have more grain fine details. Circular elements (a) are secretari units that procude milk. Circular element with with part are lumina. In (a) there is not tumor.
 
@@ -84,7 +84,7 @@ In (d) there is a invasive carcinoma itis spread everywhere (?). Tumor is not lo
 
 Few-shot performance: UNI is very strong even if it has only one prototype. This beacsua is able to extract very good features from the backbone respect to other model that have need a very lot data.
 
-![alt text](image-19.png){height=50% width=50%}
+![Results](image-19.png){height=50% width=50%}
 
 **Prototypical few-shot slide classification**: Predict  the  class  of  the  whole  WSI using only a few labeled examples.
 

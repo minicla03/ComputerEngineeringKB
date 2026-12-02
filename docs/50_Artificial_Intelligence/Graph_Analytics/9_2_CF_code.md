@@ -36,7 +36,7 @@ CALL gds.nodeSimilarity.write('cf-graph', {
 
 Fatto questo posso usare queste informazioni per potere fornire raccomandazioni sulla base degli utenti simili, che hannoo acquistato item simili. Durante la raccomandazione scartiamo gli item che l'utente ha già comprato e ordiniamo gli item in base della similarità degli item con cui hanno iteragito utenti simili che li hanno acquistati.
 
-![alt text](image-51.png)
+![User-Based Collaborative Filtering](image-51.png)
 
 ```cypher
 MATCH (u:User {id: 'user-id'})-[:INTERACTED]->(i:Item)

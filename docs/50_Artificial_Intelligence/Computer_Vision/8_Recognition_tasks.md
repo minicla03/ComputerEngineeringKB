@@ -8,7 +8,7 @@ Furthermore the image classification tas which can be realized by a CNN, ViT or 
 - **semantic segmentation** which is the task of assigning a class label to each pixel in the image, effectively segmenting the image into regions corresponding to different object classes.
 - **instance segmentation** which is a more fine-grained version of semantic segmentation that not only classifies each pixel but also distinguishes between different instances of the same class (e.g., differentiating between two people in an image).
 
-![alt text](image.png){width=70% height=60%}
+![Recognition tasks](image.png){width=70% height=60%}
 
 ## Object Detection
 
@@ -37,8 +37,8 @@ The RoI are extracted using an algorithm called **Selective Search** based on th
       1. Initially, the image is segmented into small regions based on low-level features such as color and texture. This initial segmentation creates a set of regions that may potentially correspond to various objects within the image.
       2. Then, the algorithm iteratively merge these regions based on a similarity measure. Generally they rely on a diverse set of strategies that consider different characteristics, such as color similarity, texture similarity, and the spatial relationship between regions. At each ieration of the Hierarchical Grouping Algorithm, the two most similar regions are grouped together, and new similarities are recalculated between the resulting region and its neighboring segments.
       3. This process continues until all regions have been evaluated, ensuring that the final set of proposals is both comprehensive and relevant.
-    ![alt text](image-1.png){height=50%}
-    ![alt text](image-2.png){height=50%}
+    ![Region Proposal-based Detectors](image-1.png){height=50%}
+    ![Region Proposal-based Detectors](image-2.png){height=50%}
 
 Selective Search is a heuristic-based method, meaning it does **not learn** from data but relies on predefined rules and strategies to generate proposals. It is designed to be fast and efficient, making it suitable for real-time applications.
 
@@ -46,7 +46,7 @@ Selective Search is a heuristic-based method, meaning it does **not learn** from
 
 The first model based on this approach is the **R-CNN** **Region-based Convolutional Neural Networks** (2014).
 
-![alt text](image-3.png){width=50% height=50%}
+![R-CNN](image-3.png){width=50% height=50%}
 
 The algorithms of Selective Search is applied directely to the imput image to generate $\sim 2K$  RoI, that required a lot of time.
 Those RoIs can not be feeded directly to CNN because they want a fixed size input. So the RoIs extracted are **wrapped** in a fixed size bounding box, but these can be resize the image and modify the aspect ration of objects, leading to a geometry distortion. 
@@ -60,7 +60,7 @@ This model is an improvement of R-CNN that try to resolve the problems of the R-
 
 The main difference is the RoIs asre extracted from the feature map of the CNN applied to the whole image. In thsi way we resolve the problem of fixed size input, because the RoIs are extracted from the feature map, which can have a different size than the input image and to it in a single forward pass, without the need for a separate region proposal step.
 
-![alt text](image-4.png){width=50% height=50%}
+![Fast R-CNN](image-4.png){width=50% height=50%}
 
 But the RoI before to feed it in a FC layers to classify it and to apply the bounding box regression, need to be resized to a fixed size, and this is done by a process called **RoI Pooling** that is differentiable, so we can learn to optimize the RoI generation process and have a better performance.
 
@@ -77,14 +77,14 @@ Despite the improvement of Fast R-CNN, it still relies on the Selective Search a
 
 To resolve the problem of the speed of Selective Search, **Faster R-CNN** introduce a new module called **Region Proposal Network** (**RPN**) that is a fully convolutional network that share the same convolutional layers of the Fast R-CNN to generate RoIs in a single forward pass, without the need for a separate region proposal step.
 
-![alt text](image-5.png){width=50% height=50%}
+![Faster R-CNN](image-5.png){width=50% height=50%}
 
 After the convolutional layers have generate the feature maps, this come into the RPN which generates a set of anchor boxes with different scales and aspect ratios, and for each anchor box it predicts a binary classification (object or not object) and a bounding box regression to refine the coordinates of the anchor box. The output of the RPN is a coordinate set of RoIs that are feeded to the Fast R-CNN for classification and bounding box regression. Passing the coordiantes makes the process not differentiable, so we need more loss functions to optimize the RPN and the Fast R-CNN separately.
 
 !!!note Region Proposal Network (RPN)
     RPN is a small neural network sliding on the last feature map of the convolution layers and predicting whether there is an object or not and also predicting the bounding box of those objects. 
     This net rely on the concept of **anchor boxes**. The RPN defines a set of reference bounding boxes called anchors. Centered on each spatial position (cell) of the feature map, the algorithm places $k$ anchor boxes characterized by different scales and aspect ratios (typically $k=9$, using 3 scales and 3 aspect ratios). These serve as a fixed reference grid.
-    ![alt text](image-10.png){width=70% height=50%}
+    ![Faster R-CNN](image-10.png){width=70% height=50%}
 
     The RPN operates by sliding a small convolutional network (often using a 3x3 kernel) over this feature map.
     At each sliding window location on the feature map, the RPN performs  for the $k$ predefined anchor boxes two tasks simultaneously:
@@ -106,7 +106,7 @@ The main problem depends always on the RoI Pooling layer that can introduce some
 
 To resolve this problem, **Mask R-CNN** introduce a new module called **RoI Align** that is a differentiable version of the RoI Pooling layer that does not introduce quantization errors.
 
-![alt text](image-6.png){width=70% height=50%}
+![Mask R-CNN](image-6.png){width=70% height=50%}
 
 !!!note RoIAlign Layer
     **RoI Align** preserves the exact floating-point coordinates of the proposals. This sub-pixel accuracy is critical for dense prediction tasks that require exact spatial localization, such as instance segmentation. The operation works through the following algorithmic steps:
@@ -120,7 +120,7 @@ To resolve this problem, **Mask R-CNN** introduce a new module called **RoI Alig
          * The two $\max$ functions act as weighting filters (bilinear kernels): they assign a weight to the 4 $f_{i,j}$ values proportional to their spatial proximity along the $x$ and $y$ axes relative to the target $(x, y)$.
     5. **Feature Aggregation:** Finally, an aggregation operation (either Max Pooling or Average Pooling) is applied to the 4 interpolated sampling points within each bin to output a single value.
    
-        ![alt text](image-11.png){width=70% height=50%}
+        ![Mask R-CNN](image-11.png){width=70% height=50%}
 
 Together with the classification and the bounding box regression, Mask R-CNN also predict a binary mask for each RoI using a _mask pipeline_ formed by a stack of CNN layers that take as input the feature map of the RoI and output a binary mask of the same size of the RoI. The mask is trained using a binary cross-entropy loss function. This CNN layers act as upsampplig operator to create a bigger mask to have a better resolution and to have a better performance.
 
@@ -131,13 +131,13 @@ So in this case we have 4 loss functions to optimize:
 3. classification Loss (Categorical Cross-Entropy): Classifies the proposed region into a specific target class or filters it out as background.
 4. regression Loss (Smooth L1 Loss): Applies a final, class-specific geometric refinement to the bounding box coordinates to ensure maximum spatial precision.
 
-![alt text](image-7.png){width=70% height=50%}
+![Mask R-CNN](image-7.png){width=70% height=50%}
 
 Mask R-CNN is a also a model instance segmentation, because it predict a binary mask for each RoI, but it can be used also for object detection by ignoring the mask prediction and using only the classification and the bounding box regression.
 
 #### General framework of Region Proposal-based Detectors
 
-![alt text](image-12.png){width=70% height=50%}
+![General framework of Region Proposal-based Detectors](image-12.png){width=70% height=50%}
 
 ### Single Shot Detectors (SSD)
 
@@ -145,13 +145,13 @@ This type of detectors predict bounding boxes and class probabilities directly f
 
 As an example of this type of detectors we have the **YOLO** (**You Only Look Once**) model that is a very popular model for object detection. The main idea of YOLO is to divide the image into a grid and for each cell of the grid predict a fixed number of bounding boxes and class probabilities. The output of the model is a tensor of shape $(S, S, B \times (5 + C))$ where $S$ is the size of the grid, $B$ is the number of bounding boxes predicted for each cell, $C$ is the number of classes, and $5$ is the number of parameters for each bounding box (x, y, w, h, confidence). The model is trained using a combination of localization loss (for the bounding box coordinates) and classification loss (for the class probabilities).
 
-![alt text](image-13.png){width=70% height=50%}
+![Single Shot Detectors (SSD)](image-13.png){width=70% height=50%}
 
 ### Detection Transformers
 
 This kind of approach leverage the self-attention mechanism of Transformers to model the relationships between different regions of the image, allowing for more accurate object detection. The input must be a set of image features extracted from a CNN backbone, and the output is a set of bounding boxes and class probabilities for each box. The output of the model is an unordered set of bounding boxes and class probabilities for each box. The prediction of an unordered set allows the model to predict a variable number of bounding boxes for each image, which is more flexible and can handle images with different number of objects.
 
-![alt text](image-8.png){width=70% height=50%}
+![Detection Transformers](image-8.png){width=70% height=50%}
 
 The main idea is to use a Transformer encoder to extract features from the image and a Transformer decoder to predict the bounding boxes and class probabilities thaks to a prediction heads. The output of the model is a set of bounding boxes and class probabilities for each box.
 
@@ -162,31 +162,31 @@ The particularity of this model is that the Transformer decoder takes as input a
 !!!note
     **Semantic segmentation** is the task of assigning a class label to each pixel in the image, segmenting the image into regions corresponding to different object classes. The output of a semantic segmentation model is a pixel-wise classification map, where each pixel is assigned a class label corresponding to the object it belongs to. This task is particularly useful for applications such as autonomous driving, medical imaging, and scene understanding. Don't differentiate between different instances of the same class, so all pixels belonging to the same class will have the same label, regardless of whether they belong to different objects or not.
 
-    ![alt text](image-15.png){width=70% height=50%}
+    ![Instance and Semantic Segmentation](image-15.png){width=70% height=50%}
 
     **Instance segmentation** is different from semantic segmentation that not only classifies each pixel but also distinguishes between different instances of the same class. The output of an instance segmentation model is a set of binary masks, one for each instance detected in the image, along with class labels and bounding boxes for each instance. So is as combination of object detection and semantic segmentation, because it not only identifies the presence of objects and localizes them within the image, but also assigns a class label to each pixel in the image, effectively segmenting the image into regions corresponding to different object classes while distinguishing between different instances of the same class.
 
-    ![alt text](image-16.png){width=50% height=50%}
+    ![Instance and Semantic Segmentation](image-16.png){width=50% height=50%}
 
 A basic approach to semantic segmentation is to use a CNN with a fully convolutional architecture, where the output of the model is a pixel-wise classification map. To extract the most important features of the image useful for the pixel classification, the size of input will be reduced leading to a loss of spatial information, which is crucial for the pixel-wise classification because we need to know the exact location of the objects in the image. Applying N times the convolutional layers the size will reduce and at the end applying a argmax operator to get the class label for each pixel, but this approach does not work well because of the loss of spatial information.
 
-![alt text](image-18.png){width=70% height=50%}
+![Instance and Semantic Segmentation](image-18.png){width=70% height=50%}
 
 We could configure the convolutional layers in a way to preserve the spatial information, but this will lead to a very high computational cost because the size of the feature maps will be the same as the input image, which is not efficient expecially at initial layers where the features are not very abstract and we need to have a bigger receptive field to capture the context of the image.
 
 A better solution is to use a **encoder-decoder architecture** where the encoder is a CNN that extract features from the image and reduce the size of the feature maps, and the decoder is a CNN that take as input the features extracted by the encoder, from latente space, and upsample them to the original size of the image to get a pixel-wise classification map. The encoder-decoder architecture allows to capture both local and global context of the image.
 
-![alt text](image-19.png){width=70% height=50%}
+![Instance and Semantic Segmentation](image-19.png){width=70% height=50%}
 
 We know how to compute downsampling with convolutional layers, but how to do upsampling? 
 
 A naive approach is compute the **unpooling** that is the inverse operation of pooling, but this approach does not work well because it does not learn to upsample the features, but just copy the values of the features to the new location, which can lead to a loss of information and a poor performance. One way to to this is the **Nearest Neighbor approach**, consisting in copying the value of the nearest pixel to the new location, but this approach can lead to a blocky and jagged output. Another way is the **Bed of Nails** (Zero Unpooling) consisting in inserting zeros between the values of the features, but this approach can lead to a sparse output and a poor performance.
 
-![alt text](image-20.png){width=70% height=50%}
+![Instance and Semantic Segmentation](image-20.png){width=70% height=50%}
 
 A better solution could be the **max-unpooling** that is the inverse operation of max pooling, where we keep track of the indices of the maximum values during the pooling operation and use them to place the values back in their original location during the unpooling operation. This approach allows to preserve the spatial information and can lead to a better performance.
 
-![alt text](image-21.png){width=70% height=50%}
+![Instance and Semantic Segmentation](image-21.png){width=70% height=50%}
 
 The problem of max-unpooling is that it does not learn to upsample the features, but just copy the values of the features to the new location, which can lead to a loss of information and a poor performance. A better solution is to use a **transposed convolution** (also called **deconvolution**) that is a learnable upsampling operation that can learn to upsample the features in a way that preserves the spatial information and can lead to a better performance. Because the kernel weights are updated via backpropagation, the network learns the optimal non-linear transformations required to reconstruct spatial dimensions for your specific dataset.
 
@@ -194,7 +194,7 @@ We want deal with also with the details of the image and to to this we have to p
 
 In the paper "Fully Convolutional Networks for Semantic Segmentation" (2015) the authors propose a model called **FCN** that is a fully convolutional network that use skip connections to preserve the spatial information and to capture the details of the image. The model architecture consists of an encoder network and a decoder network. The encoder network is based on a pre-trained convolutional neural network (CNN) that has been modified to output feature maps at multiple scales. The decoder network is used to upsample these feature maps using transposed convolutions and combine them using skip connections, which helps to preserve spatial resolution and capture fine-grained details in the segmentation map.
 
-![alt text](image-23.png)
+![Instance and Semantic Segmentation](image-23.png)
 
 After going through conv7 as below, the output size is small, then 32× upsampling is done to make the output have the same size of input image. But it also makes the output label map rough. This is because, deep features can be obtained when going deeper, spatial location information is also lost when going deeper. That means output from shallower layers have more location information. If we combine both, we can enhance the result. So we sum details from shallower layers with the upsampled output from deeper layers. This is done by skip connections.
 
@@ -210,14 +210,14 @@ SegNet bypasses this by only storing the **max-pooling indices**:
 2. **Sparse Upsampling:** When the corresponding layer in the decoder needs to upsample the feature map, it uses these saved indices. It takes the values from the lower-resolution map and places them exactly into those saved coordinates. The rest of the $2 \times 2$ block is saturated with zeros.
 3. **Densification:** This sparse, "bed of nails" output is then passed through standard, learnable convolutional filters to fill in the zeros and produce dense feature maps.
 
-![alt text](image-24.png){width=70% height=50%}
+![SegNet](image-24.png){width=70% height=50%}
 
 ### U-Net
 
 U-Net addresses the topological and resolution limitations of earlier models like FCN and SegNet, making it highly relevant for demanding tasks such as localizing arterial bleeding or delineating blood accumulation in real-time.
 Unlike earlier architectures that featured a heavy encoder and a relatively lightweight or sparse decoder, U-Net is entirely symmetric.
 
-![alt text](image-25.png){width=70% height=50%}
+![U-Net](image-25.png){width=70% height=50%}
 
 The left side follows the typical architecture of a convolutional network. It consists of repeated application of $3 \times 3$ unpadded convolutions, each followed by a ReLU and a $2 \times 2$ max pooling operation with stride 2 for downsampling. At each downsampling step, the number of feature channels is doubled. This path extracts deep semantic context (the "what").
 The right side mirrors the encoder. Every step consists of an upsampling of the feature map (typically via $2 \times 2$ Transposed Convolutions), which halves the number of feature channels, followed by standard $3 \times 3$ convolutions to refine the upsampled output. This path recovers the spatial resolution (the "where").

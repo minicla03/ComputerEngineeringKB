@@ -9,7 +9,7 @@ The difficulty lies in retaining the same identity across frames, even when the 
 - changes speed or direction deforms or rotates. The bounding box or segmentation mask must dynamically adapt its geometric parameters without losing the semantic representation of the object.
 - or is surrounded by visually similar objects. Environments are often noisy and densely packed with **distractors** — objects that share highly similar textures, colors, or shapes with the target. If the feature extraction network is not discriminative enough, the tracker will easily suffer an identity crisis, jumping from the true target to a visually identical neighbor.
 
-![alt text](image-106.png){height="50%"}
+![Tracking](image-106.png){height="50%"}
 
 Successful object tracking demands robust spatial and temporal reasoning.
 
@@ -38,11 +38,11 @@ Instead, **Detection-by-Tracking** uses the temporal history (kinematics or deep
 * **Weaknesses:** * **Drift:** If the predictive tracker makes a slight error, the subsequent localized detection will be off-center. This error compounds over time until the tracker completely loses the target.
 * **Initialization:** It struggles to detect entirely *new* objects entering the frame unless periodically combined with a full-frame detector.
 
-![alt text](image-107.png){height="50%"}
+![Tracking](image-107.png){height="50%"}
 
 A general architecture for a tracking system have four main components:
 
-![alt text](image-108.png){height="50%"}
+![Tracking](image-108.png){height="50%"}
 
 1. **Target Region** that take in input the video frames and extracts the RoI where the object is likely to be located.
 2. **Representation** tracker have two internal memory of the frames it have seen before.
@@ -87,7 +87,7 @@ The outputs of these subnetworks going to a Region Proposal Network split in two
 
 !!!note If there are $k$ anchors, network needs to output $2k$ channels for classification and $4k$ channels for regression.
 
-![alt text](image-109.png){height="50%"}
+![Siamese-RPN](image-109.png){height="50%"}
 
 The correlation is computed on both branches:
 
@@ -205,11 +205,11 @@ The Gaussian curve **spreads out and flattens**. The area under the curve remain
 3. **The Reactive Effect (Measurement Update)** computer vision system provides a new observation ($z_t$) for the current frame. This measurement is not perfectly accurate either, so it is also represented by its own Gaussian curve. The Kalman Filter fuses your predicted belief (the flattened curve from step 2) with this new measurement.
 The PDF is "pulled" toward the new measurement $z_t$. Because you are combining two sources of information (the prediction and the measurement), your overall uncertainty decreases. The resulting Gaussian curve **narrows** and becomes taller, centering itself on the optimal compromise between what you predicted and what you measured.
 
-![alt text](image-111.png){height="50%"}
+![Kalman Filter](image-111.png){height="50%"}
 
-![alt text](image-112.png){height="50%"}
+![Kalman Filter](image-112.png){height="50%"}
 
-![alt text](image-110.png)
+![Kalman Filter](image-110.png)
 
 In tracking,we have two main mathematical objects that represent our belief about the target's state at any given time:
 
@@ -242,7 +242,7 @@ If you multiply this out, you get the standard equations of motion:
 
 Without any new measurement due to the constant velocicty assumption the covariance matrix grows larger meaning that the uncertainty is increasing. This is the *diffusion effect*, which is mathematically represented by adding a process noise covariance matrix $Q$ to the predicted covariance.
 
-![alt text](image-114.png){height="50%"}
+![Kalman Filter](image-114.png){height="50%"}
 
 So, algorithm perform the **Covariance Prediction (The Stochastic Diffusion)** that determonate how much the prediction is wrong.
 
@@ -251,7 +251,7 @@ $$\mathbf{P}_{t|t-1} = \mathbf{F}_t \mathbf{P}_{t-1|t-1} \mathbf{F}_t^T + \mathb
 This equation has two parts:
 
 1. **$\mathbf{F}_t \mathbf{P}_{t-1|t-1} \mathbf{F}_t^T$:** In linear algebra, if you apply a linear transformation $\mathbf{F}$ to a random variable, its covariance matrix transforms by multiplying by $\mathbf{F}$ on the left and $\mathbf{F}^T$ (the transpose) on the right. This shifts our previous uncertainty bubble to the new predicted location.
-![alt text](image-113.png){height="50%"}
+![Kalman Filter](image-113.png){height="50%"}
 1. **$+\mathbf{Q}_{t-1}$:** This is the **Process Noise Covariance Matrix**. It represents the "diffusion" from the previous slide. Because our constant velocity model ($\mathbf{F}$) is imperfect, we must inject mathematical doubt into the system. Adding the matrix $\mathbf{Q}$ physically forces the covariance matrix $\mathbf{P}$ to become larger.
 
 After the noisy measurement has been obtained the correction step begins. It incorporates Kalman filter update which includes state update and uncertainty update (decreasing the uncertainty).
@@ -283,11 +283,11 @@ $$\hat{\mathbf{x}}_{t|t} = \hat{\mathbf{x}}_{t|t-1} + \mathbf{K}_t \tilde{\mathb
 Finally, the filter updates its uncertainty:
 $$\mathbf{P}_{t|t} = (\mathbf{I} - \mathbf{K}_t \mathbf{H}_t) \mathbf{P}_{t|t-1}$$ Because we have successfully fused two independent sources of information (the physical model and the visual measurement), the overall uncertainty shrinks.
 
-![alt text](image-115.png){height="50%"}
+![Kalman Filter](image-115.png){height="50%"}
 
 ### SORT (Simple online and realtime tracking)
 
-![alt text](image-119.png){height="50%"}
+![SORT (Simple online and realtime tracking)](image-119.png){height="50%"}
 
 The **SORT (Simple Online and Realtime Tracking)** relies on  Kalman Filter and the Hungarian Algorithm to link those detections across time.
 
@@ -314,7 +314,7 @@ To solve this, **DeepSORT** adds a deep learning feature extractor to the Data A
 
 To do this introduce **appearance embeddings** compute using a deep neural network that is trained to extract discriminative features from object images. This network is pre-trained on a Re-Identification (ReID) dataset. The apperance embedding allows to re-identificate each disappeared target when re-enters in the scene.
 
-![alt text](image-124.png){height="50%"}
+![DEEP SORT](image-124.png){height="50%"}
 
 Instead of relying only on bounding box overlap (IoU), DeepSORT calculates assignments using a weighted combination of two distinct mathematical distances: one evaluating spatial coherence and the other assessing visual similarity.
 
@@ -394,13 +394,13 @@ $$IoU = \frac{|T^t \cap GT^t|}{|T^t \cup GT^t|}$$
 
 * **Thresholding:** Usually, a track is considered a True Positive if $IoU \geq 0.5$ (PASCAL criterion).
 
-![alt text](image-116.png){height="50%"}
+![Overlap & Area-Based Metrics](image-116.png){height="50%"}
 
 * **DICE Measure (Pixel-level):** Often more descriptive than bounding boxes for irregular shapes (like fluids or biological tissues). It evaluates area accuracy in terms of precision and recall:
   * If $T$ is entirely inside $GT$: $Precision = 1$, $Recall < 1$.
   * If $GT$ is entirely inside $T$: $Recall = 1$, $Precision < 1$.
 
-![alt text](image-118.png){height="50%"}
+![Overlap & Area-Based Metrics](image-118.png){height="50%"}
 
 ### Sequence-Level Metrics (Temporal)
 
@@ -438,4 +438,4 @@ $$Deviation = 1 - \frac{\sum_{t \in M_s} d(CT_t, CGT_t)}{|M_s|}$$
 
 $$PBM = \frac{1}{N_{frames}} \sum_i \left( 1 - \frac{d_1(CT_t, CGT_t)}{sp_{ave(i)}} \right)$$
 
-![alt text](image-117.png){height="50%"}
+![Position & Distance Metrics](image-117.png){height="50%"}

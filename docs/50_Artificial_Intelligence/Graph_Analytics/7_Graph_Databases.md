@@ -25,7 +25,7 @@ I **property graph** sono un tipo di database a grafo che modella i nodi e le re
 
 <div align=center>
 
-![alt text](image-8.png){width="70%", height="70%"}
+![Property Graph Database](image-8.png){width="70%", height="70%"}
 
 </div>
 
@@ -103,7 +103,7 @@ Ogni nodo fa riferimento direttamente ai nodi adiacenti (vicini), il che signifi
 
 <div align=center>
 
-![alt text](image-12.png){width="70%", height="70%"}
+![Index-free adjacency](image-12.png){width="70%", height="70%"}
 </div>
 
 Esistono file di archiviazione separati per nodi, relazioni, etichette e proprietà di nodi e relazioni. 
@@ -120,7 +120,7 @@ Le relazioni sono archiviate come una lista doppiamente concatenata che collega 
 - **Navigazione**: Ogni record contiene i puntatori alla relazione precedente e successiva per entrambi i nodi coinvolti.
 - **Tipizzazione**: Include l'ID del tipo di relazione (es. KNOWS o WORKS_FOR).
 
-![alt text](image-13.png)
+![Index-free adjacency](image-13.png)
 
 Questi sistemi si comportano come database a grafo dal punto di vista dell'utente (offrendo metodi CRUD su nodi e archi), ma la loro struttura interna è diversa.
 

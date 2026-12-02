@@ -10,7 +10,7 @@ Questi server remoti, sono server **virtuali**, e questo permette di far eseguir
 
 Ovviamente, per fare questo l’hardware deve essere potente, altrimenti ne risentirebbe in termini di performance.
 
-![Image: image_001](./IngSw%20teo%20pt2_images/image_001.png)La **scalabilità** riflette la capacità del software di gestire un numero crescente di utenti. All'aumentare del carico sul software, il software si adatta automaticamente per mantenere le prestazioni e i tempi di risposta del sistema. I sistemi possono essere scalati aggiungendo nuovi server o migrando a un server più potente. Se si utilizza un server più potente, si parla di scalabilità verticale (scaling up). Se si aggiungono nuovi server dello stesso tipo, si parla di scalabilità orizzontale (scaling out). Se il software viene scalato orizzontalmente, copie del software vengono create ed eseguite sui server aggiuntivi.
+![IngSw teo pt2](./IngSw%20teo%20pt2_images/image_001.png)La **scalabilità** riflette la capacità del software di gestire un numero crescente di utenti. All'aumentare del carico sul software, il software si adatta automaticamente per mantenere le prestazioni e i tempi di risposta del sistema. I sistemi possono essere scalati aggiungendo nuovi server o migrando a un server più potente. Se si utilizza un server più potente, si parla di scalabilità verticale (scaling up). Se si aggiungono nuovi server dello stesso tipo, si parla di scalabilità orizzontale (scaling out). Se il software viene scalato orizzontalmente, copie del software vengono create ed eseguite sui server aggiuntivi.
 
 L'**elasticità** è correlata alla scalabilità, ma consente sia la scalabilità verticale che verticale. In altre parole, è possibile monitorare la domanda sulla propria applicazione e aggiungere o rimuovere server dinamicamente al variare del numero di utenti. Ciò significa che si paga solo per i server necessari, quando servono.
 
@@ -28,7 +28,7 @@ Il software basato su cloud ha una architettura diversa basata su **container** 
 
 Tutti i server cloud sono server virtuali. Questi sono eseguiti su un computer fisico sottostante composto da un sistema operativo e da un set di pacchetti software che forniscono le funzionalità server richieste. L'idea generale è che un server virtuale sia un sistema autonomo in grado di funzionare su qualsiasi hardware nel cloud. Questo è possibile perché il server virtuale non ha dipendenze esterne. Una dipendenza esterna significa che è necessario del software.
 
-![Image: image_002](./IngSw%20teo%20pt2_images/image_002.png)Le **macchine virtuali** (VM), in esecuzione su hardware server fisico, possono essere utilizzate per implementare server virtuali. L'**hypervisor** è un emulatore hardware che simula il funzionamento dell'hardware sottostante. Molti di questi emulatori hardware condividono l'hardware fisico e vengono eseguiti in parallelo. È possibile eseguire un sistema operativo e quindi installare il software server su ciascun emulatore hardware. Il vantaggio dell'utilizzo di una macchina virtuale per implementare server virtuali è che si dispone esattamente della stessa piattaforma hardware di un server fisico. È quindi possibile eseguire sistemi operativi diversi su macchine virtuali ospitate sullo stesso computer.
+![IngSw teo pt2](./IngSw%20teo%20pt2_images/image_002.png)Le **macchine virtuali** (VM), in esecuzione su hardware server fisico, possono essere utilizzate per implementare server virtuali. L'**hypervisor** è un emulatore hardware che simula il funzionamento dell'hardware sottostante. Molti di questi emulatori hardware condividono l'hardware fisico e vengono eseguiti in parallelo. È possibile eseguire un sistema operativo e quindi installare il software server su ciascun emulatore hardware. Il vantaggio dell'utilizzo di una macchina virtuale per implementare server virtuali è che si dispone esattamente della stessa piattaforma hardware di un server fisico. È quindi possibile eseguire sistemi operativi diversi su macchine virtuali ospitate sullo stesso computer.
 
 Il problema con l'implementazione di server virtuali su VM è che la creazione di una VM comporta il caricamento e l'avvio di un sistema operativo ampio e complesso.
 
@@ -42,7 +42,7 @@ I container possono essere avviati e arrestati in pochi secondi anziché nei poc
 
 I container sono una tecnologia di virtualizzazione del sistema operativo che consente a server indipendenti di condividere un unico sistema operativo. Sono particolarmente utili per fornire servizi applicativi isolati in cui ogni utente visualizza la propria versione di un'applicazione.
 
-**![Image: image_003](./IngSw%20teo%20pt2_images/image_003.png)Docker** è un sistema di gestione dei container che consente agli utenti di definire il software da includere in un container come un'immagine Docker. Include anche un sistema di runtime in grado di creare e gestire container utilizzando queste immagini Docker.
+**![IngSw teo pt2](./IngSw%20teo%20pt2_images/image_003.png)Docker** è un sistema di gestione dei container che consente agli utenti di definire il software da includere in un container come un'immagine Docker. Include anche un sistema di runtime in grado di creare e gestire container utilizzando queste immagini Docker.
 
 - Demone Docker: processo eseguito su un server host e utilizzato per configurare, avviare, arrestare e monitorare i container, nonché per creare e gestire immagini locali.
 - Dockerfile: i Dockerfile definiscono le applicazioni eseguibili (immagini) come una serie di comandi di configurazione che specificano il software da includere in un container. Ogni container deve essere definito da un Dockerfile associato.
@@ -50,7 +50,7 @@ I container sono una tecnologia di virtualizzazione del sistema operativo che co
 - Hub Docker: registro di immagini create. Queste possono essere riutilizzate per configurare i container o come punto di partenza per la definizione di nuove immagini.
 - Container: i container sono immagini in esecuzione. Un'immagine viene caricata in un container e l'applicazione definita dall'immagine avvia l'esecuzione. I container possono essere spostati da un server all'altro senza modifiche e replicati su più server.
 
-![Image: image_004](./IngSw%20teo%20pt2_images/image_004.png)Le immagini Docker sono directory che possono essere archiviate, condivise ed eseguite su diversi host Docker. L’image può fungere da file system autonomo per il server virtuale. Grazie al modo in cui Docker ha implementato il suo file system, l’image include solo i file diversi dai file standard del sistema operativo.
+![IngSw teo pt2](./IngSw%20teo%20pt2_images/image_004.png)Le immagini Docker sono directory che possono essere archiviate, condivise ed eseguite su diversi host Docker. L’image può fungere da file system autonomo per il server virtuale. Grazie al modo in cui Docker ha implementato il suo file system, l’image include solo i file diversi dai file standard del sistema operativo.
 
 Docker include un meccanismo, chiamato **rete bridge**, che consente ai contenitori di comunicare tra loro. Ciò significa che è possibile creare sistemi composti da componenti comunicanti, ognuno dei quali viene eseguito nel proprio contenitore.
 
@@ -186,13 +186,13 @@ Esistono tre possibili modi per fornire un database clienti in un sistema basato
 # 2. Come sistema multi-istanza, con ogni database cliente in esecuzione sulla propria macchina virtuale.
 # 3. Come sistema multi-istanza, con ogni database in esecuzione nel proprio contenitore. Il database cliente può essere distribuito su più contenitori.
 
-![Image: image_005](./IngSw%20teo%20pt2_images/image_005.png) ![Image: image_006](./IngSw%20teo%20pt2_images/image_006.png)
+![3. Come sistema multi-istanza, con ogni database in esecuzione nel proprio contenitore. Il database cliente può essere distribuito su più contenitori.](./IngSw%20teo%20pt2_images/image_005.png) ![3. Come sistema multi-istanza, con ogni database in esecuzione nel proprio contenitore. Il database cliente può essere distribuito su più contenitori.](./IngSw%20teo%20pt2_images/image_006.png)
 
 La **scalabilità** di un sistema è la sua capacità di adattarsi automaticamente alle variazioni di carico, mentre la **resilienza** indica la capacità del sistema di continuare a fornire i servizi essenziali in caso di guasto o di utilizzo fraudolento.
 
 La scalabilità di un sistema si ottiene rendendo possibile l’aggiunta di nuovi server virtuali (**scaling out**, scalabilità orizzontale) o l’aumento della potenza di un server del sistema (**scaling up**, scalabilità verticale) in reazione alla crescita del carico. Nei sistemi su cloud, l’approccio più consueto è scalare in orizzontale, quindi il software deve essere progettato in modo da poter replicare i singoli componenti software ed eseguirli in parallelo. Le richieste saranno smistate tra le diverse istanze dei **componenti da bilanciatori di carico** hardware o software.
 
-![Image: image_007](./IngSw%20teo%20pt2_images/image_007.png)
+![3. Come sistema multi-istanza, con ogni database in esecuzione nel proprio contenitore. Il database cliente può essere distribuito su più contenitori.](./IngSw%20teo%20pt2_images/image_007.png)
 
 **Varianti dell’organizzazione del sistema**
 
@@ -216,7 +216,7 @@ I servizi non mantengono alcuno stato interno. Le informazioni sullo stato sono 
 
 Ogni servizio è di solito associato a un database separato. Ogni servizio possiede la propria raccolta di tabelle, solitamente sotto forma di schema che può essere ospitata in un singolo database altamente disponibile o in un singolo database dedicato a un dominio specifico. Solo il servizio è proprietario delle tabelle e può accedere e aggiornare i dati. Se altri servizi necessitano di accedere a tali dati, devono richiedere tali informazioni al microservizio proprietario anziché accedere direttamente alle tabelle.
 
-![Image: image_008](./IngSw%20teo%20pt2_images/image_008.png)
+![3. Un monitor di sistema verifica continuamente lo stato, e può passare automaticamente al sistema in standby se quello attivo si guasta.](./IngSw%20teo%20pt2_images/image_008.png)
 
 L'**API gateway** nei microservizi serve a nascondere la posizione e l'implementazione dei servizi corrispondenti che corrispondono agli endpoint dell'API gateway. Tuttavia, l'API gateway può anche svolgere funzioni trasversali relative all'infrastruttura, come sicurezza, raccolta di metriche, generazione di ID di richiesta e così via. L'API gateway nei microservizi **NON** contiene logica di business, né esegue alcuna orchestrazione o mediazione. Questo è fondamentale all'interno dei microservizi per preservare quello che è noto come **boundend context** cioè che ogni microservizio gestisce una specifica parte del dominio aziendale, con le proprie regole e logiche. Tale separazione consente:
 
@@ -242,7 +242,7 @@ Il funzionamento di SOA si basa su tre passaggi fondamentali: **pubblicazione**,
 # 2. Le applicazioni che hanno bisogno di quel servizio possono cercarlo in questo registro, scoprirne l’interfaccia e
 # 3. poi invocarlo per utilizzarne le funzionalità. Questo processo avviene in modo dinamico e trasparente, e può essere gestito da un componente centrale chiamato Enterprise Service Bus (ESB), che si occupa di mediare, trasformare e instradare i messaggi tra i vari servizi.
 
-![Image: image_009](./IngSw%20teo%20pt2_images/image_009.png)
+![3. poi invocarlo per utilizzarne le funzionalità. Questo processo avviene in modo dinamico e trasparente, e può essere gestito da un componente centrale chiamato Enterprise Service Bus (ESB), che si occupa di mediare, trasformare e instradare i messaggi tra i vari servizi.](./IngSw%20teo%20pt2_images/image_009.png)
 
 Un **microservizio** è un’unità software monofunzionale, distribuita separatamente, che svolge una sola funzione. I microservizi possono essere distribuiti come servizi containerizzati o come funzioni serverless.
 
@@ -277,7 +277,7 @@ I microservizi sono autocontenuti ed eseguiti in processi separati. Nei sistemi 
 
 **DECISIONI DI PROGETTAZIONE**
 
-![Image: image_010](./IngSw%20teo%20pt2_images/image_010.png)
+![2. Se le richieste al sistema aumentano, è necessario scalare l’intero sistema anche se le richieste sono limitate a un piccolo numero di componenti del sistema che implementano le funzioni più usate.. A seconda di come viene gestita la virtualizzazione, l’avvio di un server grande può richiedere diversi minuti; il servizio del sistema è degradato fino a quando il nuovo server non è attivo e funzionante.](./IngSw%20teo%20pt2_images/image_010.png)
 
 Gestione dei guasti
 
@@ -383,7 +383,7 @@ I team di sviluppo ha la totale responsabilità del suo servizio, inclusa quella
 
 Il deployment continuo richiede l’automazione: appena una modifica è definitiva, viene avviata una serie di attività automatizzate per il test del software. Se il software supera i test, entra in un’altra pipeline automatizzata che lo pacchettizza e lo distribuisce.
 
-![Image: image_011](./IngSw%20teo%20pt2_images/image_011.png)
+![3. Fallimento prestazionale del servizio Le prestazioni del servizio degradano fino a un livello inaccettabile. La causa può essere un carico eccessivo o un problema interno del servizio. Per rilevare fallimenti legati alle prestazioni e servizi che non rispondono può essere utilizzato un monitoraggio esterno dei servizi.](./IngSw%20teo%20pt2_images/image_011.png)
 
 **TESTING**
 
@@ -515,11 +515,11 @@ Spesso i vari componenti (o moduli) non vengono sviluppati tutti contemporaneame
 
 Gli **stub** sono dei "finti moduli" che **sostituiscono un componente che viene chiamato** dal modulo che stai testando. In altre parole, se il tuo modulo ha bisogno di ricevere informazioni o servizi da un altro modulo non ancora pronto, lo puoi sostituire con uno stub. Questo stub non fa davvero tutto ciò che farebbe il modulo originale, ma risponde in modo controllato, restituendo magari dati statici o simulati, giusto per permetterti di testare il flusso di integrazione.
 
-![Image: image_012](./IngSw%20teo%20pt2_images/image_012.png)I **driver**, invece, simulano **il modulo che chiama** quello che vuoi testare. Li usi quando il modulo da testare è pronto, ma chi dovrebbe usarlo non lo è ancora. Il driver serve quindi per **attivare** il modulo testato, inviargli dei dati, chiamare le sue funzioni, ecc.
+![2. Test di utilità Verificano che la feature implementi ciò che gli utenti potrebbero desiderare.](./IngSw%20teo%20pt2_images/image_012.png)I **driver**, invece, simulano **il modulo che chiama** quello che vuoi testare. Li usi quando il modulo da testare è pronto, ma chi dovrebbe usarlo non lo è ancora. Il driver serve quindi per **attivare** il modulo testato, inviargli dei dati, chiamare le sue funzioni, ecc.
 
 **Strategia Bottom-Up**
 
-![Image: image_013](./IngSw%20teo%20pt2_images/image_013.png)Questa strategia parte "dal basso", cioè dai moduli più di basso livello che magari gestiscono operazioni tecniche come il salvataggio dei dati, l’accesso al database, o il calcolo di valori.
+![2. Test di utilità Verificano che la feature implementi ciò che gli utenti potrebbero desiderare.](./IngSw%20teo%20pt2_images/image_013.png)Questa strategia parte "dal basso", cioè dai moduli più di basso livello che magari gestiscono operazioni tecniche come il salvataggio dei dati, l’accesso al database, o il calcolo di valori.
 
 Una volta che questi moduli funzionano, si procede verso l’alto, integrando moduli sempre più complessi, fino ad arrivare a quelli di alto livello, come la logica di business o l’interfaccia utente.
 
@@ -527,17 +527,17 @@ Il problema è che, all'inizio, i moduli superiori non ci sono ancora. Allora si
 
 **Strategia Top-Down**
 
-![Image: image_014](./IngSw%20teo%20pt2_images/image_014.png)In questo caso si parte invece "dall’alto", cioè dai moduli principali, come l’interfaccia grafica o il sistema di controllo generale. Questi moduli, però, per funzionare, chiamano altri moduli che magari non sono ancora pronti. Si usano gli **stub**: versioni semplificate di quei moduli mancanti, che restituiscono risposte simulate.
+![2. Test di utilità Verificano che la feature implementi ciò che gli utenti potrebbero desiderare.](./IngSw%20teo%20pt2_images/image_014.png)In questo caso si parte invece "dall’alto", cioè dai moduli principali, come l’interfaccia grafica o il sistema di controllo generale. Questi moduli, però, per funzionare, chiamano altri moduli che magari non sono ancora pronti. Si usano gli **stub**: versioni semplificate di quei moduli mancanti, che restituiscono risposte simulate.
 
 **Strategia Sandwich (o mista)**
 
-![Image: image_015](./IngSw%20teo%20pt2_images/image_015.png)Si lavora contemporaneamente sia con i moduli di alto livello sia con quelli di basso livello. Si integrano prima questi due estremi e poi ci si sposta verso i moduli centrali. Questo approccio si chiama **strategia Sandwich**.
+![2. Test di utilità Verificano che la feature implementi ciò che gli utenti potrebbero desiderare.](./IngSw%20teo%20pt2_images/image_015.png)Si lavora contemporaneamente sia con i moduli di alto livello sia con quelli di basso livello. Si integrano prima questi due estremi e poi ci si sposta verso i moduli centrali. Questo approccio si chiama **strategia Sandwich**.
 
 In questo caso usi sia **stub** sia **driver**, a seconda di quali moduli ti mancano. È un buon compromesso se vuoi far procedere il test in parallelo su più parti del sistema.
 
 **Strategia Big Bang**
 
-![Image: image_016](./IngSw%20teo%20pt2_images/image_016.png)Non si integra niente finché tutto il sistema non è completo. Quando ogni singolo modulo è pronto, li metti tutti insieme e testi tutto in una volta sola.
+![2. Test di utilità Verificano che la feature implementi ciò che gli utenti potrebbero desiderare.](./IngSw%20teo%20pt2_images/image_016.png)Non si integra niente finché tutto il sistema non è completo. Quando ogni singolo modulo è pronto, li metti tutti insieme e testi tutto in una volta sola.
 
 Sembra comodo, ma in realtà è rischioso: se qualcosa va storto, non sai subito dove cercare l’errore, e potresti passare molto tempo a capire quale modulo ha causato il problema.
 
@@ -739,13 +739,13 @@ l numero di test può **esplodere**: per n clausole, servono 2^n combinazioni.
 
 **SICUREZZA DEL CODICE**
 
-![Image: image_017](./IngSw%20teo%20pt2_images/image_017.png)La sicurezza è un problema che riguarda tutto il sistema. Il software applicativo dipende da una piattaforma di esecuzione che include un sistema operativo, un server web, un sistema di run-time e un database. Esiste anche una dipendenza da framework e strumenti di generazione del codice quando si riusa il software sviluppato da altri.
+![5. Data Flow Coverage Criteria Questi criteri sono più avanzati e richiedono che il grafo sia annotato con informazioni sulle variabili (come dove vengono definite e usate). L’obiettivo è verificare che i test coprano i diversi modi in cui i dati (cioè le variabili) si muovono attraverso il programma.](./IngSw%20teo%20pt2_images/image_017.png)La sicurezza è un problema che riguarda tutto il sistema. Il software applicativo dipende da una piattaforma di esecuzione che include un sistema operativo, un server web, un sistema di run-time e un database. Esiste anche una dipendenza da framework e strumenti di generazione del codice quando si riusa il software sviluppato da altri.
 
 L’obiettivo di un attacco può essere il furto di dati, oppure appropriarsi di un computer per qualche scopo criminale.
 
 Mantenere la sicurezza dell’infrastruttura software è una questione di gestione del sistema più che di sviluppo del software. Sono necessarie procedure e politiche di gestione per ridurre al minimo il rischio che un attacco abbia successo e riesca a compromettere il sistema applicativo
 
-![Image: image_018](./IngSw%20teo%20pt2_images/image_018.png)
+![5. Data Flow Coverage Criteria Questi criteri sono più avanzati e richiedono che il grafo sia annotato con informazioni sulle variabili (come dove vengono definite e usate). L’obiettivo è verificare che i test coprano i diversi modi in cui i dati (cioè le variabili) si muovono attraverso il programma.](./IngSw%20teo%20pt2_images/image_018.png)
 
 **AUTENTICAZIONE**
 
@@ -755,7 +755,7 @@ L’autenticazione software si basa su vari approcci, anche combinati.
 
 **Autenticazione basata sulla conoscenza** prevede che l’utente fornisca informazioni personali e segrete all’atto della registrazione sul sistema. Ogni volta che un utente accede, il sistema chiede alcune di queste informazioni.
 
-![Image: image_019](./IngSw%20teo%20pt2_images/image_019.png)
+![5. Data Flow Coverage Criteria Questi criteri sono più avanzati e richiedono che il grafo sia annotato con informazioni sulle variabili (come dove vengono definite e usate). L’obiettivo è verificare che i test coprano i diversi modi in cui i dati (cioè le variabili) si muovono attraverso il programma.](./IngSw%20teo%20pt2_images/image_019.png)
 
 È possibile ridurre i rischi dell’autenticazione con password obbligando gli utenti a usare password forti, ma questo aumenta la probabilità che le dimentichino. L’autenticazione con password può essere rafforzata con ulteriori elementi di conoscenza, chiedendo agli utenti di rispondere a delle domande, oltre che di inserire la password.
 
@@ -783,7 +783,7 @@ Una volta effettuato l’accesso, il browser memorizza temporaneamente username 
 
 Il vantaggio dell’identità federata per gli utenti è che necessitano di un unico gruppo di credenziali memorizzato da un servizio di identificazione fidato. Anziché accedere direttamente a un servizio, le credenziali vengono passate a un servizio noto che conferma l’identità al servizio di autenticazione. Non è necessario ricordare ID e password diverse, e poiché le credenziali sono memorizzate in meno luoghi si riducono le possibilità di una violazione della sicurezza che possa rivelarle.
 
-![Image: image_020](./IngSw%20teo%20pt2_images/image_020.png)“Accedi con Google”->l’utente che la clicca viene dirottato al servizio di identificazione di Google, che convalida l’identità dell’utente usando le credenziali del suo account Google, poi restituisce al sito da cui proviene la richiesta un token che conferma che l’utente è un utente registrato presso Google. Se l’utente ha già effettuato l’accesso a un servizio Google, l’identità è già stata registrata e l’utente non deve inserire altre informazioni.
+![5. Data Flow Coverage Criteria Questi criteri sono più avanzati e richiedono che il grafo sia annotato con informazioni sulle variabili (come dove vengono definite e usate). L’obiettivo è verificare che i test coprano i diversi modi in cui i dati (cioè le variabili) si muovono attraverso il programma.](./IngSw%20teo%20pt2_images/image_020.png)“Accedi con Google”->l’utente che la clicca viene dirottato al servizio di identificazione di Google, che convalida l’identità dell’utente usando le credenziali del suo account Google, poi restituisce al sito da cui proviene la richiesta un token che conferma che l’utente è un utente registrato presso Google. Se l’utente ha già effettuato l’accesso a un servizio Google, l’identità è già stata registrata e l’utente non deve inserire altre informazioni.
 
 I vantaggi dell’autenticazione mediante identità federata sono due:
 

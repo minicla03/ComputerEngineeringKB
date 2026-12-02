@@ -8,7 +8,7 @@ Il UI testing si concentra sul test degli aspetti dell'interfaccia utente e dell
 
 I test Espresso si basano sulla simulazione delle azioni che un utente potrebbe compiere: **trovare una view**, **eseguire un'azione** (es. clic) e **verificare il risultato** (asserzione sullo stato della view).
 
-![A logo showing a clear drinking glass with water, mint leaves and two black straws, above the lowercase word "mockito" (the "mock" in green and "ito" in black) with a faint reflection beneath the text.](./Android_images/image_047.png)I test Espresso vengono eseguiti su dispositivi Android reali o emulatori. Richiedono l'instrumentazione e funzionano con il test runner AndroidJUnitRunner.
+![A logo showing a clear drinking glass with water, mint leaves and two black straws, above the lowercase word "mockito" (the "mock" in green and "ito" in black) with a faint reflection beneath the text.](assets/image_047.png)I test Espresso vengono eseguiti su dispositivi Android reali o emulatori. Richiedono l'instrumentazione e funzionano con il test runner AndroidJUnitRunner.
 
 - L'app restituisce l'output UI corretto in risposta a una sequenza di azioni dell'utente.
 - I controlli di navigazione e input dell'app aprono le Activity, le View e i campi corretti.

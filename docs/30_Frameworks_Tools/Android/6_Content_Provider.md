@@ -2,7 +2,7 @@
 
 Un **Content Provider** è un componente di Android che gestisce l'accesso a un repository di dati. L'applicazione non ha bisogno di sapere dove o come i dati sono archiviati, formattati o acceduti.
 
-![The diagram shows how an Android BroadcastReceiver works: - Top: "Android system" (Android robot in a cloud). - Bottom: "Broadcast receiver" (Android robot). - Step 1 (arrow from receiver to system): "Register for Broadcast intent." - Step 2 (arrow from system to receiver): "onReceive()" — the system delivers the broadcast to the receiver. - Dotted lines and radiating signal icon indicate the broadcast flow between the system and the receiver.](./Android_images/image_019.png)
+![The diagram shows how an Android BroadcastReceiver works: - Top: "Android system" (Android robot in a cloud). - Bottom: "Broadcast receiver" (Android robot). - Step 1 (arrow from receiver to system): "Register for Broadcast intent." - Step 2 (arrow from system to receiver): "onReceive()" — the system delivers the broadcast to the receiver. - Dotted lines and radiating signal icon indicate the broadcast flow between the system and the receiver.](assets/image_019.png)
 
 Un Content Provider separa i dati dal codice dell'interfaccia utente dell'app, fornendo un **modo standard** per accedere ai dati. Rende possibile la condivisione di dati tra diverse applicazioni. (Pattern Adapter)
 

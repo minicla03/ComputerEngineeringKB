@@ -2,7 +2,7 @@
 
 The Vision Transformer (ViT) treats an image exactly like a sequence of words in Natural Language Processing, feeding it directly into a standard Transformer encoder.
 
-![alt text](assets/image-62.png){width=60% height=40%}
+![Vision Transformer (ViT)](assets/image-62.png){width=60% height=40%}
 
 A standard Transformer expects a 1D sequence of token embeddings. To adapt a 2D image $x \in \mathbb{R}^{H \times W \times C}$, ViT divides the image into a grid of non-overlapping **patches**.
 
@@ -58,7 +58,7 @@ Without traditional spatial pooling to progressively reduce the sequence length 
 
 The creation of feature pyramids in hierarchical allow the model to capture more context about the image, which is crucial for tasks that require understanding of both local details and global structure, as recognizing objects or segmenting an image into meaningful regions.
 
-![alt text](./assets/image-63.png){width=100% height=50%}
+![Hierarchical ViT](./assets/image-63.png){width=100% height=50%}
 
 In standard ViTs, the sequence length remains constant, which leads to computational bottlenecks and feature redundancy in deeper layers. HVTs solve this by applying a pooling operator at the end of each stage to systematically shrink the sequence length. Because tokens tend to accumulate highly redundant information as the network depth increases, pooling effectively compresses these representations, forcing the model to extract denser, more highly semantic features while simultaneously reducing computational overhead. This lead to create a Hierarchical Feature Pyramids that capture more abstarct information to resolve task as segmentation and object recognise.
 

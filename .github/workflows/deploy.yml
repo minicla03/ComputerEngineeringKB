@@ -3,11 +3,16 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch: # permette di rilanciare il deploy a mano da GitHub
 
 permissions:
   contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -21,18 +26,33 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.14"
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
-      - name: Install Zensical
-        run: pip install zensical
+      - name: Install dependencies
+        # Versioni fissate in requirements.txt: Zensical è ancora 0.0.x e
+        # zensical.toml copia le sue estensioni di default. Aggiornala di proposito.
+        run: pip install -r requirements.txt
+
+      - name: Check notes
+        # Errori (immagini/link rotti) bloccano il deploy; gli avvisi compaiono
+        # come annotazioni nel riepilogo della run.
+        run: python kb_site.py check --github
+
+      - name: Exclude private folders
+        run: python kb_site.py prune # cartelle in [extra] kb_private di zensical.toml
+
+      - name: Generate navigation
+        run: python kb_site.py nav
 
       - name: Build Site
-        run: python -m zensical build # "python -m" rende importabile kb_wikilinks.py dalla root
+        run: python -m zensical build --clean # "python -m" rende importabile kb_wikilinks.py
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./site # Carica la cartella generata
+          path: ./site
 
       - name: Deploy to GitHub Pages
         id: deployment

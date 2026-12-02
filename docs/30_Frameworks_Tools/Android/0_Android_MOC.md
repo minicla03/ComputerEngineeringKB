@@ -6,7 +6,7 @@ created: 2026-02-12
 
 # Android MOC
 
-![Android](\assets\adroid_logo.png)
+![Android](assets/adroid_logo.png)
 
 > Stato: #growing
 > MOC Genitore: [[30_Frameworks_Tools_MOC]]
@@ -50,8 +50,8 @@ Le fondamenta di ogni app Android.
 
 ## 🧪 Testing e Qualità
 
-- [[Unit Testing (JUnit)]]
-- [[UI Testing (Espresso)]]
+- [[Unit_Testing_JUnit|Unit Testing (JUnit)]]
+- [[UI_Testing_Espresso|UI Testing (Espresso)]]
 - [[Android Profiler]] – Monitoraggio di CPU, Memoria e Network.
 
 ---

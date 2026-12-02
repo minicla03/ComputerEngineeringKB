@@ -48,7 +48,7 @@ Oltre alla classica rappresentazione 2D, i geodati possono assumere forme più c
 Queste informazioni geospaziali possono essere memorizzate e gestite in database spaziali, che supportano query spaziali e operazioni di analisi. Alcuni dei principali database spaziali includono:
 
 - **R-Tree**: è indice basato sul concetto della gerarchia spaziale. Invece di indicizzare i singoli punti, raggruppa gli oggetti vicini all'interno di rettangoli chiamati MBR (Minimum Bounding Rectangles). Per ricercare un oggetto, l'R-Tree esegue una ricerca ricorsiva attraverso i nodi dell'albero, confrontando i MBR con la query spaziale. Se un MBR interseca la query, il processo continua fino a raggiungere i nodi foglia, dove vengono restituiti gli oggetti che soddisfano la query.
-![alt text](image-72.png){height="50%"}
+![Mobility Networks](image-72.png){height="50%"}
 - **GiST (Generalized Search Tree)**: non è un singolo indice, ma un framework che consente di implementare vari tipi di indici, inclusi quelli spaziali. Invece di usare solo rettangoli, può gestire gli oggetti in base alla loro posizione, al fatto che si sovrappongano o che siano contenuti l'uno nell'altro.
 
 ## Graph Mobility Networks
@@ -59,7 +59,7 @@ Supponiamo di modellare la rete stradale di una città. Cosa rappresentare come 
 
 Un modo per rappresentare le rete stradale è quella di considerare gli incroci come nodi e le strade come archi. Questa rappresentazione è detta **primal** e permette risolvere problemi come trovare gli incroci più congestionati, identificare i percorsi più brevi tra due punti, o analizzare la connettività della rete. 
 
-![alt text](image-73.png){height="50%"}
+![Trovare gli incroci più congestionati](image-73.png){height="50%"}
 
 Per rappresentar in maniera più fedele le strade dal punto di vista spaziale, gli archi che modellano le strade invece di andare direttamente da un incrocio all'altro, possono essere spezzati in più segmenti, con nodi intermedi che rappresentano punti di interesse lungo la strada (ad esempio, semafori, fermate degli autobus, ecc.). Quindi la strada viene rappresentata da molti archi e nodi, permettendo di modellare in maniera più precisa la geometria della strada e le sue caratteristiche.
 
@@ -74,7 +74,7 @@ Un altro modo per rappresentare la rete stradale è quella di considerare le str
 
 Viene costruito dal primal, tramite un modello di generalizzazione (es. Named Street o Intersection Continuity Negotiation) che permette di riconoscere la continuità delle strade attraverso una pluralità di archi nel primal graph. Genera un grafo con meno nodi (le strade) ma più densi (gli incroci diventano archi), che permette di analizzare la rete stradale da una prospettiva diversa, focalizzandosi sulle relazioni tra le strade piuttosto che sugli incroci.
 
-![alt text](image-74.png){height="50%"}
+![Trovare gli incroci o strade principali](image-74.png){height="50%"}
 
 In questo modo possiam calcolcare tramite l'algoritmo **PageRank**quanto una strada sia "centrale" o influente nel sistema.
 

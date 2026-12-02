@@ -63,7 +63,7 @@ A microcontroller (MCU) is a small computer on a integrate circuit board that is
 
 The board, as the CPU, has some pins to communicate with other devices and the external world.
 
-![Image: image_001](./IoT_images/image_001.png)
+![IoT](./IoT_images/image_001.png)
 
 Usually, the microcontroller doesn’t have a OS, because they contain our program. But there are some microcontrollers, such as Raspberry, that have an OS.
 
@@ -85,11 +85,11 @@ They are also sensitive to electromagnetic and radio-frequency interference, whi
 
 In short, microcontroller problems arise from physical limitations, software errors, integration challenges, or external threats.
 
-![Image: image_002](./IoT_images/image_002.png)
+![IoT](./IoT_images/image_002.png)
 
 Obv, more controllers can communicate between us to solve same problems, coordinate to manage the action.
 
-![Image: image_003](./IoT_images/image_003.png)
+![IoT](./IoT_images/image_003.png)
 
 **Arduino**
 
@@ -123,9 +123,9 @@ Some examples of ADC are SAR and flash converter.
 
 The **SAR** (**Successive Approximation**) **ADC** requires that the voltage at the converter input remains constant, at least for the entire duration of the conversion.
 
-![Image: image_004](./IoT_images/image_004.png)It uses an DA converter inserted in a feedback circuit, in which the VDAC voltage produced by the DAC is compared, by means of a comparator, with the analog voltage to be converted Va. The output of the Vo comparator can therefore assume two states.
+![IoT](./IoT_images/image_004.png)It uses an DA converter inserted in a feedback circuit, in which the VDAC voltage produced by the DAC is compared, by means of a comparator, with the analog voltage to be converted Va. The output of the Vo comparator can therefore assume two states.
 
-![Image: image_005](./IoT_images/image_005.png)
+![IoT](./IoT_images/image_005.png)
 
 The overall value of the VDAC is now equal to 12q and the comparator will bring its output low. For this reason, the successive approximation register believes that the n-2 bit must be equal to 0 and goes on to determine the n-3 bit, in a perfectly analogous way. That is until VDAC converges into Va.
 
@@ -135,7 +135,7 @@ The entire conversion operation is performed in a number of steps equal to the n
 
 Instead, the **AD flash converter** is a fast converter for simultaneous comparison of the analog voltage Va with all possible discrete voltage values.
 
-![Image: image_006](./IoT_images/image_006.png)The voltage at the other input is obtained by dividing the reference voltage Vref into 2n intervals of amplitude q, by means of calibrated resistances of value R. Only the first and last resistors have different values (respectively R/2 and 3R/2) to centre the indifference interval with respect to the quantization level.
+![IoT](./IoT_images/image_006.png)The voltage at the other input is obtained by dividing the reference voltage Vref into 2n intervals of amplitude q, by means of calibrated resistances of value R. Only the first and last resistors have different values (respectively R/2 and 3R/2) to centre the indifference interval with respect to the quantization level.
 
 **STATIONARY PARAMETERS**
 
@@ -157,7 +157,7 @@ Instead, the **AD flash converter** is a fast converter for simultaneous compari
 
 **RESISTIVE SENSORS**
 
-![Image: image_007](./IoT_images/image_007.png)![Image: image_008](./IoT_images/image_008.png)**Potentiometric sensors** are devices that measure the linear or angular position of an object by converting mechanical motion into electrical resistance that depends linearly on the length of the conductor.
+![IoT](./IoT_images/image_007.png)![IoT](./IoT_images/image_008.png)**Potentiometric sensors** are devices that measure the linear or angular position of an object by converting mechanical motion into electrical resistance that depends linearly on the length of the conductor.
 
 They consist of
 
@@ -171,7 +171,7 @@ It returns a continuous signal, and the accuracy depends on the slider and resis
 
 A thermoresistor sensor is a temperature sensor that uses the variation of resistance as a function of temperature. It is based on the fact that some materials change predictably with temperature, according to the law:
 
-![Image: image_009](./IoT_images/image_009.png)
+![IoT](./IoT_images/image_009.png)
 
 1. **PTC Positive Temperature Coefficient** α>0 and therefore the resistance increases with increasing temperature. Used for overload protection because when the current increases beyond a certain threshold, the PTC resistance increases rapidly, limiting the current.
 2. **NTC Negative Temperature Coefficient** α<0 and therefore the resistance decreases with increasing temperature
@@ -184,7 +184,7 @@ A thermoresistor sensor is a temperature sensor that uses the variation of resis
 
 Some examples can be optical **enconders** which are rotary angular position transducers. Their operation is based on whether or not a beam of light passes through. An encoder consists of a serrated disk on the axis of rotation, having binary coding (opaque/transparent corresponds to 0/1). This "marking" is read by an optical system consisting of an emitter (infrared LED) and detector (PHOTODIODE) pair "facing" each other between which the disk is interposed (transversely).
 
-![Image: image_010](./IoT_images/image_010.png)![Image: image_011](./IoT_images/image_011.png)
+![IoT](./IoT_images/image_010.png)![IoT](./IoT_images/image_011.png)
 
 Absolute **encoders** are made up of N tracks with each a different distribution of opaque and transparent CT scans which, as we go inwards, allow us to understand in which part of the turn angle we find ourselves in an increasingly greater position.
 
@@ -192,11 +192,11 @@ The N tracks are hit at the same time thanks to the LEDs present one per track t
 
 Incremental **encoders** it can be said that the (single) output of this type of transducer is a square wave having a frequency directly proportional to the angular speed of rotation of the axis. A single optical transducer reads a circular crown characterized by a "uniform hatch marking".
 
-![Image: image_012](./IoT_images/image_012.png)
+![IoT](./IoT_images/image_012.png)
 
 The incremental encoder has THREE outputs, two of which provide as many square waves as possible in quadrature (90° out of phase) in order to be able to obtain the direction of rotation (which is impossible if the output were unique); the third gives a single "rectangular pulse" at the angular position of zero (reference):
 
-**![Image: image_013](./IoT_images/image_013.png)**
+**![IoT](./IoT_images/image_013.png)**
 
 **ULTRASONIC SENSORS**
 
@@ -218,7 +218,7 @@ Master and slave can be receivers and transmitters but transfer only one directi
 
 It is a bit-oriented operation with data read and write, Least Significant bit (LSb) first, and is transferred in time slots
 
-![Image: image_014](./IoT_images/image_014.png)
+![IoT](./IoT_images/image_014.png)
 
 They system clock is not required as each part is self-clocked and synchronized by the falling edge of the master.
 
@@ -236,7 +236,7 @@ A problem with mechanical switches is that when a switch is closed or opened, **
 
 Actuators are device that permit us to do some action in the real world. They are controlled by microcontroller. They can be use, also, to represent the condition of the circuit.
 
-![Image: image_015](./IoT_images/image_015.png)A **LED** (***Light Emitting Diode***) is a simple actuator that turn on/off when it is alimented by current. In general, they are formed by a diod.
+![IoT](./IoT_images/image_015.png)A **LED** (***Light Emitting Diode***) is a simple actuator that turn on/off when it is alimented by current. In general, they are formed by a diod.
 
 On the Arduino board, if we connect use the thirteen pins, it generates the input, but not only; it is connected to a LED build in the board, that can be used for debug.
 
@@ -244,7 +244,7 @@ An LED has two terminals: **anode** (+) and **cathode** (−). It must be plugge
 
 Generally, good brightness is achieved by keeping the current between 10-20 mA. A **protective series resistor is always required** to ensure an acceptable current value without burning the component.
 
-![Image: image_016](./IoT_images/image_016.png)
+![IoT](./IoT_images/image_016.png)
 
 LED: a semiconductor diode that, when directly biased (forward biased), emits light thanks to the phenomenon of **electroluminescence**.
 
@@ -261,13 +261,13 @@ You can't connect an LED directly to a higher voltage source, it will burn out. 
 
 **RELAY**
 
-![Image: image_017](./IoT_images/image_017.png)The relay is a device used to control high current or voltage in a circuit. It’s formed by a solenoid, so, when current through in it, a magnetic field is produced and attracted ferrous metal. The consequence is the switch open and break the circuit.
+![IoT](./IoT_images/image_017.png)The relay is a device used to control high current or voltage in a circuit. It’s formed by a solenoid, so, when current through in it, a magnetic field is produced and attracted ferrous metal. The consequence is the switch open and break the circuit.
 
 **MOTORS**
 
 **DC Motors** DC motors are alimented by DC current, and when the current pass in it, a cylinder of ferromagnetic material (**armature**) begin to rotate due to the current the magnetic field produced by permanent magnets.
 
-![Image: image_018](./IoT_images/image_018.png)
+![IoT](./IoT_images/image_018.png)
 
 DC motor can be:
 
@@ -276,7 +276,7 @@ DC motor can be:
 
 The speed of rotation can be change by changing the size of current to the armature. However, the voltage is fixed, so the increment of the current is obtained by electronic circuit. This can control the average value of the voltage, and hence current, by varying the time for which the constant DC voltage is switched on. The term **pulse width modulation** (**PWM**) is used because the width of the voltage pulses is used to control the average DC voltage applied to the armature.
 
-![Image: image_019](./IoT_images/image_019.png)
+![IoT](./IoT_images/image_019.png)
 
 **Stepper motors** This type of motors produce a rotation through equal angles,
 
@@ -302,7 +302,7 @@ The communication protocols are based on the TCP/IP protocol. They could use TCP
 
 There are several lightweight communication protocols designed for IoT and resource-constrained devices. These protocols usually run on top of the TCP/IP stack (sometimes directly on UDP) and are much simpler than heavy ones like HTTP.
 
-![Image: image_020](./IoT_images/image_020.png)
+![IoT](./IoT_images/image_020.png)
 
 **Service Layers** ->Handles the physical transmission of data and basic data link functionalities. Deals with energy-efficient communication methods suitable for resource-constrained devices.
 
@@ -322,7 +322,7 @@ This type of communication is used to communicate from the internal communicatio
 
 In this typer of communication, bits are transmitted thought one channel of communication in a sequential way, the same as the sender transmitted them.
 
-![Image: image_021](./IoT_images/image_021.png)
+![IoT](./IoT_images/image_021.png)
 
 Generally, the bit 1 were written when the voltage is not 0; while the bit 0 were written with a zero voltage. However, this approach is quite sensitive to noise and interference, since all the information travels through just one line.
 
@@ -353,9 +353,9 @@ To synchronize the clocks, RX must be able to recognize an event (a transition) 
 * **parity bit** used for error detection in RX
 * **stop bit** one or more bits to indicate the end of the packet
 
-![Image: image_022](./IoT_images/image_022.png)
+![IoT](./IoT_images/image_022.png)
 
-![Image: image_023](./IoT_images/image_023.png)
+![IoT](./IoT_images/image_023.png)
 
 Among various serial standards most used in embedded systems.
 
@@ -365,7 +365,7 @@ Among various serial standards most used in embedded systems.
 * **SCL (Serial Clock Line):** carries the clock signal, generated by the master device
 * and the **GND** where are connected all the devices.
 
-![Image: image_024](./IoT_images/image_024.png)Its architecture is a master/slave, so one device acts as the **master**, controlling the clock and initiating communication. Other devices act as **slaves**, each with a unique 7-bit (or sometimes 10-bit) address.
+![IoT](./IoT_images/image_024.png)Its architecture is a master/slave, so one device acts as the **master**, controlling the clock and initiating communication. Other devices act as **slaves**, each with a unique 7-bit (or sometimes 10-bit) address.
 
 In the absence of communications, SCL is constantly at 1.
 
@@ -373,11 +373,11 @@ Communication begins with a **start condition** on the bus SDA, pulled low while
 
 When the SDA put start condition on the bus, SCL after a little time, go to 0. From this moment, data is sent in **8-bit bytes** and read from the destination slave. After each byte, the receiver must send an **ACK (acknowledge bit)** to confirm that the byte was received correctly. The reading happened on the edge of the signal.
 
-![Image: image_025](./IoT_images/image_025.png)
+![IoT](./IoT_images/image_025.png)
 
 7 bits are used as address bit, so we can have 2^7 address, 16 of which are reserved
 
-![Image: image_026](./IoT_images/image_026.png)
+![IoT](./IoT_images/image_026.png)
 
 **SPI (Serial Peripheral Interface) protocol** Is a synchronous serial communication protocol designed for high-speed, short-distance communication, usually between a microcontroller (the master) and one or more peripherals (the slaves). Unlike I²C, which uses only two wires, SPI typically uses four main lines:
 
@@ -386,7 +386,7 @@ When the SDA put start condition on the bus, SCL after a little time, go to 0. F
 * **SCLK** (**Serial** **Clock**): Clock generated by the master to synchronize communication.
 * **SS/CS** (**Slave** **Select** or **Chip** **Select**): A separate line used to activate a specific slave device. To choose a slave, the signal is set to low.
 
-![Image: image_027](./IoT_images/image_027.png)
+![IoT](./IoT_images/image_027.png)
 
 If we want more slave, we can configurate the net as **daisy chain connections**. This mean that the master communicates to data to a slave, and then this is responsible for sending data to receiver slave.
 
@@ -402,7 +402,7 @@ After selecting the slave by setting SS to 0, the clock is transmitted on SCLK, 
 
 After 8 clock pulses, a full byte has been exchanged between devices.
 
-![Image: image_028](./IoT_images/image_028.png)
+![IoT](./IoT_images/image_028.png)
 
 **RS-232 (Recommended Standard 232)** is a serial communication standard introduced for connecting computers and peripheral devices. It is an asynchronous communication protocol.
 
@@ -416,7 +416,7 @@ Data is transmitted over two complementary wires, usually called **A** and **B**
 
 **GLOBAL ARCHITECTURE**
 
-![Image: image_029](./IoT_images/image_029.png)
+![IoT](./IoT_images/image_029.png)
 
 The **bridge** is a device that work as a universal traductor between physical sensors world and that a digital network. The bridge translates I²C, SPI, UART to TCP/IP, HTTP o MQTT. The bridge permits all devices that are connect in the net, to talk.
 
@@ -432,7 +432,7 @@ MQTT (Message Queuing Telemetry Transport) is a light-weight communication proto
 
 It is a **publish/subscriber protocol**, where some device publics data, and who is interested to this data, sign itself to a **topic** where he can receive it. Publisher e subscriber doesn’t communicate directly, but there is a **broker** that intermediates. An MQTT broker is a server that receives all messages from the clients and then routes the messages to the appropriate destination clients. The communication is asynchronous in this way.
 
-![Image: image_030](./IoT_images/image_030.png)
+![IoT](./IoT_images/image_030.png)
 
 A version for sensor network exists (**MQTT-SN**), where TCP is substituted by UDP to transfer small messages (es. measurements, commands, etc.) since TCP is too complex for WSNs.
 
@@ -452,11 +452,11 @@ MQTT can be set with three types of reliability, called also **quality of servic
 2. **Qos1, at least once**, in this case sender send the massage until it receives the PUBACK. The message is memorized and re-sent every time, until the PUBACK is not received. The message can be duplicate considering that any control is done.
 3. **Qos2, deliver exactly one**, the message is sent only one time. The receiver when receiving it memorize the message\_id to recognize duplicates and send PUBREC, that is not an ACK. PUBREC indicates, only that the message has been received e to communicate to sender, he can delete the message. The sender, after that, send PUBREL to notify that he has deleted the message when the receiver obtains PUBREL, delete the message\_id and send PUBCOMP to notify the receiver the end of communication.
 
-![Image: image_031](./IoT_images/image_031.png)
+![IoT](./IoT_images/image_031.png)
 
 MQTT QoS levels can be coupled with additional setting at the broker side, to ensure delivery of messages also in presence of client disconnectors
 
 * **RETAINED message**: The broker stores the last message for a specific topic. Each client that subscribes to that topic will receive the message immediately after subscribing. For each topic only one retained message will be stored by the broker.
 * **PERSISTENT session**: The broker stores all the relevant information about clients: all subscriptions, all QoS 1-2 data not confirmed since the client was offline.
 
-![Image: image_032](./IoT_images/image_032.png)
+![IoT](./IoT_images/image_032.png)

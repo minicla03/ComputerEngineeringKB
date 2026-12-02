@@ -2,7 +2,7 @@
 
 Per un progetto di Machine Learning, è fondamentale gestire efficacemente i dati in tutte le fasi del ciclo di vita del progetto.
 
-![alt text](image-26.png){width="80%"}
+![Graph Analytics: Approccio Operativo](image-26.png){width="80%"}
 
 ## Gestione delle sorgenti dati
 
@@ -65,11 +65,11 @@ Un problema che si può incontrare è che i grafi eccessivamente densi diventano
 * Edge Crossing: L'elevato numero di incroci impedisce di seguire un cammino da un nodo all'altro.
 * Perdita di insight: Non è possibile identificare comunità o nodi influenti poiché tutto appare come una massa uniforme di "peli".
 
-![alt text](image-38.png){width="70%" height="50%"}
+![Visualizzazione](image-38.png){width="70%" height="50%"}
 
 Invece, se abbiamo dei grafi scarsamente popolati, la visualizzazione potrebbe non essere in grado di comunicare efficacemente le informazioni, poiché i pattern potrebbero non essere evidenti o potrebbero essere difficili da identificare. Ciò porta alle visualizzazioni "**snowstorms**", che sono grafo che hanno un numero elevanto di componenti connesse, ma con pochi nodi e archi, risultando in una rappresentazione visiva che sembra una tempesta di neve, dove i nodi e gli archi sono sparsi e difficili da distinguere. Un'altra tipologia di grafo è quella dei "**starbursts**", grafi in cui ci sono pochi nodi hub con un numero elevato di connessioni, creando una rappresentazione visiva che ricorda un'esplosione di stelle, dove i nodi hub sono al centro e le connessioni si irradiano verso l'esterno.
 
-![alt text](image-39.png){width="70%"}
+![Visualizzazione](image-39.png){width="70%"}
 
 Il sistema cognitivo umano, non in grado di gestire efficacemente grafi eccessivamente densi o scarsamente popolati, è in grado di identificare pattern e insight solo quando i grafi sono moderatamente popolati, con un numero equilibrato di nodi e archi che permetta una visualizzazione chiara e comprensibile. In questi casi, la visualizzazione del grafo può essere uno strumento potente per comunicare informazioni complesse in modo intuitivo e immediato.
 

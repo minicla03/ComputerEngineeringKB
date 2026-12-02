@@ -35,13 +35,13 @@ Verifica che il prodotto software sia costruito secondo i requisiti, gli standar
 
 E' responsabile della gestione del cambio del codice sorgente assegnando un **identificativo di revisione** e un **nome** alla modifica che viene associata anche al timestamp e all'autore che ha svolto la modifica
 
-![Image: image_001](./assets/image_001.png)
+![Software Versioning](./assets/image_001.png)
 
 ### Delta Base
 
 Il delta-based è una tecnica di controllo della configurazione del software che si concentra sulla registrazione delle modifiche rispetto a uno stato precedente, piuttosto che conservare copie complete di ogni versione del software. Questa tecnica si basa su un approccio a snapshot, in cui viene creato uno stato iniziale del software, e poi, quando si verificano modifiche, vengono salvate solo le differenze (i delta) tra la versione corrente e quella precedente.
 
-![Image: image_002](./assets/image_002.png)
+![Delta Base](./assets/image_002.png)
 Utilizzando diff f1.txt f2.txt >p.txt viene creato un **file di patch** che contiene solo le differenze frai due documenti. Questo file ha una struttura simili:
 
 ```textplain
@@ -56,7 +56,7 @@ Con patch f1.txt p.txt applichiamo effettivamente le modifiche e solo quelle con
 
 Più sviluppatori possono lavorare insieme allo stesso progetto software in modo **indipendentemente**, sul proprio computer, in momenti diversi o da luoghi diversi condividendo il codice in un **repository centrale** che rappresenta la **versione ufficiale e condivisa** del progetto. Ogni sviluppatore può **contribuire con il proprio lavoro**, ma anche **ricevere gli aggiornamenti degli altri**.
 
-![Image: image_003](./assets/image_003.png)
+![Structure](./assets/image_003.png)
 
 Ogni sviluppatore ha una **copia locale del progetto**, dove può lavorare liberamente. Man mano che apporta modifiche, può **salvarle localmente**, tenendo traccia delle versioni, senza interferire subito con il lavoro degli altri.
 
@@ -73,7 +73,7 @@ A sua volta, può anche **recuperare** le novità introdotte dagli altri membri 
 
 **Commit** (sostantivo): Un insieme di modifiche raggruppate insieme (chiamato changeset),insieme a informazioni meta (come le informazioni sull'autore, un messaggio di commit che descrive la modifica) riguardo alle modifiche. Un commit descrive le differenze esatte tra due versioni successive. Viene trattato come un'unità atomica.
 
-![Image: image_004](./assets/image_004.png)
+![Terminologia](./assets/image_004.png)
 
 **Commit** (verbo): Scrivere o unire le modifiche apportate alla copia di lavoro nel repository.
 

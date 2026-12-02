@@ -125,6 +125,13 @@ def _closest(candidates: list[str], page: str | None) -> str:
     return sorted(candidates, key=lambda c: (shared(c), c))[0]
 
 
+def resolve(target: str, page: str | None, index: dict[str, list[str]]) -> str | None:
+    """Percorso (relativo a docs/) della nota a cui punta [[target]], o None."""
+    key = _key(target)
+    candidates = index.get(key) or index.get(FALLBACK + PREFIX_RE.sub("", key))
+    return _closest(candidates, page) if candidates else None
+
+
 class WikiLinkProcessor(InlineProcessor):
     def handleMatch(self, m, data):  # noqa: N802
         target, heading, label = (g.strip() if g else "" for g in m.groups())
@@ -137,16 +144,13 @@ class WikiLinkProcessor(InlineProcessor):
             el.text = text
             return el, m.start(0), m.end(0)
 
-        index = _get_index()
-        key = _key(target)
-        candidates = index.get(key) or index.get(FALLBACK + PREFIX_RE.sub("", key))
-        if not candidates:
+        dest = resolve(target, page, _get_index())
+        if dest is None:
             log.warning("wikilink non risolto: [[%s]] in %s", target, page or "?")
             el = etree.Element("span", {"class": "wikilink-missing", "title": "Nota non trovata"})
             el.text = text
             return el, m.start(0), m.end(0)
 
-        dest = _closest(candidates, page)
         if page:
             href = posixpath.relpath(dest, posixpath.dirname(page) or ".")
         else:

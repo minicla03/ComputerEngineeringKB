@@ -1,13 +1,22 @@
+import datetime
 import os
 
-def get_subfolders(path='.'):
+# Le note vivono in docs/ (la cartella pubblicata da Zensical)
+DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
+
+
+def get_subfolders(path=DOCS):
     return [d for d in os.listdir(path) if os.path.isdir(os.path.join(path, d)) and d[0].isdigit()]
 
 def create_note(path, filename, title, parent_moc):
     full_path = os.path.join(path, f"{filename}.md")
     if not os.path.exists(full_path):
         with open(full_path, "w", encoding="utf-8") as f:
-            f.write(f"# {title}\n\nParent: [[{parent_moc}]]\n\n## Note\n- ")
+            today = datetime.date.today().isoformat()
+            f.write(
+                f"---\ntitle: {title}\nstatus: seed\ncreated: {today}\n---\n\n"
+                f"# {title}\n\nParent: [[{parent_moc}]]\n\n## Note\n\n- "
+            )
     return full_path
 
 def interactive_wizard():
@@ -26,7 +35,7 @@ def interactive_wizard():
     # --- LOGICA DI SELEZIONE ---
     if choice == '1' or choice == '3':
         parent_path = input("Nome Nuova Macro-Area (es. 70_DevOps): ").strip().replace(" ", "_")
-        os.makedirs(parent_path, exist_ok=True)
+        os.makedirs(os.path.join(DOCS, parent_path), exist_ok=True)
         if choice == '1':
             print(f"✅ Macro-Area '{parent_path}' creata.")
             return
@@ -41,8 +50,9 @@ def interactive_wizard():
 
     if choice in ['2', '3']:
         module_name = input("Nome del nuovo Modulo (es. Kubernetes): ").strip().replace(" ", "_")
-        module_full_path = os.path.join(parent_path, module_name)
-        os.makedirs(os.path.join(module_full_path, "assets"), exist_ok=True)
+        module_full_path = os.path.join(DOCS, parent_path, module_name)
+        # le immagini incollate in VS Code finiscono da sole in img/<nota>/
+        os.makedirs(module_full_path, exist_ok=True)
         
         # --- CREAZIONE NOTE ---
         print("\n📝 Inserisci i titoli delle note atomiche (separati da virgola):")

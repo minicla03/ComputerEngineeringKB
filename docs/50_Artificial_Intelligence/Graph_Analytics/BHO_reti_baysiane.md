@@ -4,7 +4,7 @@ Le **reti bayesiane** sono uno strumento probabilistico che rappresenta un insie
 
 Ogni rete bayesiana può essere rappresenta da una C**onditional Probability Tables** (**CPTs**), che specificano le probabilità condizionate per ogni nodo dato i suoi genitori.
 
-![alt text](image-40.png)
+![Reti Bayesiane](image-40.png)
 
 Le reti bayesiane sono ampiamente utilizzate in vari campi, tra cui:
 
@@ -25,8 +25,8 @@ L'uso dei grafi facilita due compiti principali:
 
 Le **Dynamic Bayesian Networks** (**DBN**) sono un estensione delle reti bayesiane che modellano come le variabili e le loro relazioni evolvono nel tempo. Ogni "slice" del DBN rappresenta un istante temporale, e gli archi tra slice rappresentano le dipendenze temporali.
 
-![alt text](image-41.png){width="70%"}
-![alt text](image-42.png){width="70%"}
+![Dynamic Bayesian Networks (DBNs)](image-41.png){width="70%"}
+![Dynamic Bayesian Networks (DBNs)](image-42.png){width="70%"}
 
 Una DBN è definita tramite una coppia $(B_1, B_{\rightarrow})$:
 

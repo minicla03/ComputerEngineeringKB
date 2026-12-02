@@ -1,4 +1,4 @@
-![Image: image_001](./Data%20Analytics_images/image_001.png)
+![Data Analytics](./Data%20Analytics_images/image_001.png)
 
 **BUSINESS INTELLIGENCE**
 
@@ -15,7 +15,7 @@ La risposta può essere:
 
 Tutte queste scelte, venivano prese con il **Managerial Decision Making** attraverso il quale i manager prendono decisioni strategiche, operative e tattiche per permettere all’azienda di raggiungere i propri obiettivi tenendo conto di diversi fattori, come gli obiettivi aziendali, le risorse disponibili, e le condizioni di mercato.
 
-![Image: image_002](./Data%20Analytics_images/image_002.png)Un **sistema di supporto alle decisioni** (DSS) è un'applicazione interattiva computer-based che combina dati e modelli matematici per aiutare i decisori a risolvere problemi complessi affrontati nella gestione di imprese. Quindi un DSS ha bisogno di un un database, un repository di modelli matematici e un modulo per gestire il dialogo tra sistema e gli utenti.
+![Data Analytics](./Data%20Analytics_images/image_002.png)Un **sistema di supporto alle decisioni** (DSS) è un'applicazione interattiva computer-based che combina dati e modelli matematici per aiutare i decisori a risolvere problemi complessi affrontati nella gestione di imprese. Quindi un DSS ha bisogno di un un database, un repository di modelli matematici e un modulo per gestire il dialogo tra sistema e gli utenti.
 
 A seconda del tipo di decisione da prendere, ci sono diversi modelli di DSS che possono supportare le aziende in modi differenti.
 
@@ -43,7 +43,7 @@ Le decisioni possono essere classificate come
 
 Tutte queste decisioni possono essere prese con supporto tramite i sistemi Informativi fornendo strumenti per l’analisi dei dati e business intelligence; l’automazione dei processi ecc.
 
-![Image: image_003](./Data%20Analytics_images/image_003.png)La **data analytics** è il processo di esaminare, trasformare e modellare i dati per estrarre informazioni utili, supportare il processo decisionale e identificare pattern o tendenze. Questo campo utilizza tecniche di statistica, matematica, machine learning e strumenti software per analizzare dati strutturati e non strutturati.
+![Data Analytics](./Data%20Analytics_images/image_003.png)La **data analytics** è il processo di esaminare, trasformare e modellare i dati per estrarre informazioni utili, supportare il processo decisionale e identificare pattern o tendenze. Questo campo utilizza tecniche di statistica, matematica, machine learning e strumenti software per analizzare dati strutturati e non strutturati.
 La **Business Intelligence** è una particolare applicazione della **Data Analytics** focalizzata sull'analisi e l'interpretazione dei dati aziendali per supportare le decisioni strategiche. Il **Machine Learning** si basa sulla creazione di modelli in grado di **apprendere dai dati** per fare previsioni o prendere decisioni in modo automatico. Il **Data Mining** analizza grandi quantità di dati per trovare pattern, correlazioni o informazioni utili che magari non erano subito evidenti.
 
 La BI aiuta a trasformare i dati, in informazioni (e conoscenza), in decisioni e infine in azioni. I **dati** sono rappresentazioni elementari di fatti, eventi o entità che, da soli, non hanno necessariamente un significato. L'**informazione** è il risultato di attività di estrazione ed elaborazione svolte sui dati e appare significativa per chi la riceve in un dominio specifico. L'informazione si trasforma in conoscenza quando viene utilizzata per prendere decisioni e sviluppare le corrispondenti è detta **conoscenza**. Le conoscenze estratte porteranno ad **azioni** volte a risolvere il problema rilevato
@@ -57,7 +57,7 @@ I sistemi di archiviazione usati sono in generale dei database dove vengono memo
 * una componente software detta **OLAP OnLine Analytical Processing** che serve per analizzare grandi quantità di dati che permette di raggruppare i dati e svolge l’operazione di interrogazioni su di essi
 * strumenti di analisi messi a disposizione agli utenti per interrogare i dati fare report e usare algoritmi di data mining per fare previsioni.
 
-![Image: image_004](./Data%20Analytics_images/image_004.png)
+![Data Analytics](./Data%20Analytics_images/image_004.png)
 
 **ETL Extract, Transform, Load** è un processo usato per integrare dati provenienti da diverse fonti in un unico repository.
 
@@ -72,7 +72,7 @@ In questo caso conviene usare tecniche di data Analytics che combina tecniche st
 * **Analitiche descrittiva** con la quale raccontiamo la storia passata tramite i dati e l'area assumiamo tramite indici statistici
 * **Analisi predittiva** cioè prevediamo il futuro della base dei dati presenti in modo da prevedere l'andamento di un certo utente o di prendere decisioni. Il **trend** è un pattern o una direzione ricorrente di come i dati evolvono nel tempo.
 
-![Image: image_005](./Data%20Analytics_images/image_005.png)**CRISP-DM**
+![Data Analytics](./Data%20Analytics_images/image_005.png)**CRISP-DM**
 
 Il modello **CRISP-DM** (**CRoss Industry Standard Process for Data Mining**) descrive il ciclo di vita di un progetto di data mining attraverso sei fasi. Tuttavia, queste fasi non devono necessariamente essere seguite in modo rigido o lineare, poiché è possibile tornare ai passaggi precedenti per rivedere e migliorare le decisioni prese, qualora non si rivelassero efficaci.
 
@@ -134,9 +134,9 @@ Analizza come le previsioni del modello influenzeranno le decisioni aziendali e 
 
 Consente di testare il modello su dati storici per valutarne l'efficacia prima della messa in produzione**.**
 
-![Image: image_006](./Data%20Analytics_images/image_006.png)
+![Data Analytics](./Data%20Analytics_images/image_006.png)
 
-![Image: image_007_raw](./Data%20Analytics_images/image_007_raw.wdp)
+![Data Analytics](./Data%20Analytics_images/image_007_raw.wdp)
 
 **STEP1 - Scelta del dataset**
 
@@ -166,7 +166,7 @@ Dove:
 * Do è la **discrepanza osservata** tra i valutatori, ossia la somma delle differenze tra le valutazioni date da diversi valutatori, ponderata per il tipo di variabile (nominale, ordinal, intervallare, ecc.).
 * De è la **discrepanza attesa** sotto l'ipotesi di accordo casuale, ossia la somma delle differenze che ci si aspetterebbe se le valutazioni fossero dovute al caso.
 
-![Image: image_008](./Data%20Analytics_images/image_008.png)
+![Data Analytics](./Data%20Analytics_images/image_008.png)
 
 **STEP2 – Analisi dei dati**
 
@@ -192,13 +192,13 @@ L'analisi esplorativa dei dati comprende tre fasi principali:
 * l'intervallo (μ ± 2 σ) contiene approssimativamente il 95% dei valori osservati;
 * l'intervallo (μ ± 3 σ) contiene approssimativamente il 100% dei valori osservati.
 
-![Image: image_009](./Data%20Analytics_images/image_009.png)Un **intervallo di confidenza** rappresenta un **range di valori** entro cui, con una certa probabilità, ci si aspetta che cada il vero parametro della popolazione, basandosi su un campione.
+![Data Analytics](./Data%20Analytics_images/image_009.png)Un **intervallo di confidenza** rappresenta un **range di valori** entro cui, con una certa probabilità, ci si aspetta che cada il vero parametro della popolazione, basandosi su un campione.
 
 * CIT: **“**non so il valore esatto, ma so che con alta probabilità è tra A e B**”**.
 
 I valori del campione che ricadono al di fuori dell'intervallo (μ ± 3 σ) possono quindi essere considerati valori anomali sospetti e candidati per la rimozione dal campione.
 
-![Image: image_010](./Data%20Analytics_images/image_010.png)**Distribuzione arbitraria** Se la distribuzione dell'attributo a differisce dalla normale, è ancora possibile ottenere intervalli entro i quali ci si può ragionevolmente aspettare che i valori del campione rientrino. Tali intervalli si applicano a qualsiasi distribuzione e sono più conservativi degli intervalli corrispondenti per distribuzioni normali.
+![Data Analytics](./Data%20Analytics_images/image_010.png)**Distribuzione arbitraria** Se la distribuzione dell'attributo a differisce dalla normale, è ancora possibile ottenere intervalli entro i quali ci si può ragionevolmente aspettare che i valori del campione rientrino. Tali intervalli si applicano a qualsiasi distribuzione e sono più conservativi degli intervalli corrispondenti per distribuzioni normali.
 
 **Teorema di Chebyshev**
 
@@ -229,7 +229,7 @@ Il suo valore è uguale a 0 nel caso di eterogeneità minima, cioè quando una c
 
 Un **scatter plot** è un grafico che mostra la relazione tra due variabili numeriche. Ogni punto nel grafico rappresenta una coppia di valori (x, y) di due variabili. Viene spesso utilizzato per visualizzare la **correlazione** tra due variabili.
 
-![Image: image_011](./Data%20Analytics_images/image_011.png)Ogni punto nel grafico corrisponde a una coppia di valori, uno sull'asse delle **X** (variabile indipendente) e uno sull'asse delle **Y** (variabile dipendente).
+![Data Analytics](./Data%20Analytics_images/image_011.png)Ogni punto nel grafico corrisponde a una coppia di valori, uno sull'asse delle **X** (variabile indipendente) e uno sull'asse delle **Y** (variabile dipendente).
 
 Se i punti sono disposti in una linea retta, può indicare una **forte correlazione lineare** tra le due variabili.
 
@@ -247,7 +247,7 @@ Identifica **pattern** non lineari o **tendenze** nei dati.
 
 Il **Boxplot** è una rappresentazione grafica che mostra la distribuzione di un insieme di dati attraverso cinque valori chiave: il **minimo**, il **primo quartile** (Q1), la **mediana** (Q2), il **terzo quartile** (Q3), e il **massimo**.
 
-![Image: image_012](./Data%20Analytics_images/image_012.png)La **scatola** rappresenta l'intervallo interquartile (IQR), che va da Q1 a Q3. Il 50% centrale dei dati si trova all'interno della scatola.
+![Data Analytics](./Data%20Analytics_images/image_012.png)La **scatola** rappresenta l'intervallo interquartile (IQR), che va da Q1 a Q3. Il 50% centrale dei dati si trova all'interno della scatola.
 
 **La linea orizzontale dentro la scatola** rappresenta la **mediana** (Q2), che è il punto centrale dei dati.
 
@@ -263,7 +263,7 @@ Identifica facilmente gli **outlier** (valori estremi).
 
 Una **heatmap** è una rappresentazione grafica in cui i valori di una matrice (o di un dataset bidimensionale) sono rappresentati con colori. I colori più scuri o più chiari indicano rispettivamente valori più alti o più bassi.
 
-![Image: image_013](./Data%20Analytics_images/image_013.png)
+![Data Analytics](./Data%20Analytics_images/image_013.png)
 
 Ogni cella della matrice rappresenta un valore, e il colore di ciascuna cella indica l'intensità di quel valore.
 
@@ -294,7 +294,7 @@ Il test esamina se l'inclusione dei **lag** (ritardi) dei valori di una variabil
 
 Se il modello con il lag di X riduce significativamente l'errore di previsione di Y, possiamo dire che X causa Granger Y.
 
-![Image: image_014](./Data%20Analytics_images/image_014.png)Per visualizzare graficamente la distribuzione relativa di diverse features usiamo il **pairplot** che ci permette di visualizzare le relazioni tra le variabili in un unico grafico. Il pairplot riporta riporta su entrambi gli assi le variabili del nostro dataset e ogni cella corrisponde ad una combinazione di queste. Sulla diagonale abbiamo quindi la variabile rispetto a se stessa e la cella mostra la sua distribuzione. In ogni altra cella abbiamo la distribuzione relativa delle due variabili in X e Y della cella stessa, rappresentata tramite scatterplot.
+![Data Analytics](./Data%20Analytics_images/image_014.png)Per visualizzare graficamente la distribuzione relativa di diverse features usiamo il **pairplot** che ci permette di visualizzare le relazioni tra le variabili in un unico grafico. Il pairplot riporta riporta su entrambi gli assi le variabili del nostro dataset e ogni cella corrisponde ad una combinazione di queste. Sulla diagonale abbiamo quindi la variabile rispetto a se stessa e la cella mostra la sua distribuzione. In ogni altra cella abbiamo la distribuzione relativa delle due variabili in X e Y della cella stessa, rappresentata tramite scatterplot.
 
 L'**indice di correlazione di Pearson**tra due variabili statistiche esprime una relazione di linearità tra esse.
 
@@ -391,7 +391,7 @@ Il framework si basa su **cinque dimensioni fondamentali** per la valutazione de
 
 Una **dimensione della qualità dei dati** è una categoria generale e misurabile per una caratteristica distintiva (qualità) posseduta dai dati. Permettono di comprendere la qualità in relazione a una scala e in relazione ad altri dati misurati sulla stessa scala.
 
-![Image: image_015](./Data%20Analytics_images/image_015.png)
+![Data Analytics](./Data%20Analytics_images/image_015.png)
 
 Use DQAF dimensions to help with this process
 
@@ -430,7 +430,7 @@ Esistono diverse strategie per affrontare il problema dello squilibrio di classe
 
 Questo processo viene ripetuto finché non viene raggiunto l'equilibrio desiderato tra le classi.
 
-![Image: image_016](./Data%20Analytics_images/image_016.png)![Image: image_017](./Data%20Analytics_images/image_017.png)
+![Data Analytics](./Data%20Analytics_images/image_016.png)![Data Analytics](./Data%20Analytics_images/image_017.png)
 
 **STEP3 – Feature engineering**
 
@@ -463,7 +463,7 @@ Gli attributi contenuti in un set di dati possono essere categorizzati come cate
 Le features categoriche non possono essere utilizzate direttamente in forma testuale perché i modelli di machine learning si basano su operazioni matematiche e statistiche, e trattare le features categoriche come stringhe di testo potrebbe portare a risultati inaccurati o inefficaci. È necessario trasformare le features categoriche in un formato numerico o binario che possa essere interpretato correttamente.
 Il processo di **Label Encoding** sostituisce ogni categoria di una variabile con un numero intero unico. Ogni categoria viene associata a un intero. Questa tecnica conviene usarla quando le categorie hanno un ordine naturale, altrimenti conviene usare lo **One-Hot Encoding** trasforma ogni categoria di una variabile in una **colonna separata** (caratteristica), assegnando un valore binario (0 o 1) a ciascuna colonna. Ogni categoria della variabile originale viene rappresentata come un **vettore** con un singolo valore 1 (indicante che quella categoria è presente) e 0 nelle altre posizioni.
 
-![Image: image_018](./Data%20Analytics_images/image_018.png)![Image: image_019](./Data%20Analytics_images/image_019.png)
+![Data Analytics](./Data%20Analytics_images/image_018.png)![Data Analytics](./Data%20Analytics_images/image_019.png)
 
 **NORMALIZZAZIONE/STANDARDIZZAZIONE**
 
@@ -514,7 +514,7 @@ Ci sono varie tecniche con cui si può fare trasformazione dei dati che dipendon
 
 🡪 **problemi di classificazione multi-classe** in cui la variabile dipendente ha più di due possibili valori.
 
-**![Image: image_020](./Data%20Analytics_images/image_020.png)**![Image: image_021](./Data%20Analytics_images/image_021.png)
+**![Data Analytics](./Data%20Analytics_images/image_020.png)**![Data Analytics](./Data%20Analytics_images/image_021.png)
 
 **STEP4 – Addestramento del modello**
 
@@ -584,7 +584,7 @@ Il modello viene creato utilizzando un set di istanze, noto come set di addestra
 
 **ALGORITMO ML: k-Nearest Neighbors**
 
-![Image: image_022](./Data%20Analytics_images/image_022.png)Un **k-Nearest Neighbors** rappresenta ogni campione come un punto dati in uno spazio d-dimensionale, dove d è il numero di attributi.
+![Data Analytics](./Data%20Analytics_images/image_022.png)Un **k-Nearest Neighbors** rappresenta ogni campione come un punto dati in uno spazio d-dimensionale, dove d è il numero di attributi.
 
 Data un'istanza di test, calcoliamo la sua prossimità alle istanze di training. I vicini più prossimi di k di una data istanza di test z si riferiscono ai k esempi di training più vicini a z.
 
@@ -592,7 +592,7 @@ La discussione precedente sottolinea l'importanza di scegliere il valore corrett
 
 **ALGORITMO ML: Decision tree learning**
 
-![Image: image_023](./Data%20Analytics_images/image_023.png)I **decision tree** modellano i processi decisionali, specialmente quelli induttivi, in una struttura ad albero in cui:
+![Data Analytics](./Data%20Analytics_images/image_023.png)I **decision tree** modellano i processi decisionali, specialmente quelli induttivi, in una struttura ad albero in cui:
 
 * ogni **nodo interno** dell'albero rappresenta un test sul valore di un attributo dell'istanza.
 * ogni **ramo** che discende da un nodo corrisponde a uno dei possibili valori per quell'attributo.
@@ -620,13 +620,13 @@ Da un insieme di addestramento, possono essere creati molti alberi decisionali a
 
 Un albero decisionale rappresenta una **disgiunzione di congiunzioni** di vincoli sui valori degli attributi. Ogni percorso dalla radice a una foglia corrisponde a una congiunzione di test sugli attributi (una regola "if-then"), e l'albero stesso corrisponde a una disgiunzione di queste congiunzioni.
 
-![Image: image_024](./Data%20Analytics_images/image_024.png)
+![Data Analytics](./Data%20Analytics_images/image_024.png)
 
 Per lo spazio delle risorse, ID3, esegue una ricerca **top-down** che va **dal semplice al complessa**, partendo dall'albero vuoto e considerando dopo ipotesi progressivamente più elaborate, nel tentativo di trovare un albero decisionale che classifichi correttamente i dati di addestramento. La funzione di valutazione che permette d fare questo è l’**information gain** che è una misura di quanto si riduce l’**entropia** del sistema se dividiamo i dati in base a un certo attributo.
 
 L'**entropia** è una metrica per misurare l'impurità in un dato attributo. Specifica la casualità nei dati. In un albero decisionale, l'obiettivo è ridurre l'entropia del set di dati creando sottoinsiemi di dati più puri. Poiché l'entropia è una misura dell'impurità, diminuendo l'entropia, stiamo aumentando la purezza dei dati.
 
-![Image: image_025](./Data%20Analytics_images/image_025.png)
+![Data Analytics](./Data%20Analytics_images/image_025.png)
 
 Pi è la probabilità di selezionare casualmente un esempio nella classe i. Il logaritmo dà un valore negativo, e quindi un segno '-' viene utilizzato nella formula dell'entropia per negare questi valori negativi.
 
@@ -662,7 +662,7 @@ Il bias induttivo di ID3 non deriva da una restrizione dello spazio delle ipotes
 
 Approssimativamente, questo bias favorisce **alberi più corti** rispetto a quelli più lunghi. L'algoritmo cresce l'albero solo quanto necessario per classificare gli esempi di addestramento disponibili.
 
-![Image: image_026](./Data%20Analytics_images/image_026.png)2Questo bias di preferenza per alberi più semplici è spesso riferito al principio del
+![Data Analytics](./Data%20Analytics_images/image_026.png)2Questo bias di preferenza per alberi più semplici è spesso riferito al principio del
 
 **Rasoio di Occam**: Preferire l'ipotesi più semplice che si adatta ai dati. L'argomento a favore di questo principio è che un'ipotesi più semplice che si adatta ai dati di addestramento è meno probabile che sia una coincidenza statistica rispetto a un'ipotesi complessa che si adatta ai dati.
 
@@ -722,7 +722,7 @@ La retta migliore sarà quella che effettuerà meno errori di classificazione e 
 2. Nello spazio formato dall’intersezione di queste due rette, scegliamo una retta a cazzum e avremo la certezza che qualunque retta prendiamo non peggiori il funzionamento del modello
 3. Scelta la retta andiamo a definiregli **iperpiani di supporto** o **margini** che sono i vettori più vicini alle classi del dataset.
 
-![Image: image_027](./Data%20Analytics_images/image_027.png)Le SVM cercano un **iperpiano separatore con il margine più ampio**.
+![Data Analytics](./Data%20Analytics_images/image_027.png)Le SVM cercano un **iperpiano separatore con il margine più ampio**.
 
 L'iperpiano separatore ottimale è quello dotato della massima capacità di generalizzazione e del minimo errore empirico.
 
@@ -740,7 +740,7 @@ Le formulazioni descritte inizialmente costruiscono un confine decisionale linea
 
 Per gestire dati non linearmente separabili, si introduce il concetto di **soft-margin**. Questo permette di **rilassare i vincoli** per accomodare alcune violazioni su un piccolo numero di istanze di addestramento introducendo **variabili di slack** ξi ≥ 0 per ogni istanza. La variabile ξi è non nulla solo se l'iperpiano di margine non è in grado di posizionare xi correttamente.
 
-![Image: image_028](./Data%20Analytics_images/image_028.png)Il problema di ottimizzazione soft-margin cerca di bilanciare la massimizzazione del margine (minimizzando ||w||²) con la minimizzazione dell'errore di addestramento, penalizzando le violazioni. Questo bilanciamento è controllato da un iper-parametro C. Un valore elevato di C pone maggiore enfasi sulla minimizzazione dell'errore di addestramento. Questa formulazione fornisce un modo naturale per bilanciare la complessità del modello e l'errore di addestramento per massimizzare la performance di generalizzazione.
+![Data Analytics](./Data%20Analytics_images/image_028.png)Il problema di ottimizzazione soft-margin cerca di bilanciare la massimizzazione del margine (minimizzando ||w||²) con la minimizzazione dell'errore di addestramento, penalizzando le violazioni. Questo bilanciamento è controllato da un iper-parametro C. Un valore elevato di C pone maggiore enfasi sulla minimizzazione dell'errore di addestramento. Questa formulazione fornisce un modo naturale per bilanciare la complessità del modello e l'errore di addestramento per massimizzare la performance di generalizzazione.
 
 **Kernel Trick**
 
@@ -759,7 +759,7 @@ Una funzione kernel, κ(x,y) = 〈ϕ(x), ϕ(y)〉, permette di **calcolare i pro
 
 **DATA MININIG: modello associativo**
 
-![Image: image_029](./Data%20Analytics_images/image_029.png)Le **regole associative**, sono utilizzate per **identificare associazioni interessanti e ricorrenti tra gruppi di record** in un set di dati di grandi dimensioni. Sono una tecnica per **scoprire relazioni tra variabili in grandi database**. L'obiettivo è identificare modelli e ricorrenze regolari all'interno di un ampio set di transazioni.
+![Data Analytics](./Data%20Analytics_images/image_029.png)Le **regole associative**, sono utilizzate per **identificare associazioni interessanti e ricorrenti tra gruppi di record** in un set di dati di grandi dimensioni. Sono una tecnica per **scoprire relazioni tra variabili in grandi database**. L'obiettivo è identificare modelli e ricorrenze regolari all'interno di un ampio set di transazioni.
 
 Una regola è un'implicazione del tipo Y ⇒ Z, con il significato "se Y è vero, allora Z è anche vero".
 
@@ -927,7 +927,7 @@ L'analisi dei cluster divide i dati in gruppi (cluster) che sono significativi, 
 
 L'analisi dei cluster raggruppa gli oggetti dati in base alle informazioni trovate solo nei dati che descrivono gli oggetti e le loro relazioni. L'obiettivo è che gli oggetti all'interno di un gruppo siano simili (o correlati) tra loro e diversi (o non correlati) dagli oggetti in altri gruppi. Maggiore è la somiglianza (o l'omogeneità) all'interno di un gruppo e maggiore è la differenza tra i gruppi, migliore o più distinta è la clusterizzazione.
 
-![Image: image_030](./Data%20Analytics_images/image_030.png)**ALGORITMO ML: K-means**
+![Data Analytics](./Data%20Analytics_images/image_030.png)**ALGORITMO ML: K-means**
 
 Il K-means è un metodo di quantizzazione vettoriale che definisce un modello in termini di un centroide, che di solito è la media di un gruppo di punti, ed è tipicamente applicato a oggetti in uno spazio continuo n-dimensionale. Il centroide non corrisponde quasi mai a un punto dati effettivo.
 
@@ -949,7 +949,7 @@ Un approccio alternativo è quello di prendere un campione di punti e di raggrup
 * il campione è relativamente piccolo, ad esempio, da poche centinaia a poche migliaia (il clustering gerarchico è costoso)
 * K è relativamente piccolo rispetto alla dimensione del campione.
 
-![Image: image_031](./Data%20Analytics_images/image_031.png)Un approccio migliore è il **K-mean++** nel quale si sceglie la posizione del primo centroide a caso e poi gli altri rimanenti si posizionando il più lontano possibile dal primo. La posizione è scelta, in modo che il nuovo centroide, abbia distanza proporzionale al quadrato della sua distanza dal centroide più vicino.
+![Data Analytics](./Data%20Analytics_images/image_031.png)Un approccio migliore è il **K-mean++** nel quale si sceglie la posizione del primo centroide a caso e poi gli altri rimanenti si posizionando il più lontano possibile dal primo. La posizione è scelta, in modo che il nuovo centroide, abbia distanza proporzionale al quadrato della sua distanza dal centroide più vicino.
 
 L'**elbow plot** è una tecnica utilizzata per determinare il numero ottimale di cluster in un algoritmo di clustering.
 
@@ -963,7 +963,7 @@ L'**elbow** si riferisce al punto in cui l'ulteriore aumento del numero di clust
 
 Quindi serve a **determinare il numero di cluster ottimale** per un algoritmo di clustering, riducendo il rischio di overfitting (troppi cluster) o underfitting (pochi cluster), e **valutare la qualità del clustering** perché un numero eccessivo di cluster potrebbe suggerire che i dati non sono ben separabili, mentre un numero troppo basso potrebbe indicare che il modello non comprende la complessità dei dati.
 
-![Image: image_032](./Data%20Analytics_images/image_032.png)**REINFORCEMENT LEARNING: modello di decisione markoviano**
+![Data Analytics](./Data%20Analytics_images/image_032.png)**REINFORCEMENT LEARNING: modello di decisione markoviano**
 
 Un **Markov Decision Process (MDP)** è un modello matematico utilizzato per descrivere un ambiente in cui un agente prende decisioni in modo sequenziale, interagendo con l'ambiente in un contesto di incertezze.
 
@@ -971,7 +971,7 @@ Un **agente** cerca di massimizzare una certa ricompensa nel tempo, facendo scel
 
 Un **agente**, ha un set di sensori per osservare lo stato del suo ambiente e un set di azioni che può eseguire per alterare questo stato. Il suo compito è apprendere una strategia di controllo, o **policy**, per scegliere azioni che raggiungano i suoi obiettivi. Supponiamo che gli obiettivi dell'agente possano essere definiti da una **funzione di ricompensa** che assegna un valore numerico, un guadagno immediato, a ciascuna azione distinta che l'agente può intraprendere da ogni stato distinto. Il compito dell’agente è eseguire sequenze di azioni, osservarne le conseguenze e apprendere una politica di controllo. La politica di controllo che desideriamo è quella che, da qualsiasi stato iniziale, sceglie azioni che massimizzano la ricompensa accumulata nel tempo dall'agente.
 
-![Image: image_033](./Data%20Analytics_images/image_033.png)
+![Data Analytics](./Data%20Analytics_images/image_033.png)
 
 In un **processo decisionale di Markov** (MDP) l'agente ha un insieme S di stati distinti del suo ambiente e ha un insieme A di azioni che può eseguire. Ad ogni passo temporale discreto t, l'agente rileva lo stato corrente st, sceglie un'azione corrente at, e la esegue. L'ambiente risponde dando all'agente una ricompensa rt = r (st, at) e producendo lo stato successivo st+1=δ(st, at). Qui le funzioni δ e r fanno parte dell'ambiente e non sono necessariamente note all'agente.
 
@@ -993,7 +993,7 @@ Il **corpo cellulare**, situato tra i dendriti e l’assone, è il cuore del neu
 
 Una volta che il segnale è abbastanza forte, il neurone lo trasmette lungo l’**assone**, che trasporta l’impulso nervoso verso la sua destinazione.
 
-![Image: image_034](./Data%20Analytics_images/image_034.png)
+![Data Analytics](./Data%20Analytics_images/image_034.png)
 
 Sulla base del neurone umano è stato creato il neurone artificiale che non è altro che un modello matematico basato su grafi orientati.
 
@@ -1008,7 +1008,7 @@ Uno dei primi modelli fu quello del **percettrone**, una rete neurale formata da
 
 Il **bias** è un **valore costante** che viene aggiunto alla somma ponderata degli input di un neurone. Serve a **spostare la funzione di attivazione** verso destra o verso sinistra, permette al modello di adattarsi meglio ai dati, anche quando tutti gli input sono zero. Aumenta la flessibilità del modello, migliorando la capacità di apprendere relazioni complesse.
 
-![Image: image_035](./Data%20Analytics_images/image_035.png)
+![Data Analytics](./Data%20Analytics_images/image_035.png)
 
 I pesi non vengono assegnati a caso ma vengono determinati tramite il processo di addestramento del modello neurale. La fase di addestramento viene eseguita analizzando sequenzialmente le osservazioni nel set di addestramento e modificando i pesi associati ai collegamenti a ogni iterazione. Inizialmente si associano dei pesi casuali e poi sulla base dell’output si modificano cambiando anche la topologia della rete neurale, o nel caso il numero dei layer.
 
@@ -1024,11 +1024,11 @@ Al di la del costo economico, i nodi e le connessioni occupano spazio in memoria
 
 Sulla base del problema che dobbiamo modellare scegliamo una certa funzione di attivazione. Nel primo modello del percettrone, la funzione di attivazione era un funzione a gradino, ma questa aveva il problema di essere non derivabile q questo era un problema essendo che le rete neurali funzionano tramite esse. Si è scelta la **sigmoide** pe il suo andamento simile, ma con il vantaggio di essere derivibile.
 
-![Image: image_036](./Data%20Analytics_images/image_036.png)
+![Data Analytics](./Data%20Analytics_images/image_036.png)
 
 Oppure un’alternativa è la **tanh** che l’ulteriore vantaggio di essere normalizzata [-1;1]. La **ReLU** una funzione che introduce non linearità nel modello, consentendo alla rete di apprendere e rappresentare relazioni più complesse nei dati.
 
-![Image: image_037](./Data%20Analytics_images/image_037.png)
+![Data Analytics](./Data%20Analytics_images/image_037.png)
 
 Le **squashing function** sono funzioni di attivazione che **"schiacciano"** i valori di input all’interno di un intervallo limitato. Sono fondamentali nelle reti neurali perché:
 
@@ -1036,7 +1036,7 @@ Le **squashing function** sono funzioni di attivazione che **"schiacciano"** i v
 * **Stabilizzano l’addestramento**, evitando valori troppo grandi o troppo piccoli che possono causare errori numerici.
 * Facilitano l'interpretazione dell'output, ad esempio come **probabilità**.
 
-Sulla base del problema che dobbiamo modellare dobbiamo, si deve scegliere una **decision surface**, un iperpiano che separa le varie classi del problema. L’iperpiano è un **manifold** cioà uno spazio topologico che localmente è uno ![Image: image_038](./Data%20Analytics_images/image_038.png)spazio euclideo.
+Sulla base del problema che dobbiamo modellare dobbiamo, si deve scegliere una **decision surface**, un iperpiano che separa le varie classi del problema. L’iperpiano è un **manifold** cioà uno spazio topologico che localmente è uno ![Data Analytics](./Data%20Analytics_images/image_038.png)spazio euclideo.
 
 Dal matematichese all’italiano, questo vuol dire che un manifold non è altro che un poliedro e che ogni faccio di esso è uno spazio topologico che separa la classe da un'altra.
 
@@ -1054,13 +1054,13 @@ Il **Multilayer Perceptron (MLP)** è un tipo di rete neurale definito da un gra
 * **Strati Nascosti (o Strato Nascosto)**: Questi sono gli strati intermedi tra lo strato di input e lo strato di output. Ogni nodo nascosto opera sui segnali ricevuti dallo strato precedente e produce un valore di attivazione che viene trasmesso allo strato successivo. Se visti dall'alto, gli strati nascosti sono oscurati dallo strato di output. Uno strato nascosto converte gli input originali in una combinazione di livello superiore di tali input, fungendo da meccanismo di estrazione delle caratteristiche.
 * **Strato di Output**: Questo è l'ultimo strato e produce le previsioni. Per la classificazione binaria, lo strato di output contiene un singolo nodo che rappresenta l'etichetta di classe binaria. Per un dominio con *m* classi, lo strato di output può consistere in un neurone per ciascuna classe.
 
-Le **reti neurali profonde** sono semplicemente reti neurali su larga scala che possono contenere molti strati di neuroni. Contrastando con le reti neurali "shallow" (poco profonde) che coinvolgono solo un piccolo numero di strati nascosti, le reti neurali profonde sono in grado di rappresentare caratteristiche a più livelli di astrazione e spesso richiedono un numero significativamente inferiore di nodi per strato per raggiungere prestazioni di generalizzazione simili. ![Image: image_039](./Data%20Analytics_images/image_039.png)Le **Recurrent Neural Networks (RNN)**, a differenza degli MLP, permettono connessioni di feedback e di conseguenza di avere memoria per elaborare input che si basano anche su quelli precedenti. Queste hanno memoria a breve termine, ma apportando modifiche al nodo possiamo realizzare, le **Long Short-Term Memory (LSTM)** in cui i nodi raggruppano diverse funzioni di attivazione e per poter produrre l’output, tengono conto anche dello stato e dell’output del nodo precedente.
+Le **reti neurali profonde** sono semplicemente reti neurali su larga scala che possono contenere molti strati di neuroni. Contrastando con le reti neurali "shallow" (poco profonde) che coinvolgono solo un piccolo numero di strati nascosti, le reti neurali profonde sono in grado di rappresentare caratteristiche a più livelli di astrazione e spesso richiedono un numero significativamente inferiore di nodi per strato per raggiungere prestazioni di generalizzazione simili. ![Data Analytics](./Data%20Analytics_images/image_039.png)Le **Recurrent Neural Networks (RNN)**, a differenza degli MLP, permettono connessioni di feedback e di conseguenza di avere memoria per elaborare input che si basano anche su quelli precedenti. Queste hanno memoria a breve termine, ma apportando modifiche al nodo possiamo realizzare, le **Long Short-Term Memory (LSTM)** in cui i nodi raggruppano diverse funzioni di attivazione e per poter produrre l’output, tengono conto anche dello stato e dell’output del nodo precedente.
 
 Il flusso di propagazione dei dati è **feed forward**, cioè va sempre in avanti, dagli strati di input a quelli nascosti (se presenti) e infine allo strato di output.
 
 Per i problemi di classificazione binaria, la funzione di attivazione che viene usata è la **funzione logistica**, che trasforma l’output in una probabilità. Ma in una rete che contiene più output, quindi una classificazione multiclasse si usa la **funzione logistica Multimodale** o **Softmax** che assegna delle probabilità sulla possibilità di avere quel sentiment. La somma delle probabilità fra tutte le classi obv deve essere sempre 1.
 
-![Image: image_040](./Data%20Analytics_images/image_040.png)
+![Data Analytics](./Data%20Analytics_images/image_040.png)
 
 **TRAINING**
 
@@ -1078,7 +1078,7 @@ Il training è un processo iterativo.
 
 Questo processo viene ripetuto per **diverse epoch**. Il training continua fino a quando non viene soddisfatto un **criterio di arresto**.
 
-**![Image: image_041](./Data%20Analytics_images/image_041.png)**
+**![Data Analytics](./Data%20Analytics_images/image_041.png)**
 
 **Miglioramento dell’apprendimento**
 
@@ -1102,11 +1102,11 @@ le previsioni del modello (qi) con i valori attesi (pi).
 
 L'obiettivo è minimizzare la cross entropy, cioè far sì che le probabilità predette dal modello siano il più simile possibile a quelle attese.
 
-![Image: image_042](./Data%20Analytics_images/image_042.png)Questa funzione di perdita ha un vantaggio significativo quando utilizzata con funzioni di attivazione sigmoide nello strato di output, poiché semplifica il calcolo dei gradienti, rendendoli più efficaci nel promuovere l'apprendimento.
+![Data Analytics](./Data%20Analytics_images/image_042.png)Questa funzione di perdita ha un vantaggio significativo quando utilizzata con funzioni di attivazione sigmoide nello strato di output, poiché semplifica il calcolo dei gradienti, rendendoli più efficaci nel promuovere l'apprendimento.
 
 La funzione di loss dipende dai pesi e dal bias.
 
-![Image: image_043](./Data%20Analytics_images/image_043.png)
+![Data Analytics](./Data%20Analytics_images/image_043.png)
 
 * θ: insieme dei **pesi e bias** della rete neurale (cioè i parametri da apprendere).
 * : rappresenta i **parametri ottimali** che minimizzano la funzione di perdita.
@@ -1120,37 +1120,37 @@ La funzione di loss per la regressione logistica è una funzione convessa quindi
 
 Usiamo il **Gradient Descent,**  capace d’individuare il valore minimo di una **cost function***,* permettendo di migliorare le previsioni. Calcoliamo la ∂L/∂w derivata parziale della loss rispetto al peso e aggiorniamo i pesi **nella direzione opposta al gradiente**.
 
-![Image: image_044](./Data%20Analytics_images/image_044.png)
+![Data Analytics](./Data%20Analytics_images/image_044.png)
 
 Per capire di quanto deve essere aggiornato il peso ci si basa sul **learning rate η**, un hyperparametercontrolla **quanto velocemente** il modello **aggiorna i pesi** durante l’addestramento, sulla base dell’errore commesso.
 
 * Per η troppo piccolo, il tempo di **convergenza** è grande, quindi la determinazione del punto di minimo impiega parecchie risorse computazionali.
 * Per η grande, potrebbe fallire la **convergenza**, superando il minimo, o arrivando persino a divergere mancando la determinazione della soluzione.
 
-![Image: image_045](./Data%20Analytics_images/image_045.png)![Image: image_046](./Data%20Analytics_images/image_046.png)![Image: image_047](./Data%20Analytics_images/image_047.png)
+![Data Analytics](./Data%20Analytics_images/image_045.png)![Data Analytics](./Data%20Analytics_images/image_046.png)![Data Analytics](./Data%20Analytics_images/image_047.png)
 
 Lo stesso ragionamento lo si può fare a N dimensioni, ma con il problema che il gradiente ora è un vettore di derivate e questo può essere un problema per il fatto che le derivate, per essere calcolate sfruttano la chain rule, e può risultare computazionalmente complesso calcolarlo. Ecco perche conviene usare una funzione che sia facilmente derivabile. Una soluzione può essere usare **computation graph**, che ci aiuta a rappresentare e gestire i passaggi necessari per calcolare un'espressione matematica complessa.
 
 Ogni operazione è rappresentata come un nodo del grafo e le connessioni indicano come i risultati di alcune operazioni vengono usati come input per altre. Questo grafo ci permette di scomporre anche espressioni complesse in operazioni atomiche.
 
-![Image: image_048](./Data%20Analytics_images/image_048.png)![Image: image_049](./Data%20Analytics_images/image_049.png)
+![Data Analytics](./Data%20Analytics_images/image_048.png)![Data Analytics](./Data%20Analytics_images/image_049.png)
 
 **Soluzione**: **error backpropagation**, un caso speciale di backward Differentiation
 
-![Image: image_050](./Data%20Analytics_images/image_050.png)
+![Data Analytics](./Data%20Analytics_images/image_050.png)
 
 **STEP7 - Ottimizzare il modello e valutarne l’accuratezza**
 
 La valutazione di un modello di Machine Learning (ML) è utile per comprendere le prestazioni, confrontarlo con altri modelli e determinare se è adatto per l'uso previsto. Ha due obiettivi principali:
 
-* ![Image: image_051](./Data%20Analytics_images/image_051.png)**Stimare l'accuratezza della generalizzazione**: Valutare quanto bene il modello si comporta su dati non visti, al di fuori dell'insieme di addestramento.
+* ![Data Analytics](./Data%20Analytics_images/image_051.png)**Stimare l'accuratezza della generalizzazione**: Valutare quanto bene il modello si comporta su dati non visti, al di fuori dell'insieme di addestramento.
 * **Confrontare diversi modelli**: Determinare quale modello offre le migliori prestazioni per un dato problema.
 
 **GENERALIZZAZIONE**
 
 Il concetto di **generalizzazione** si riferisce alla capacità di un modello di prevedere correttamente su nuovi esempi o istanze che non sono stati visti durante l'addestramento. L'obiettivo fondamentale dell'apprendimento automatico è indurre funzioni **generali** da esempi specifici di addestramento. La capacità di generalizzazione di un modello è strettamente legata al trade-off tra bias ed errore di test.
 
-* ![Image: image_052](./Data%20Analytics_images/image_052.png)Un modello con un **bias elevato** è eccessivamente semplificato e potrebbe non riuscire a catturare la struttura sottostante dei dati (underfitting), compromettendo la generalizzazione.
+* ![Data Analytics](./Data%20Analytics_images/image_052.png)Un modello con un **bias elevato** è eccessivamente semplificato e potrebbe non riuscire a catturare la struttura sottostante dei dati (underfitting), compromettendo la generalizzazione.
 * Modelli con un **bias basso** sono più complessi, ma con set di addestramento piccoli possono soffrire di alta varianza e portare all'overfitting, che è l'incapacità di generalizzare a nuovi dati.
 
 L’**errore di generalizzazione (EMSE: Expected Mean Squared Error)** si può scomporre in tre componenti fondamentali:
@@ -1203,11 +1203,11 @@ La cross-validation è una tecnica statistica che consiste nel dividere il datas
 
 **Metriche di valutazione per modelli di classificazione**
 
-![Image: image_053](./Data%20Analytics_images/image_053.png)Per valutare i modelli di classificazione, vengono utilizzate diverse metriche basate la principale è l’**accuracy** che ci indica quante volte il nostro modello ha correttamente classificato un item nel nostro dataset rispetto al totale.
+![Data Analytics](./Data%20Analytics_images/image_053.png)Per valutare i modelli di classificazione, vengono utilizzate diverse metriche basate la principale è l’**accuracy** che ci indica quante volte il nostro modello ha correttamente classificato un item nel nostro dataset rispetto al totale.
 
 Non ci permette di comprendere il **contesto** nel quale stiamo operando. Da sola non va bene, conviene accompagnarla insieme alla **matrice di confusione**, le cui dimensioni dipendono dal numero di feature che abbiamo.
 
-![Image: image_054](./Data%20Analytics_images/image_054.png)✅ **True Positive TP**🡪Il modello prevede positivo e in effetti è positivo.
+![Data Analytics](./Data%20Analytics_images/image_054.png)✅ **True Positive TP**🡪Il modello prevede positivo e in effetti è positivo.
 
 ❌ **False Positive FP🡪**Il modello prevede positivo ma è negativo (errore tipo I). Falso allarme 😌
 
@@ -1217,7 +1217,7 @@ Non ci permette di comprendere il **contesto** nel quale stiamo operando. Da s
 
 Dalla matrice di confusione si possono calcolare varie metriche.
 
-![Image: image_055](./Data%20Analytics_images/image_055.png)
+![Data Analytics](./Data%20Analytics_images/image_055.png)
 
 La **precision** indica quante classi classificate come positive che sono effettivamente positive. È sensibile allo sbilanciamento delle classi.
 
@@ -1239,7 +1239,7 @@ Se **β = 1**, il risultato è l’F1-score, che bilancia Precision e Recall in 
 
 **ROC Curve e AUC**: La Curva Caratteristica Operativa del Ricevitore (ROC) traccia il tasso di veri positivi (TPR) contro il tasso di falsi positivi (FPR) a diverse soglie di classificazione. L'Area Sotto la Curva ROC (AUC) fornisce una misura aggregata delle prestazioni del classificatore. Si cerca di massimizzare i TP (recall) e di minimizzare gli FP (precision)
 
-![Image: image_056](./Data%20Analytics_images/image_056.png)
+![Data Analytics](./Data%20Analytics_images/image_056.png)
 
 **Metriche di valutazione per modelli di regressione**
 
@@ -1279,7 +1279,7 @@ dove:
 
 La valutazione di modelli di clustering è meno diretta a causa dell'assenza di un attributo target. Si utilizzano misure di **coesione**, quanto sono simili gli oggetti all'interno di un cluster e **separazione** quanto sono distinti i diversi cluster.
 
-![Image: image_057](./Data%20Analytics_images/image_057.png)**STEP8 - Effettuare previsioni su dati che il modello non ha mai visto**
+![Data Analytics](./Data%20Analytics_images/image_057.png)**STEP8 - Effettuare previsioni su dati che il modello non ha mai visto**
 
 Dopo aver addestrato e valutato il modello, è fondamentale testarlo su dati nuovi, mai utilizzati durante le fasi di training o validazione. Questo step serve per verificare la **capacità di generalizzazione** del modello, ovvero quanto bene riesce a fare previsioni su dati reali, fuori dal campione su cui è stato costruito.
 
@@ -1307,7 +1307,7 @@ Spesso il modello più preciso non è quello più utile. Ci sono altri fattori d
 * **Efficienza**: alcuni modelli richiedono molto tempo o risorse per essere addestrati.
 * **Generalizzazione**: il modello deve saper gestire bene anche nuovi dati, non solo quelli usati per addestrarlo. Se un modello è molto preciso sul training set ma crolla sul test set, non è una buona scelta.
 
-![Image: image_058](./Data%20Analytics_images/image_058.png)
+![Data Analytics](./Data%20Analytics_images/image_058.png)
 
 **MLOps Machine Learning Operations** è un processo che aiuta le organizzazioni e i leader aziendali a generare valore a lungo termine e a ridurre i rischi associati alla data science, al machine learning e alle iniziative di intelligenza artificiale (AI) **standardizzando e la semplificando della gestione del ciclo di vita del machine learning**. La gestione del rischio dei modelli sta diventando sempre più importante a livello aziendale, soprattutto con la crescente **decision automation**.
 
@@ -1333,19 +1333,19 @@ I **Model Serving Patterns** si riferiscono ai diversi modi in cui un modello di
 
 **Model-as-Service**: Questo è un pattern comune per incapsulare un modello ML come un servizio indipendente. Il modello ML e l'interprete necessario per la sua esecuzione vengono racchiusi all'interno di un **servizio web dedicato**. Le applicazioni possono interagire con questo servizio tramite **API REST.**
 
-![Image: image_059](./Data%20Analytics_images/image_059.png)
+![Data Analytics](./Data%20Analytics_images/image_059.png)
 
 **Model-as-Dependency**: un modello ML impacchettato è considerato come una dipendenza all'interno dell'applicazione software. L'applicazione consuma il modello ML come una convenzionale dipendenza (ad esempio, un file .jar) invocando il metodo di predizione e passando i valori necessari. Il valore di ritorno di tale esecuzione del metodo è una predizione eseguita dal modello ML precedentemente addestrato.
 
-![Image: image_060](./Data%20Analytics_images/image_060.png)
+![Data Analytics](./Data%20Analytics_images/image_060.png)
 
 **Precompute**: il modello ML è già addestrato per pre-calcolare le predizioni per un batch di dati in entrata. Le predizioni risultanti vengono memorizzate in un database. Quindi, per qualsiasi richiesta in ingresso, il sistema interroga il database per ottenere il risultato della predizione.
 
-![Image: image_061](./Data%20Analytics_images/image_061.png)
+![Data Analytics](./Data%20Analytics_images/image_061.png)
 
 **Model-on-Demand**: il modello ML è una dipendenza disponibile a runtime. Il ciclo di rilascio è indipendente ed è pubblicato separatamente. L'architettura **message-broker** è tipicamente utilizzata per tale serving di modelli on-demand. Questa architettura contiene un componente broker e un processore di eventi. Il broker contiene code di messaggi. Un processo scrive richieste di predizione nella coda di input. Il processore di eventi contiene il runtime del model serving e il modello ML, legge le richieste dalla coda, esegue le predizioni e scrive i risultati nella coda di output, che vengono poi inviati al servizio che ha iniziato la richiesta di predizione.
 
-![Image: image_062](./Data%20Analytics_images/image_062.png)
+![Data Analytics](./Data%20Analytics_images/image_062.png)
 
 I modelli vengono impacchettati come servizi distribuibili con varie strategie:
 

@@ -13,7 +13,7 @@ Un agente di Reflection impara a ottimizzare il proprio comportamento per risolv
 - euristiche predefinite per casi di fallimento comuni
 - auto-valutazione, come la classificazione binaria tramite LLM (decision-making) o test unitari scritti autonomamente (programmazione).
   
-![alt text](assets/image.png){width=70% height=70%}
+![Panoramica del Framework Reflexion](assets/image.png){width=70% height=70%}
 
 Reflexion presenta diversi vantaggi rispetto agli approcci di RL (Apprendimento per Rinforzo) più tradizionali, come l'apprendimento basato su policy o valore: 1) è leggero e non richiede il fine-tuning del LLM, 2) consente forme di feedback più sfumate (ad esempio, modifiche mirate nelle azioni), rispetto a ricompense scalari o vettoriali con cui è difficile eseguire un'accurata assegnazione del credito, 3) permette una forma di memoria episodica più esplicita e interpretabile sulle esperienze precedenti, e 4) fornisce suggerimenti più espliciti per le azioni negli episodi futuri. Allo stesso tempo, presenta gli svantaggi di fare affidamento sulla potenza delle capacità di auto-valutazione del LLM (o sulle euristiche) e di non avere una garanzia formale di successo. Tuttavia, con il miglioramento delle capacità dei LLM, ci aspettiamo che questo paradigma migliori nel tempo.
 
