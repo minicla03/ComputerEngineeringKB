@@ -64,7 +64,7 @@ Graph structure can be the input of ML/DL model allowing the model to exploit no
 
 **Graph Neural Networks (GNNs)** are neural networks specifically designed to operate on graph-structured data to exploit the permutation invariance property of graph.
 
-![GNN](image-62.png){height=50% width=50%}
+![GNN](assets/6_GNN/image-62.png){height=50% width=50%}
 
 The main idea is that the representation of a node should depend not only on its own features, but also on the features of its **neighbouring nodes**. This operation is the **message parsing**. This mechanism consist on updating the feature node representation with the feature node of the first-order neighbours. The process consist in two steps:
 
@@ -205,7 +205,7 @@ GATv2 can learn attention coefficients that depend **more flexibly on both the t
 
 This problm is more difficult than trasductive one because generalizing to unseen nodes requires “aligning” newly observed subgraphs to the node embeddings that the algorithm has already optimized on. Generally, most existing approaches to generating node embeddings are inherently transductive. The majority of these approaches directly optimize the embeddings for each node using _matrix-factorization-based objectives_, and do not naturally generalize to unseen data, since they make predictions on nodes in a single, fixed graph.
 
-![GraphSAGE](image-63.png){height=50% width=50%}
+![GraphSAGE](assets/6_GNN/image-63.png){height=50% width=50%}
 
 1. **Sample Neighborhood**: In the first step, the algorithm samples the local neighborhood of a node. This involves selecting nodes within a certain distance (k=1 and k=2), essentially capturing the structure around the node.
 2. **Aggregate Feature Information**: The second step involves aggregating the feature information from the neighbors of the node. This can be done using different aggregators like _mean_, _LSTM_, or _pooling_, depending on the architecture being used. The goal is to combine the features of neighboring nodes into a single, meaningful representation for the node.
@@ -227,7 +227,7 @@ This problm is more difficult than trasductive one because generalizing to unsee
     
     where ($h_v^{(k)}$) is the representation of node $(v)$ at layer $(k)$.
 
-![GraphSAGE](image-64.png){height=50% width=50%}
+![GraphSAGE](assets/6_GNN/image-64.png){height=50% width=50%}
 
 The resulting embedding can then be used for downstream tasks such as node classification, link prediction, or other graph-based predictions.
 
@@ -247,7 +247,7 @@ The integration of omics data from multiple omics technologies can improve the a
 
 **Multi-Omics Graph cOnvolutional NETworks** (**MOGONET**) is superivesd a multi-omics data analysis framework for classification tasks in biomedical that unifies omics-specific learning with cross-omics correlation learning for effective multi-omics data classification.
 
-![MOGONET](image-65.png){height=50% width=50%}
+![MOGONET](assets/6_GNN/image-65.png){height=50% width=50%}
 
 Example of omics data:
 

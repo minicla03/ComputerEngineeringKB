@@ -182,6 +182,99 @@ def _reading_minutes(text: str) -> int:
     return max(1, round(len(re.findall(r"\w+", text)) / 200))
 
 
+# --------------------------------------------------------------------------- formule $$...$$
+
+# prefisso di una riga: rientro, citazioni ">" e marcatore di elenco
+LINE_PREFIX_RE = re.compile(r"^(\s*(?:>\s?)*)((?:[-*+]|\d+[.)])\s+)?")
+
+
+def _mask_code(line: str) -> str:
+    """Stessa riga con il contenuto del codice inline sostituito (posizioni invariate)."""
+    return re.sub(r"(`+)(.+?)\1", lambda m: m.group(1) + "\x00" * len(m.group(2)) + m.group(1), line)
+
+
+class DisplayMathPreprocessor(Preprocessor):
+    """Mette ogni $$...$$ su righe proprie, separate da righe vuote.
+
+    Arithmatex riconosce le formule a blocco solo come paragrafo a sé: scritte
+    attaccate al testo ("definita come:$$ x $$ dove") restano testo grezzo.
+    Il rientro della riga (admonition, elenchi, citazioni) viene mantenuto.
+    """
+
+    def run(self, lines):
+        out: list[str] = []
+        i = 0
+        while i < len(lines):
+            line = lines[i]
+            masked = _mask_code(line)
+            start = masked.find("$$")
+            if start < 0 or (start > 0 and masked[start - 1] == "\\"):
+                out.append(line)
+                i += 1
+                continue
+
+            # cerca la chiusura $$ (stessa riga o righe successive)
+            end_line, end_col = None, None
+            j, from_col = i, start + 2
+            while j < len(lines) and j - i < 200:
+                pos = _mask_code(lines[j]).find("$$", from_col)
+                if pos >= 0:
+                    end_line, end_col = j, pos
+                    break
+                if j > i and not lines[j].strip() and j + 1 < len(lines) and not lines[j + 1].strip():
+                    break  # due righe vuote: formula non chiusa
+                j, from_col = j + 1, 0
+            if end_line is None:
+                out.append(line)
+                i += 1
+                continue
+
+            m = LINE_PREFIX_RE.match(line)
+            lead, marker = m.group(1), m.group(2) or ""
+            if ">" not in lead:
+                # Python-Markdown ragiona a multipli di 4 spazi: 1-3 spazi in più
+                # non sono né contenuto di elenco né blocco, e la formula resta testo
+                lead = " " * (len(lead.expandtabs(4)) // 4 * 4)
+            # rientro del contenuto: negli elenchi Python-Markdown vuole 4 spazi
+            indent = lead + ("    " if marker else "")
+            blank = lead.rstrip() if ">" in lead else ""  # riga "vuota" (dentro una citazione: ">")
+            before = line[:start]
+            text_before = before[len(lead) + len(marker):] if before.startswith(lead + marker) else before
+            if end_line == i:
+                body = [line[start + 2:end_col]]
+            else:
+                body = [line[start + 2:]] + lines[i + 1:end_line] + [lines[end_line][:end_col]]
+            after = lines[end_line][end_col + 2:]
+            content = [b.strip() for b in body if b.strip()]
+
+            if text_before.strip():
+                # testo prima della formula: resta un paragrafo, poi riga vuota
+                out += [before.rstrip(), blank]
+                first = indent
+            elif marker:
+                # la formula apre un elemento di elenco: il marcatore resta sulla prima riga
+                first = lead + marker
+            else:
+                if out and out[-1].strip():
+                    out.append(blank)
+                first = indent
+            out.append(first + "$$")
+            out += [indent + c for c in content]
+            out.append(indent + "$$")
+            out.append(blank)
+            if after.strip() and "$$" in _mask_code(after):
+                lines[end_line] = indent + after.lstrip()  # altra formula sulla stessa riga
+                i = end_line
+                continue
+            if after.strip():
+                out.append(indent + after.lstrip())
+                nxt = lines[end_line + 1] if end_line + 1 < len(lines) else ""
+                if nxt.strip() and LINE_PREFIX_RE.match(nxt).group(2):
+                    out.append(blank)  # separa dal prossimo elemento di elenco
+            i = end_line + 1
+        return out
+
+
 # --------------------------------------------------------------------------- segnaposto
 
 
@@ -267,6 +360,8 @@ class KBPagesExtension(Extension):
     def extendMarkdown(self, md):  # noqa: N802
         # prima di html_block (20), così i segnaposto non vengono "congelati" come HTML
         md.preprocessors.register(PlaceholderPreprocessor(md), "kb_placeholders", 25)
+        # dopo i blocchi di codice (superfences, 25): le formule nel codice non si toccano
+        md.preprocessors.register(DisplayMathPreprocessor(md), "kb_display_math", 24)
         # dopo inline (20), prima di toc (5) e della risoluzione dei link .md (0)
         md.treeprocessors.register(PageTreeprocessor(md), "kb_page", 10)
 

@@ -21,7 +21,7 @@ Architectures such as FaceNet and VGG Face utilize deep convolutional neural net
 
 **DeepFace** unlike modern end-to-end systems that rely entirely on the neural network to *learn pose invariance*, DeepFace relies heavily on an explicit, robust alignment stage.
 
-![DeepFace](image-121.png){height="50%"}
+![DeepFace](assets/14_Face_Recognition/image-121.png){height="50%"}
 
 * **Detection & Localization:** The system first detects the bounding box of the face and locates six specific fiducial points (facial landmarks).
 * **3D Alignment:** It employs an analytical 3D model of the face to apply a piecewise affine transformation. This *frontalization* process mathematically warps the face into a perfectly centered, forward-facing 152x152 RGB image, normalizing the input before it is fed into the network.

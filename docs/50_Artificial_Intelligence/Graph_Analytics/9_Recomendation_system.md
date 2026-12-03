@@ -41,7 +41,7 @@ Una volta predetti i punteggi di rilevanza per tutti gli item non ancora visti (
 Il **Content-Based Filtering** analizza le caratteristiche e gli attributi degli oggetti stessi, come le descrizioni di un prodotto, le parole chiave della trama di un film o il suo regista, e suggerisce articoli simili a quelli per cui l'utente ha già mostrato interesse. È molto efficace per i nuovi utenti poiché non necessita di uno storico comportamentale, ma il suo limite è la dipendenza dalla disponibilità e dalla qualità delle descrizioni degli articoli.
 Si basa anche sulla rappresentazione dei profili utente, che descrivono le preferenze e gli interessi di un individuo. Questi profili possono essere costruiti utilizzando dati espliciti (come valutazioni o preferenze dichiarate) o dati impliciti (come cronologia di navigazione o acquisti passati). Il sistema confronta quindi il profilo dell'utente con le caratteristiche degli articoli per generare raccomandazioni personalizzate.
 
-![Content-Based Recommender Systems](image-35.png){width="70%" height="70%"}
+![Content-Based Recommender Systems](assets/9_Recomendation_system/image-35.png){width="70%" height="70%"}
 
 Il processo di raccomandazione si articola in tre componenti principali:
 
@@ -57,7 +57,7 @@ Le **feature** sono le caratteristiche che descrivono un *item* e che possono es
 
 Dalle feature testuali è difficile estrarre informazioni utili, se non facendo affidamento sul techine di NLP. Un modo più semplice è quello di utlizzare le parole chiavi per descrivere un item. Quindi creeremo un grafo in cui i nodi rapprensentano l'item e che hanno come property le parole chiave che lo descrivono. 
 
-![Rappresentazione dei profili utente e degli item](image-45.png){width="70%" height="70%"}
+![Rappresentazione dei profili utente e degli item](assets/9_Recomendation_system/image-45.png){width="70%" height="70%"}
 
 Questa modellazione è semplice ma ha problemi di *data duplication*, perché se un item ha molte parole chiave, queste vengono duplicate per ogni item che le condivide; è difficile da estendere, perché se vogliamo aggiungere nuove parole chiave, dobbiamo modificare tutti i nodi item che le condividono; è difficile da mantenere, perché se una parola chiave cambia, dobbiamo modificare tutti i nodi item che la condividono.
 
@@ -66,7 +66,7 @@ Un vantaggio di questa rappresentazione è quella di usare **label multiple** pe
 
 !!!tip Per questa ragione, si preferisce l'istruzione MERGE rispetto a CREATE e si utilizza un'etichetta comune per tutti i soggetti. Il modello a grafi assegna un'etichetta specifica per ogni ruolo ricoperto dalla persona.
 
-![Rappresentazione dei profili utente e degli item](image-46.png){width="70%" height="70%"}
+![Rappresentazione dei profili utente e degli item](assets/9_Recomendation_system/image-46.png){width="70%" height="70%"}
 
 Il nuovo modello a grafi ottimizza la gestione dei dati attraverso quattro vantaggi chiave:
 
@@ -79,11 +79,11 @@ Modellati gli item bisogna modellare i profili utente in modo che vengono messe 
 
 Nel modo implicito, le preferenze vengono inferite dalle interazioni dell'utente con gli item, mentre, nel modo esplicito, l'utente fornisce direttamente le sue preferenze attraverso feedback o valutazioni. 
 
-![Rappresentazione dei profili utente e degli item](image-50.png){width="70%" height="70%"}
+![Rappresentazione dei profili utente e degli item](assets/9_Recomendation_system/image-50.png){width="70%" height="70%"}
 
 Da questi feedback espliciti è possibile fare inferenza sulle preferenze degli utenti e modellare poi nel grafo le relazioni di interesse, in modo chel'utente sia collegato direttamente alle feature che gli interessano,facilitando la generazione di raccomandazioni personalizzate.
 
-![Rappresentazione dei profili utente e degli item](image-49.png){width="70%" height="70%"}
+![Rappresentazione dei profili utente e degli item](assets/9_Recomendation_system/image-49.png){width="70%" height="70%"}
 
 ### Generazione di raccomandazioni
 
@@ -98,7 +98,7 @@ Il primo approccio nell'andare ad indicare  esplicitamente nel grafo gli interes
 - **Gli item sono rappresentati da un elenco di feature** correlate agli stessi, come tag, parole chiave, generi e attori.
 - **I profili utente sono rappresentati collegando gli utenti alle feature** di loro interesse. Queste connessioni sono descritte in forma binaria: *mi piace* (nel grafo, rappresentato da un **arco** tra l'utente e la feature) e *non mi piace/sconosciuto* (rappresentato dall'assenza di un arco). Quando non sono disponibili informazioni esplicite, gli interessi possono essere inferiti da altre fonti (esplicite o implicite), tramite una query sul grafo.
 
-![Primo approccio per fornire raccomandazioni: Feature Overlap](image-36.png){height="50%"}
+![Primo approccio per fornire raccomandazioni: Feature Overlap](assets/9_Recomendation_system/image-36.png){height="50%"}
 
 In questo caso, avendo il grafo, una semplice query è sufficiente per fornire le raccomandazioni. I dati contengono già informazioni sufficienti e la struttura del grafo aiuta a calcolare il punteggio e a restituire l'elenco ordinato all'utente senza la necessità di pre-costruire alcun modello; di fatto, **il modello di descrizione e quello di predizione si sovrappongono**.
 
@@ -117,7 +117,7 @@ Invece di limitarsi a contare le *feature* in comune, un metodo più efficace pe
 Una può essere la **similarità del coseno** (*cosine similarity*), che misura l'angolo tra due vettori in uno spazio multidimensionale. Il risultato è un valore compreso tra -1 e 1, dove 1 indica una perfetta similarità, 0 indica nessuna similarità e -1 indica una completa dissimilarità.
 $$\text{sim}(A, B) = \frac{A \cdot B}{\|A\| \|B\|}$$
 
-![Secondo approccio per fornire raccomandazioni: Feature Similarity](image-37.png){height="50%"}
+![Secondo approccio per fornire raccomandazioni: Feature Similarity](assets/9_Recomendation_system/image-37.png){height="50%"}
 
 Questa richiede che ogni *item* e ogni profilo utente siano proiettati in un **modello di spazio vettoriale** comune (**VSM**, *Vector Space Model*) ciò implica che ogni elemento debba essere rappresentato da un vettore a dimensione fissa.
 
@@ -201,7 +201,7 @@ Anche quando i metadati sono ampiamente disponibili, questo terzo approccio (not
 
 !!!warning La differenza rispetto al *collaborative filtering* è che qui le similarità tra gli item vengono calcolate utilizzando **esclusivamente** i dati relativi agli item stessi. Le interazioni utente-item entrano in gioco solamente nella fase finale di raccomandazione.
 
-![Terzo approccio per fornire raccomandazioni: Similarità tra item](image-43.png){height="50%"}
+![Terzo approccio per fornire raccomandazioni: Similarità tra item](assets/9_Recomendation_system/image-43.png){height="50%"}
 
 Le tre componenti fondamentali sono:
 
@@ -219,7 +219,7 @@ Una volta calcolate, le similarità possono essere re-iniettate e salvate dirett
 
 !!!note k-NN Graph
     Gli **k-nearest neighbor graph** (o network), modellano i $k$ vicini più rilevanti creando un arco orientato da $v_i$ a $v_j$ se $v_j$ rientra tra i $k$ elementi più simili a $v_i$, non è garantito che valga il viceversa (il nodo $v_j$ potrebbe avere un set di vicini completamente diverso e con score più alti). Una volta identificati i top-$k$ nodi, si collegano con una relazione che ha il valore di similarità memorizzato come proprietà dell'arco stesso. Questo grafo viene poi interrogato durante la fase di predizione.
-    ![Terzo approccio per fornire raccomandazioni: Similarità tra item](image-44.png){width="60%" height="60%"}
+    ![Terzo approccio per fornire raccomandazioni: Similarità tra item](assets/9_Recomendation_system/image-44.png){width="60%" height="60%"}
 
 !!!tip Il coefficiente di Dice è rapido, ma la qualità delle raccomandazioni è scarsa, usa pochissime informazioni. Un metodo migliore consiste nell'usare la **Cosine Similarity**. Gli item vengono vettorializzati esattamente come nel secondo approccio, ma la differenza sostanziale è che, anziché calcolare il coseno tra il profilo utente e l'item, lo si calcola per ogni singola coppia di item, salvando poi le top-$k$ corrispondenze nel grafo.
 
@@ -237,7 +237,7 @@ Questo può essere implementato in diversi modi:
 
 Un **approccio content-based** è attuabile solo se è possibile attingere a informazioni dettagliate sugli utenti (attributi del profilo, preferenze) e sugli item (proprietà intrinseche). Al contrario, se è disponibile solo il **feedback implicito**, è necessario ricorrere a un approccio di **collaborative filtering** che  analizza il comportamento passato degli utenti  per consigliare prodotti che sono stati apprezzati da altri individui con gusti simili. Il difetto principale di questo sistema è la difficoltà nell'effettuare raccomandazioni per i nuovi utenti (o item) che non hanno ancora uno storico (**cold-start**).
 
-![Collaborative Filtering](image-30.png){width="70%" height="70%"}
+![Collaborative Filtering](assets/9_Recomendation_system/image-30.png){width="70%" height="70%"}
 
 Gli svantaggi sono:
 
@@ -274,7 +274,7 @@ Per semplificare l'analisi e focalizzarsi sulle relazioni interne a una singola 
 - **Proiezione Utente (U-mode):** Collega due utenti se hanno interagito con almeno un item in comune. Utile per identificare segmenti di clientela simili.
 - **Proiezione Item (V-mode):** Collega due prodotti se sono stati scelti dallo stesso utente. 
 
-![Creazione del grafo bipartito e proiezione](IMG_20260419_111608.jpg){width="70%" height="70%"}
+![Creazione del grafo bipartito e proiezione](assets/9_Recomendation_system/IMG_20260419_111608.jpg){width="70%" height="70%"}
 
 Poiché la proiezione semplice perde informazioni (non dice *quanti* utenti hanno acquistato entrambi gli oggetti), si passa alla **proiezione ponderata**, trasformando la proiezione in una **rete di co-occorrenza**. Il peso dell'arco tra due item $v_1$ e $v_2$ rappresenta il numero di utenti comuni (co-occorrenze). Questo permette di mantenere la "potenza" informativa del grafo bipartito originale pur lavorando su una dimensione ridotta.
 
@@ -310,7 +310,7 @@ Il grafo offre la flessibilità di estrarre vettori per entrambi gli approcci tr
 
 Quindi posssiamo passare dalla rapresentazione della matrice Utente-Item a una rappresentazione vettoriale per ogni elemento (utente o prodotto) e calcolare la somiglianza tra di essi. Ad esempio, nel caso di un sistema basato su user, ogni user è rappresentato da un vettore che indica quali prodotti ha acquistato o valutato positivamente. La somiglianza tra due prodotti può essere calcolata utilizzando il coseno dell'angolo tra i loro vettori, che misura quanto sono simili in termini di utenti che li hanno scelti.
 
-![Costruzione della Nearest Neighbors Network](image-32.png){width="70%" height="70%"}
+![Costruzione della Nearest Neighbors Network](assets/9_Recomendation_system/image-32.png){width="70%" height="70%"}
 
 Stesso ragionamento vale per un sistema basato su item, dove ogni prodotto è rappresentato da un vettore che indica quali utenti lo hanno acquistato o valutato positivamente. La somiglianza tra due utenti può essere calcolata utilizzando il coseno dell'angolo tra i loro vettori, che misura quanto sono simili in termini di prodotti che hanno scelto.
 
@@ -318,7 +318,7 @@ Stesso ragionamento vale per un sistema basato su item, dove ogni prodotto è ra
 
 Per il calcolo della somiglianza, una rappresentazione ottimizzata prevede l'uso di un singolo array di `float` o `double` strutturato in modo compatto per ridurre l'occupazione di memoria nei nodi del grafo.
 
-![Costruzione della Nearest Neighbors Network](image-33.png){width="70%" height="70%"}
+![Costruzione della Nearest Neighbors Network](assets/9_Recomendation_system/image-33.png){width="70%" height="70%"}
 
 * **Elemento 0:** Contiene il numero $N$ di valori non nulli presenti nel vettore originale.
 * **Da 1 a $N$:** Contiene gli **indici** delle posizioni dei valori non nulli.
@@ -333,7 +333,7 @@ Una volta estratti i vettori (per utenti o articoli), il processo per costruire 
 3. **Filtraggio (Top-k):** Si mantengono solo i primi $k$ elementi più simili (dove $k$ è un parametro predefinito) oppure si applica una **soglia minima (threshold)** di somiglianza.
 4. **Persistenza nel Grafo:** I top $k$ elementi simili vengono memorizzati nel database come **nuove relazioni** tra i nodi.
 
-![Costruzione della Nearest Neighbors Network](image-34.png){width="70%" height="70%"}
+![Costruzione della Nearest Neighbors Network](assets/9_Recomendation_system/image-34.png){width="70%" height="70%"}
 
 Si possono identificare all'interno della stessa struttura tre **sottografi** altamente rilevanti, filtrando semplicemente nodi e archi:
 

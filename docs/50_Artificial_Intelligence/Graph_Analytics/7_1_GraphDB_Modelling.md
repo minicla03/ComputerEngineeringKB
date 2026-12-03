@@ -16,7 +16,7 @@ La prima fase consiste nella definizone e nella comprensione del dominio e del p
 
 Fatto questo, si apssa alla definizione dello schema concettuale, uno schema ad alto livello senza dettagli implementativi che rappresenta le entità, le relazioni e le proprietà chiave del dominio. In questa fase si definisce quali sono i nodi, gli archi e le proprietà che rappresentano le entità e le relazioni del dominio.
 
-![GraphDB Modelling](image-16.png){width=30% height=70%}
+![GraphDB Modelling](assets/7_1_GraphDB_Modelling/image-16.png){width=30% height=70%}
 
 Dal modello concettuale si deriva il modello logico, una rappresentazione più adatta alla base di dati che andremo ad utilizzare per operare sui dati.
 
@@ -42,7 +42,7 @@ La **definizione degli archi** richiede di:
 L'unicità definisce il numero consentito di archi con la stessa etichetta tra due vertici specifici. Può essere:
    - *singola*, zero o un arco
    - *multipla*, zero o più archi
-        ![GraphDB Modelling](image-17.png){width=50% height=70%}
+        ![GraphDB Modelling](assets/7_1_GraphDB_Modelling/image-17.png){width=50% height=70%}
 
     L'unicità non è la stessa cosa della cardinalità o la molteplicità.
    - cardinalità: il numero di elementi in un insieme
@@ -54,6 +54,6 @@ L'unicità definisce il numero consentito di archi con la stessa etichetta tra d
 Definiti nodi e relazioni, **individuiamo le loro proprietà**, coppie chiave-valore che forniscono ulteriori dettagli su un nodo o un arco. Le proprietà sono fondamentali per arricchire il modello a grafo con informazioni contestuali e supportare query più complesse. Gli archi devono sempre avere almeno una proprietà che rappresenti la data di creazione o l'ultima modifica, in modo da poter tracciare l'evoluzione del grafo nel tempo e supportare query temporali. I nodi, invece, devono sempre avere almeno una proprietà che rappresenti un identificatore univoco (ad esempio `person_id` per un nodo `Person`) per garantire l'unicità e facilitare le operazioni di ricerca e manipolazione dei dati.
 A differenza delle colonne di una tabella SQL, i database a grafo **non inseriscono valori di default né valori nulli** nelle proprietà. Se un attributo non esiste per uno specifico nodo, la proprietà semplicemente non viene allocata.
 
-![GraphDB Modelling](image-18.png)
+![GraphDB Modelling](assets/7_1_GraphDB_Modelling/image-18.png)
 
 La fase finale della modellazione è la **verifica dello schema** che si è creato. Si verifica che la navigazione del grafo consenta di risolvere i pattern di accesso stabiliti. 

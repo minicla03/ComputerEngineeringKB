@@ -192,7 +192,6 @@ logo = "assets/logo.svg"
 favicon = "assets/logo.svg"
 features = [
   "navigation.tabs",
-  "navigation.sections",
   "navigation.indexes",
   "navigation.instant",
   "navigation.instant.progress",
@@ -238,7 +237,7 @@ kb_wikilinks = {}  # [[Nota]] -> link (file kb_wikilinks.py nella root del repo)
 kb_pages = {}      # stato, tempo di lettura, data, backlink, home (kb_pages.py)
 
 [markdown_extensions.pymdownx]
-arithmatex = { generic = true }
+arithmatex = { generic = true, smart_dollar = false }  # accetta anche "$ x $" con spazi
 betterem = {}
 caret = {}
 details = {}

@@ -17,13 +17,13 @@ Where:
 
 <div align="center">
 
-![Camera model](image-52.png){width="60%" height="60%"}
+![Camera model](assets/9_1_Camera_model/image-52.png){width="60%" height="60%"}
 
 </div>
 
 The acquisition of image by camera is a physical process that start when a source of illumination emits light rays toward the object which will be reflected by the object. The reflection is formed by a **surface normal** that is the vector perpendicular to the surface at the point of reflection. The reflected rays then pass through the camera lens, along the **optical axis**, which focuses the light onto the image sensor. The lens can introduce distortions, such as radial and tangential distortion, which can affect the accuracy of the captured image. The camera sensor captures the intensity of the light at each pixel, creating a digital image. The quality of the captured image can be influenced by various factors, including the lighting conditions, the quality of the lens, and the sensor's resolution.
 
-![Camera model](image-53.png)
+![Camera model](assets/9_1_Camera_model/image-53.png)
 
 Every point of object emits light rays in all direction that will be captured by camera thanks to a **film plane**, the surface where the image is formed. Capturing all rays is problem because we have not a single corrispondence between pixel and rays emits by that point, so the image will be blurred.s
 
@@ -31,7 +31,7 @@ Every point of object emits light rays in all direction that will be captured by
 
 To solve this problem, we can use a **pinhole camera model**, which assumes that all rays pass through a single point called the **pinhole**. This model simplifies the projection process and allows us to establish a direct relationship between the 3D world and the 2D image plane.
 
-![Pinhole camera model](image-55.png){width="60%" height="60%"}
+![Pinhole camera model](assets/9_1_Camera_model/image-55.png){width="60%" height="60%"}
 
 Depending on the pinhole dimensions the image can be blurred or not, if the pinhole is too small, the image will be blurred due to diffraction, while if the pinhole is too large, the image will be blurred due to multiple rays passing through it. The optimal size of the pinhole depends on the wavelength of light and the distance between the pinhole and the image plane.
 
@@ -44,7 +44,7 @@ We can denote a 3D object point as $P_o = (X_o, Y_o, Z_o)$, where $Z_o$ is the d
 
 By analyzing the similar triangles formed by the light rays intersecting the image plane and the object, we derive the following relationship:
 
-![Pinhole camera model](image-57.png){height="50%"}
+![Pinhole camera model](assets/9_1_Camera_model/image-57.png){height="50%"}
 
 $$\frac{x_i}{f} = \frac{X_o}{Z_o} \quad \text{and} \quad \frac{y_i}{f} = \frac{Y_o}{Z_o}$$
 
@@ -82,7 +82,7 @@ y_i \approx \frac{f y_o}{z_0}$$
 
 To resolve the problem of inverted image, we can add a **lens** to the pinhole camera. 
 
-![Adding lens](image-58.png)
+![Adding lens](assets/9_1_Camera_model/image-58.png)
 
 Rays of light from the object pass through the lens in one single point, the *optical center* of the lens, at $f$ distance from pinhole, without deviate their direction and converging parallel rays that hit the lens to a single point on the image plane, creating an upright image.
 
@@ -109,10 +109,10 @@ Adding a lens to the camera model can introduce distortions, which are deviation
 - **Radial Distortion**: This type of distortion causes straight lines to appear curved in the image.
   - **Barrel Distortion**: A specific type of radial distortion where straight lines bulge outward from the center of the image, resembling the shape of a barrel.
   - **Pincushion Distortion**: Another type of radial distortion where straight lines pinch inward towards the center of the image, resembling the shape of a pincushion.
-    ![Distortion](image-60.png){width="60%" height="60%"}
+    ![Distortion](assets/9_1_Camera_model/image-60.png){width="60%" height="60%"}
 - **fisheye distortion**: A more extreme form of radial distortion that creates a wide-angle, hemispherical view, often resulting in a circular image with significant curvature.
 - **tangential distortion**: This type of distortion occurs when the lens and the image sensor are not perfectly parallel, causing the image to appear tilted or skewed.
-    ![Distortion](image-61.png){width="60%" height="60%"}
+    ![Distortion](assets/9_1_Camera_model/image-61.png){width="60%" height="60%"}
 
 ## Camera parameters
 
@@ -127,7 +127,7 @@ $$K = \begin{bmatrix} fx & s & x_0 \\ 0 & fy & y_0 \\ 0 & 0 & 1 \end{bmatrix}$$
 where:
 - $x_0$ and $y_0$ is the translation factor, that aling the optical axis with the center of the image, and is called the **principal point**. In an ideal camera, the principal point would be located at the center of the image sensor, but in practice, it can be slightly offset due to manufacturing imperfections or misalignment of the lens.
 - $f_x$ and $f_y$ are the focal lengths in the x and y directions that resolve the problem of non-square pixels, which can cause the image to be stretched or compressed in one direction. (**pixelization**)
-- and $s$, the **Skew coefficient**, (usually zero in modern sensors), which represents the angle between the x and y axes of the image sensor. ![Camera parameters](image-59.png) 
+- and $s$, the **Skew coefficient**, (usually zero in modern sensors), which represents the angle between the x and y axes of the image sensor. ![Camera parameters](assets/9_1_Camera_model/image-59.png) 
 
 The **Extrinsic Matrix** is a $3 \times 4$ matrix composed of a **Rotation matrix** ($R$) and a **Translation vector** ($\mathbf{t}$):
 
@@ -191,7 +191,7 @@ To calibrate a camera using only a single image ($N=1$), you would need a precis
 
 ### Single Image Calibration
 
-![Single Image Calibration](image-62.png){width="60%" height="60%"}
+![Single Image Calibration](assets/9_1_Camera_model/image-62.png){width="60%" height="60%"}
 
 By using a target with non-coplanar points (the two orthogonal planes in the photo), you provide the algorithm with the necessary depth ($Z$) variation.
 
@@ -202,7 +202,7 @@ The algorithm's try to find the values inside $M$ that perfectly map the known 3
 
 A $3 \times 4$ matrix has 12 elements. However, because we are operating in homogeneous coordinates, the equation $\mathbf{x} \sim M\mathbf{X}$ is true up to a scale factor. To lock the scale, we divide the entire matrix by its bottom-right element, forcing that specific position to be **$1$**. This leaves exactly **11 independent unknowns** ($m_{00}$ through $m_{22}$), as shown in the matrix expansion on the slide.
 
-![Single Image Calibration](image-63.png){height="60%"}
+![Single Image Calibration](assets/9_1_Camera_model/image-63.png){height="60%"}
 
 The process transforms the projection into a system of linear equations:
 

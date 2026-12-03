@@ -7,11 +7,11 @@ Generally this type of approach consist on learnng a **density function** that d
 - **Generative models**: learn a function that map input data to a *latent space*, a lower dimensionality space that capture the most important feature of the data, and then learn a function that map the latent space to the original data space. They learn the **joint probability** $P(x,y)$, where $x$ is the input data and $y$ is the label. If there is images that model have never seen before, the model can generate new images based on the features it has learned from the training data. But if we ask to generate an image wth things that model have never seen before, the model will generate an image that is similar to the training data but with some variations, because the model has learned the underlying structure of the data and can generate new data that is similar to the original data.
 - **Conditional generative models**: are better for the generation with same constraints (prompt). this kind of model map alway how to maps input to latent space, but this is constrained by a certain condition. So, thy learn the **conditional probability** $P(x|y)$, where $x$ is the input data and $y$ is the label.
 
-![Generative Models](image-90.png){height="50%"}
+![Generative Models](assets/12_Generative_Models/image-90.png){height="50%"}
 
 For the text-to-image generation, we have the same problem of the text generation: ambiguity. There are many possible outputs $x$ for an input $y$, we want to model $P(x|y)$. This is the case of text-to-image generation, where we have a text description (input) and we want to generate an image (output) that corresponds to that description. The model needs to learn the underlying structure of the data and be able to generate new data that is similar to the original data, but with some variations. This is why we need a conditional generative model, because we want to generate an image that is conditioned on a certain input (the text description).
 
-![Generative Models](image-91.png){height="50%"}
+![Generative Models](assets/12_Generative_Models/image-91.png){height="50%"}
 
 ## Autoregressive Models
 
@@ -40,7 +40,7 @@ A better model to use for image generation is the **Generative Adversarial Netwo
 - **Generator ($G$)**:  Takes a random noise vector $z$ sampled from a known prior distribution $p_z$ (typically a Gaussian or uniform distribution) and maps it to the data space, $G(z) \sim p_g$, attempting to replicate the true data distribution $p_{\text{data}}$
 - **Discriminator ($D$)**: Acts as a binary classifier. It receives an input $x$ (alternating between real training samples $x \sim p_{\text{data}}$ and synthetic samples $G(z) \sim p_g$) and outputs a scalar $D(x) \in [0, 1]$, representing the probability that $x$ came from the real dataset rather than the generator.
 
-![GANs](image-92.png){height="50%"}
+![GANs](assets/12_Generative_Models/image-92.png){height="50%"}
 
 The optimization of GANs is formulated as a **minimax game** with the value function $V(D, G)$ defined as:
 
@@ -63,7 +63,7 @@ While the optimal discriminator $D^*_G$ is a function of the generator $G$, we c
 
 Training Generative Adversarial Networks (GANs) is difficult because a bad configuration of the generator can lead to a discriminator that is too strong, which in turn provides no useful gradient signal for the generator to learn from. This is the problem of **vanishing gradients**, due to the fact that the generator minimizes $\mathbb{E}_{z}[\log(1 - D(G(z)))]$. Early in training, the generator $G$ is highly inaccurate, producing samples that look nothing like the real data. Consequently, the discriminator $D$ easily learns to distinguish them, meaning $D(G(z)) \to 0$. As $D(G(z)) \to 0$, the term $\log(1 - D(G(z)))$ saturates. The gradient magnitude becomes vanishingly small, preventing the generator from learning anything.
 
-![GANs](image-93.png)
+![GANs](assets/12_Generative_Models/image-93.png)
 
 To solve this problem, we can change the generator's objective to maximize $\mathbb{E}_{z}[\log D(G(z))]$ instead of minimizing $\mathbb{E}_{z}[\log(1 - D(G(z)))]$. This alternative formulation provides stronger gradients early in training, as it encourages the generator to produce samples that the discriminator classifies as real, rather than trying to minimize the probability of being classified as fake.
 
@@ -116,7 +116,7 @@ The training process of a diffusion model consists of two main phases:
 1. **The Forward Process** in which clean data are corrupted over a series of steps. Tiny increments of random noise are added to the data. This process is fixed and requires no machine learning.
 2. **The Reverse Process** or **Denoising Process** in which a neural network is trained to learn how to reverse the forward process. It learns to predict the noise added at each step, allowing it to iteratively remove noise and reconstruct the original data.
 
-![Diffusion Models](image-103.png){height="50%"}
+![Diffusion Models](assets/12_Generative_Models/image-103.png){height="50%"}
 
 The objective during training is to optimize a parameterized function $f_{\theta}(x_t, t)$ that predicts the noise injected into the data at a specific time step $t$. By subtracting this predicted noise, the model learns to approximate the reverse transition from step $t$ to step $t-1$.
 
@@ -138,7 +138,7 @@ At each time step $t \sim \text{Uniform}(0, T)$:
 2. sample $x \sim p_{data}$ (a data sample)
 3. set $x_t = (1-t)x + tz$ (a noisy version of the data sample)
 4. compute the derivative of $x_t$ with respect to $t$: $\frac{dx_t}{dt} = z - x$ (the velocity vector pointing from the data sample to the noise sample)
-![Rectified Flow](image-104.png){height="50%"}
+![Rectified Flow](assets/12_Generative_Models/image-104.png){height="50%"}
 5. train a model $f_{\theta}(x_t, t)$ to predict $v$ from $x_t$ and $t$ minimizing the MSE loss function:
    $$\mathcal{L}(\theta) = \| f_{\theta}(x_t, t) - v \|^2$$
 
@@ -151,13 +151,13 @@ In the sampling phase, we start with a noise sample and iteratively apply the le
     - update $x_{t-1} = x_t - \frac{v_t}{T}$
 3. return $x_0$
 
-![Rectified Flow](image-98.png){height="50%"}
+![Rectified Flow](assets/12_Generative_Models/image-98.png){height="50%"}
 
 The problem of this approache is the velocity of convergence. To clean a image from a noise require a large number of steps ($T=50$ usually). One solution can be the distillation.
 
 For generating images from a prompt, we can use a **conditional diffusion model** that is trained to predict the noise added to the data at each step, given both the noisy image and the conditioning information (the prompt). During training, the model learns to associate specific features in the noisy image with the corresponding conditioning information, allowing it to generate images that are not only clean but also semantically aligned with the provided prompt.
 
-![Rectified Flow](image-105.png){height="50%"}
+![Rectified Flow](assets/12_Generative_Models/image-105.png){height="50%"}
 
 This kind of models do not scale well for image generation because generate image pixel by pixel, and is computationally expensive. Another problem is that this approach is not parallelizable, because each step depends on the previous one, so we cannot generate multiple images at the same time.
 
@@ -165,7 +165,7 @@ This kind of models do not scale well for image generation because generate imag
 
 To solve this problem, we can use a **latent diffusion model**. 
 
-![Latent Diffusion Models](image-99.png){height="50%"}
+![Latent Diffusion Models](assets/12_Generative_Models/image-99.png){height="50%"}
 
 The main idea is to apply the diffusion process in the latent space where the dimensionality is lower and with a more compact and meaningful representation of the data. 
 
@@ -175,7 +175,7 @@ The autoencoder used is a *VAE* trained to maximize ELBO while minimizing the KL
 
 One example of this approach is the **Stable Diffusion model**.
 
-![Latent Diffusion Models](image-100.png){height="50%"}
+![Latent Diffusion Models](assets/12_Generative_Models/image-100.png){height="50%"}
 
 After the diffusion process, the latent vector $z_t$ is passed to the U-Net powered with a backbone with the cross attention mechanism. Latter net act as conditioning generating a vector $\tau_{\theta}(y)$ that is combined, in the U-Net encoder, with the attention mechanism, to guide the generation process based on the prompt $y$. The same for the decoder of U-Net.
 
@@ -187,7 +187,7 @@ $$L_{LDM} := \mathbb{E}_{\mathcal{E}(x), y, \epsilon \sim \mathcal{N}(0,\mathbf{
 
 ### Difffusion Transformer
 
-![Difffusion Transformer](image-101.png){height="50%"}
+![Difffusion Transformer](assets/12_Generative_Models/image-101.png){height="50%"}
 
 This kind of model instead of using U-Net, use a trasformer to predict the noise at each timestep.
 The challeng was how to inject the conditioning information int the trasformer blocks.

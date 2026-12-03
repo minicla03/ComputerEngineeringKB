@@ -137,7 +137,7 @@ Una **clique** è un insieme di $S \subset V$ di vertici in un grafo non oriente
     Una clique in un grafo indiretto $G = (V, E)$ è un sottoinsieme dell'insieme dei vertici $C ⊆ V$, tale che per ogni due vertici in $C$, esiste uno spigolo che li connette. Questo equivale a dire che il sottografo indotto da $C$ è completo.
 
 <div align="center">
-    <img src="image-20.png" alt="clique" width="50%" height="50%">
+    ![clique](assets/5_Graph_Connettivity/image-20.png){ width="50%" }
 </div>
 
 ### K-core decomposition
@@ -145,7 +145,7 @@ Una **clique** è un insieme di $S \subset V$ di vertici in un grafo non oriente
 Il **k-core** di un grafo è un sottografo massimale in cui ogni nodo ha almeno $k$ connessioni con altri nodi all'interno del sottografo, indipendentemente da quante connessioni abbia al di fuori del sottografo stesso.
 
 <div align="center">
-    <img src="image-4.png" alt="k-core decomposition" width="50%" height="50%">
+    ![k-core decomposition](assets/5_Graph_Connettivity/image-4.png){ width="50%" }
 </div>
 
 !!!note K-core decomposition steps

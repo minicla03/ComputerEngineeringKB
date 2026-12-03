@@ -87,7 +87,7 @@ In VS Code: `Ctrl+Shift+B`.
 * **Wiki-Links:** Collega le note con `[[Nome_Nota]]`, `[[Nome_Nota|testo]]` o `[[Nome_Nota#Sezione]]`. Funzionano sia in Foam sia sul sito.
 * **MOC (Map of Content):** Ogni modulo ha un file `*_MOC.md` che funge da indice; nel menu del sito appare per primo.
 * **Titoli:** Il menu usa `title:` del front matter, altrimenti il primo titolo `#` della nota.
-* **Immagini:** Incollale direttamente in VS Code: finiscono in `img/<nome-nota>/` accanto alla nota.
+* **Immagini:** Incollale direttamente in VS Code: finiscono in `assets/<nome-nota>/` nella cartella della nota.
 * **Admonition:** `!!! note "Titolo"` con il contenuto indentato di 4 spazi (snippet `!note`, `!tip`, `!warn` in VS Code).
 * **Nomi dei file:** Senza spazi (usa `_`), così gli URL del sito restano puliti.
 

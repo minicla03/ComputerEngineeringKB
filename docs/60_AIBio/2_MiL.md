@@ -12,7 +12,7 @@ Multiple Instance Learning is useful when labeling individual instances is diffi
 
 The fact of assigning one label for the instance in the same can lead to wrongly label some instance. Positive instances may be found in negative bags. This happen because the label descrive the main content of an image
 
-![Multi instance Learning](image-1.png){height=50% width=50%}
+![Multi instance Learning](assets/2_MiL/image-1.png){height=50% width=50%}
 
 The aim of MiL is to create an _embeddig space_ in which we can separete positive and negative instance even if the belong to the same bag
 
@@ -37,13 +37,13 @@ More sophisticated aggregation methods include attention-based aggregation.
 
 ## Histology
 
-![Histology](image-3.png){height=50% width=50%}
+![Histology](assets/2_MiL/image-3.png){height=50% width=50%}
 
 A better way is use **whole slide scanning** that divided the image in lot of patches from with are extracted the feature vectors. Because of WSIs have very high resolutions (e.g. 40,000 × 40,000.) and usually lack localized annotations the use of a classic CNN is not powerful enough to recognize disease.
 
 ### Dual-stream multiple instance learning: DSMIL
 
-![Dual-stream multiple instance learning: DSMIL](image-6.png){height=50% width=50%}
+![Dual-stream multiple instance learning: DSMIL](assets/2_MiL/image-6.png){height=50% width=50%}
 
 A solution to address this problem is treat that as a MIL problem.
 
@@ -55,7 +55,7 @@ Given a feature extractor $f$,
 each instance $_xi$ can be projected into an embedding
 $$h_i = f(x_i) ∈ R^{L\times1}$$DSMIL combines multiscale embeddings using a _pyramidal strategy_, and thus ensures the local constraints of the attentions for patches in a WSI.
 
-![Dual-stream multiple instance learning: DSMIL](image-5.png)
+![Dual-stream multiple instance learning: DSMIL](assets/2_MiL/image-5.png)
 
 The **max-pooling block** stream apply the standar _MaxPooling_ to extract the highest scored instance, referred to as **critical instance**. The first stream uses an instance classifier on each instance embedding, followed by max-pooling on the scores.
 
@@ -101,7 +101,7 @@ where $\mathbf{W}_0 \in \mathbb{R}^{1 \times D}$ and $\mathbf{W}_b \in \mathbb{R
 
 The WSI is tiled into $N$ individual patches. A deep learning backbone (such as a CNN or a Vision Transformer like DINO) processes each patch $x_i$ to extract a dense, low-dimensional feature embedding $h_i$.
 
-![AB-MIL](image-69.png){height=50%}
+![AB-MIL](assets/2_MiL/image-69.png){height=50%}
 
 ABMIL introduce a specialized neural network module, a two-layer Multi-Layer Perceptron, evaluates each embedding $h_i$ to determine its importance.
 
@@ -139,7 +139,7 @@ Generally, the positve instance represent a small percentage of dataset and this
 
 Working wit the attention mechanis can be problematic because is only the most critical instace to drive the attention of all the other.
 
-![BUFFERMIL](image-66.png){height=50%}
+![BUFFERMIL](assets/2_MiL/image-66.png){height=50%}
 
 To resolve the lass imbalance and covariate shift problem **Buffer-MIL** propose the use of a buffer to keep track of the most important instance seen during all the training process.
 
@@ -154,7 +154,8 @@ Then, thanks to the attention mechanism, model aggregate instance embeddings int
 
 The query relative to the most critical instance, $q_crit$, is obtained and
 compared to all other queries $q_i$ (including itself) using a distance measure $U$ defined as:
-$U(h_i, h_{\text{crit}}) = \frac{\exp(\langle q_i, q_{\text{crit}} \rangle)}{\sum_{k=0}^{N-1} \exp(\langle q_k, q_{\text{crit}} \rangle)}$$
+
+$$U(h_i, h_{\text{crit}}) = \frac{\exp(\langle q_i, q_{\text{crit}} \rangle)}{\sum_{k=0}^{N-1} \exp(\langle q_k, q_{\text{crit}} \rangle)}$$
 
 Finally, the bag score is given by:
 
@@ -199,7 +200,7 @@ NACT causes strong variable changes and heterogeneity in tumor morphology and co
 AB-MIL approaches do not exploit any spatial dependency between instances, which may be crucial in some application. A better solution is to use the Graph Attention Network (GAT) to model the spatial relationships between instances before MIL aggregation, introducing
 a local context into each instance.
 
-![GDSMIL](image-67.png){height=50% width=50%}
+![GDSMIL](assets/2_MiL/image-67.png){height=50% width=50%}
 
 Embeddings are obtain from a self-supervised extractor (like DINO). These contains important local information inside the patch and to capture also the micro and macro interaction between instances a GNN with GAT is used.
 
@@ -209,7 +210,7 @@ At the end a DS-MIL aggregator is used to have a PFI score.
 
 Pixel-level annotation of gigapixel WSIs is highly expensive and time-consuming in clinical practice. While Multi-Instance Learning (MIL) addresses this by treating the WSI as a "bag" of unannotated patches (instances), most current multi-scale MIL approaches simply flatten the representation by concatenating feature vectors. This naive flattening completely ignores the natural spatial and hierarchical structure of pyramidal WSIs.
 
-![DAS-MIL](image-68.png){height=50% width=50%}
+![DAS-MIL](assets/2_MiL/image-68.png){height=50% width=50%}
 
 To resolve this problem DAS-MIL propose after the extraction of feature with a self-supervised extractor (DINO, again :|), to create a more contextualized feature a **pyramidal Graph Neural Network** framework combined with (**self**) **Knowledge
 Distillation** is implemented.

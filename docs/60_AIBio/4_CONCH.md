@@ -20,7 +20,7 @@ There are two common paradigms for vision–language **pretraining/pretext task*
 
 !!!note Terminology
 
-    ![Visual-Language models](image-20.png)
+    ![Visual-Language models](assets/4_CONCH/image-20.png)
 
     WSI: very high resolution image
     tile: crop from WSI
@@ -31,13 +31,13 @@ There are two common paradigms for vision–language **pretraining/pretext task*
 
 This paradigm are built using an image encoder and text encoder that are trained jointly to project text-image pairs in a common latent space in a way to pull together the $N$ matching image–caption pairs and  push apart the $N^2 − N$ non-matching pairs.
 
-![Dual-Encoder/Constrastive Learning](image-23.png)
+![Dual-Encoder/Constrastive Learning](assets/4_CONCH/image-23.png)
 
 Generally the text encoder is a stack of casual or full self-attention, while image encoder is a stack of full self-attentim and both generate an embeddig per text/patch token. For the text this embedding is the [EOS] or [CLS] token, depending on the modality; while image embedding is the [CLS] embeddign that represent the image.
 
 This emebedding can have differnent dimensionality so a $L_2$ normalizzation layer is added to resixe the embedding and making it comparable for the comuting od similarity. From a geometrical point of view, after the $L_2$ normalizzation vector have same lenght, so also the angle between vector matters.
 
-![Dual-Encoder/Constrastive Learning](image-22.png)
+![Dual-Encoder/Constrastive Learning](assets/4_CONCH/image-22.png)
 
 Thank to the contrastive objective the embeddign space, during the training process, is reorganized to push together matching pairs and push apart non-matching pairs. After $L_2$ normalizzation, computing the cosine similarity ([-1;1]) correspond to dot product between vectors and this is why
 
@@ -100,7 +100,7 @@ Therefore, the visual representation only needs enough detail to discriminate th
 
 Also this kind of paradigm is based on a encoder-decoder nets with the objective learn the corresponding caption of image.
 
-![Encoder-Decoder Captioning](image-24.png)
+![Encoder-Decoder Captioning](assets/4_CONCH/image-24.png)
 
 The text decoder consists of casual self-attention and cross-attention layers which integrate textual and visual information. The encoder is autotegressive (e.g. BERT) so it produce one next work for previous input. New prediction is append to the input and use to predict next token.
 
@@ -159,9 +159,9 @@ The loss is backpropagated through the text decoder and, depending on the archit
 
 One advantage is that training process can be parallelizable posible because during training, the complete target sequence is already available.
 
-![Encoder-Decoder Captioning](image-29.png)
+![Encoder-Decoder Captioning](assets/4_CONCH/image-29.png)
 
-![Encoder-Decoder Captioning](image-30.png)
+![Encoder-Decoder Captioning](assets/4_CONCH/image-30.png)
 
 All sequence in inputted i the decoder, so it get a matrix. The decoder receives the sequence shifted by one position. Even though all tokens are provided to the decoder simultaneously, the causal self-attention mask prevents position $t$ from seeing future tokens.
 After softmax, each row (matrix dim: $T \times |V|$), represent a probabiliy distribution over the entire
@@ -181,7 +181,7 @@ The problem is contrastive branch needs a unimodal text encoder, while the capti
 
 **Solution**: slip text decoder in two parts
 
-![CoCa](image-31.png)
+![CoCa](assets/4_CONCH/image-31.png)
 
 - remove the cross-attention from the first half of the layers of the text decoder and add a learnable [CLS] token at the **end of the input sequence** due to casual masking → a _unimodal_ text representation for the contrastive loss.
 - The second half retains cross-attention → a _multimodal_ decoder that generates the caption, as required by the captioning branch. Therefore, these layers receive:
@@ -274,7 +274,7 @@ $$s_{n,c} = z_n \cdot t_c$$
 $$s_c = \frac{1}{K} \sum_{n \in \text{TopK}_c} s_{n,c} = \frac{1}{K} \sum_{n \in \text{TopK}_c} (z_n \cdot t_c)$$
 
 ---
-![Slide-level Zero-Shot Classification](image-32.png)
+![Slide-level Zero-Shot Classification](assets/4_CONCH/image-32.png)
 
 * **CONCH significantly outperforms medical vision-language baselines (PLIP, BiomedCLIP) in both ROI and slide-level zero-shot classification**.
 
@@ -308,7 +308,7 @@ Retrieval can be performed bidirectionally:
 
 ---
 
-![Zero-Shot WSI Segmentation](image-33.png)
+![Zero-Shot WSI Segmentation](assets/4_CONCH/image-33.png)
 
 * **CONCH demonstrates significantly superior performance in zero-shot cross-modal (text-to-image) retrieval**, achieving an average mean recall of 44.0% across three datasets and outperforming BiomedCLIP by 17.3 percentage points.
 

@@ -42,7 +42,7 @@ Questa rappresentazione vettoriale dei nodi viene impiegata per calcolare la sim
 
 Tramite l'analisi delle reti sociali si possono anche individuare le comunità di transazioni sospette, identificando gruppi di transazioni che condividono caratteristiche simili e che potrebbero essere collegate a un'attività fraudolenta, utilizzando algoritmi di clustering sui grafi, come la **community detection**, per raggruppare le chiamate fraudolente e impiegare tale modello per classificare le nuove chiamate, valutando la loro distanza dai gruppi creati dal modello di classificazione.
 
-![Modellazione del grafo](image-52.png){height="50%"}
+![Modellazione del grafo](assets/10_Fraud_Detection/image-52.png){height="50%"}
 
 ## Trovare il punto di compromissione
 
@@ -50,7 +50,7 @@ Un primo scenario di applicazione è quello in cui gli user che posseggono le ca
 
 L'obiettivo di questo scenario è identificare in una sequenza di transazioni da parte di più utenti il punto in cui i dettagli della carta di credito sono stati rubati. Se consideriamo la sequenza di transazioni da parte di molti utenti, possiamo identificare comunalità—negozi o siti di e-commerce—e  cosa che con un sola transazione sarebbe più difficile da capire. Questo approccio, noto come analisi del **Common Point of Purchase (CPP)**, si basa sul presupposto che entità apparentemente non correlate condividano una dipendenza latente nel passato.
 
-![Trovare il punto di compromissione](image-53.png){height="50%"}
+![Trovare il punto di compromissione](assets/10_Fraud_Detection/image-53.png){height="50%"}
 
 Un insieme di soggetti (nodi) interagisce con una risorsa comune (un merchant, un database o un punto fisico). All'istante $t_0$, questa interazione appare perfettamente legittima. È solo attraverso l'analisi retrospettiva di un grafo che questo nodo emerge come **hub di convergenza**: l'unico punto nello spazio delle relazioni in cui le traiettorie di n utenti, successivamente vittima di frode, si sono incrociate.
 
@@ -86,7 +86,7 @@ WITH txList[i] AS currentTx, txList[i+1] AS nextTx
 MERGE (currentTx)-[:HAS_NEXT]->(nextTx)
 ```
 
-![Trovare il punto di compromissione](image-54.png){height="50%"}
+![Trovare il punto di compromissione](assets/10_Fraud_Detection/image-54.png){height="50%"}
 
 In questo modo possiamo indentificare facilmente i pattern comuni tra le transazioni e inidividuare in queste chain di transazioni i negozi comuni, che potrebbero essere il punto di compromissione. Ma un'analisi superficiale di questi risultati potrebbe essere fuorviante perchè i negozi più comuni, come Amazon, appaiono costantemente nella lista, ma questo non significa necessariamente che siano coinvolti in attività fraudolente. Dobbiamo invece concentrarci sui negozi che sono **insolitamente comuni** all'interno del set di transazioni selezionate, poiché sono quelli con maggiori probabilità di essere collegati alla frode. Per identificare i negozi insolitamente comuni, consideriamo due distinti set di transazioni:
 
@@ -130,13 +130,13 @@ Possiamo rivelare questa struttura durante la sua costruzione, intervenendo prim
 
 Invece di modellare le informazioni degli utenti come properties del nodo, conviene che siano rappresententati come nodi, connessi tra loro da archi che rappresentano le relazioni tra di essi. Il motivo di questo è che ci serve identificare le informazioni che sono condivise tra gli utenti, come ad esempio l'indirizzo IP, il numero di telefono o l'indirizzo email e rappresentandole tramite nodi possiamo individuare questi pattern.
 
-![Fraud Ring](image-55.png){height="50%"}
+![Fraud Ring](assets/10_Fraud_Detection/image-55.png){height="50%"}
 
 Per farlo possiamo sfruttare le componenti connesse del grafo, che rappresentano gruppi di nodi che sono tutti connessi tra loro. Se troviamo una componente connessa che contiene un numero elevato di account che richiedono credito in un breve periodo di tempo, questo potrebbe essere un indicatore di un possibile fraud ring. Inoltre, possiamo analizzare i percorsi circolari tra i conti per identificare transazioni sospette che coinvolgono molti hop tra gli stessi conti.
 
 I truffatori più sofisticati evitano di condividere informazioni palesi come l'email o il telefono. Per catturare questi soggetti, l'approccio operativo prevede l'integrazione di dati provenienti da fonti eterogenee (es. log del web banking) per identificare pattern di comportamento sospetti. Anche se un utente non condivide dati anagrafici con il resto del ring, il fatto che si connetta dalla stessa posizione o dallo stesso dispositivo dei sospettati lo inserisce automaticamente nel cluster di indagine.
 
-![Fraud Ring](image-56.png){height="50%"}
+![Fraud Ring](assets/10_Fraud_Detection/image-56.png){height="50%"}
 
 L'approccio del ring-detection è agnostico rispetto al dominio ed è efficace ovunque esista un tentativo di manipolare un sistema tramite account multipli (sybil attacks).
 

@@ -19,7 +19,7 @@ Point in this space are represented using **homogeneous coordinates**.This trans
 - A 2D point $(x, y)$ is represented in the projective plane $P^2$ as a 3D vector $\tilde{x} = (\tilde{x}, \tilde{y}, \tilde{w})$.
 - A 3D point $(x, y, z)$ is represented in the projective space $P^3$ as a 4D vector $\tilde{x} = (\tilde{x}, \tilde{y}, \tilde{z}, \tilde{w})$
 
-![3D Geometry](image-44.png){width="70%" height="50%"}
+![3D Geometry](assets/9_3D_Geometry/image-44.png){width="70%" height="50%"}
 
 So, to move into projective space, we add a another dimension coordinate $w=1$, transforming the point into a (N+1)D vector:$$(x, y) \Rightarrow \begin{bmatrix} x \\ y \\ 1 \end{bmatrix}$$This specific form $[x, y, 1]^T$ is the **augmented vector**.
 
@@ -55,7 +55,7 @@ All this operation can be apply also for 3D space, but with a $4 \times 4$ matri
 
 By using homogeneous coordinates, complex geometric transformations (which are non-linear in Euclidean space) can be expressed as linear matrix-vector products: $p' = M \cdot p$.
 
-![Trasformations in Projective Space](image-45.png){width="70%" height="70%"}
+![Trasformations in Projective Space](assets/9_3D_Geometry/image-45.png){width="70%" height="70%"}
 
 ### Translation
 
@@ -101,7 +101,7 @@ In a **Projective** transformation, the bottom row $[h_{31}, h_{32}, h_{33}]$ is
 
 It represents the projection of one plane onto another from a specific point of view (perspective). Homografy, is a projective transformation that maps points from one plane to another. It is widely used in computer vision for tasks such as image stitching, perspective correction, and camera calibration.
 
-![Projective Transformation (Homography)](image-46.png){width="70%" height="50%"}
+![Projective Transformation (Homography)](assets/9_3D_Geometry/image-46.png){width="70%" height="50%"}
 
 * **Degrees of Freedom (8):** The matrix has 9 elements, but since it operates in projective space, it is defined up to a scale factor. Thus, we normalize it (usually $h_{33} = 1$), leaving 8 independent parameters.
 * **Matrix Representation:**
@@ -132,7 +132,7 @@ that in compact form can be written as $A \mathbf{h} = \mathbf{b}$, where $A$ is
 
 ##### Homography estimation with more than 4 points
 
-![Homography estimation with more than 4 points](image-47.png){height="70%"}
+![Homography estimation with more than 4 points](assets/9_3D_Geometry/image-47.png){height="70%"}
 
 ## 3D to 2D Transformations
 
@@ -143,7 +143,7 @@ Thsi process involves projecting 3D points onto a 2D image plane and can be done
 
 In **orthographic projection**, the projection rays are parallel to each other and perpendicular to the image plane. It "ignores" the distance from the camera. A 3D point $P = (X, Y, Z)$ is mapped to $p = (x, y)$ by discarding the $Z$ component.
 
-![3D to 2D Transformations](image-122.png){height="40%" width="40%"}
+![3D to 2D Transformations](assets/9_3D_Geometry/image-122.png){height="40%" width="40%"}
 
 $$\tilde{\mathbf{x}} = \begin{bmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \tilde{\mathbf{p}}, \\
 
@@ -160,7 +160,7 @@ While, in the **perspective projection** the projection rays converge at a singl
 
 Parallel lines that are not parallel to the image plane appear to converge at a single point.
 
-![3D to 2D Transformations](image-49.png){height="40%" width="40%"}
+![3D to 2D Transformations](assets/9_3D_Geometry/image-49.png){height="40%" width="40%"}
 
 $$
 \tilde{\mathbf{x}} = \begin{bmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \end{bmatrix} \tilde{\mathbf{p}}, \\

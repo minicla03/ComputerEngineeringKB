@@ -8,7 +8,7 @@ Un altro approccio è quello di modellare anche gli archi in modo univoco e usar
 
 Allora teniamo le relazioni duplicate, ma introduciamo negli archi un id per poter modellare la frase in cui le parole appaiono insieme.
 
-![NLP Graph](image-57.png){height="50%"}
+![NLP Graph](assets/12_NLP_Graph/image-57.png){height="50%"}
 
 Quando modelliamo il testo come un grafo dobbiamo tener conto che:
 
@@ -26,11 +26,11 @@ Un modo di rappresentare il testo come grafo è
 * **Nodi Occorrenza Tag (TagOccurrence nodes):** Questi nodi contengono dettagli su come il tag appare nel testo, quali la posizione iniziale e finale, il valore effettivo e il lemma (valore PoS - *Part of Speech*).
 * **Relazioni HAS_NEXT:** Esistono relazioni di tipo `HAS_NEXT` tra i nodi *TagOccurrence*, le quali presentano lo stesso ambito (*scope*) descritto nella sezione 11.1. In questo modo, il nuovo schema incorpora — ed estende notevolmente — lo schema prodotto in precedenza, consentendo di risolvere gli scenari antecedenti anche attraverso l'uso di questo nuovo modello.
 
-![NLP Graph](image-58.png){height="50%"}
+![NLP Graph](assets/12_NLP_Graph/image-58.png){height="50%"}
 
 Questo schema può essere migliorato aggiungendo **nodi Tag** per rappresentare le versioni lemmatizzate dei token. Questi nodi sono unici; vengono memorizzati una sola volta e tutte le frasi che contengono tali tag puntano ad essi attraverso un nodo TagOccurrence. I nodi Tag semplificano la navigazione all'interno del database a grafi quando si desidera accedervi utilizzando uno o più termini chiave come punto di ingresso.
 
-![NLP Graph](image-59.png){height="50%"}
+![NLP Graph](assets/12_NLP_Graph/image-59.png){height="50%"}
 
 ## RAG Graph
 
@@ -40,7 +40,7 @@ Non sono in grado di gestire *sensemaking queries*, cioè query che richiedono u
 
 I **GraphRAG** combianano gli LLM con i **Knowledge Graph** per catturare le relazioni strutturate e i concetti globali presenti nei dati. I GraphRAG si basano sugli stessi concetti dei RAG, quindi hanno una parte di ingestione dei dati, una parte di retrieval e una parte di generazione, ma invece di utilizzare un database vettoriale per il retrieval, utilizzano un grafo per rappresentare i dati e le relazioni tra di essi.
 
-![RAG Graph](image-60.png){height="50%"}
+![RAG Graph](assets/12_NLP_Graph/image-60.png){height="50%"}
 
 ### Fase di Ingestione
 
@@ -59,7 +59,7 @@ Durante la fase di quering, il GraphRAG opera su una distinzione basata sulla na
   1. **Selezione del Livello**: Il sistema seleziona un livello della gerarchia delle comunità (es. il Livello 1 per una panoramica generale, o livelli più bassi per maggiore dettaglio).
   2. **Fase di Map** (Parallelizzazione): I riassunti delle comunità vengono suddivisi in chunk di dimensione adeguata alla finestra di contesto. Molteplici chiamate all'LLM vengono eseguite in parallelo. Ogni istanza di LLM esamina un gruppo di riassunti e produce un output intermedio: una lista di punti chiave rilevanti per la query, associati a un punteggio di rilevanza (0-10).
   3. **Fase di Reduce** (Sintesi): I punti chiave intermedi vengono filtrati (scartando quelli con score insufficiente) e ordinati in ordine decrescente di rilevanza. Vengono quindi inseriti nel contesto di un LLM finale che redige la risposta strutturata per l'utente, garantendo una copertura globale del dataset.
-   ![Fase di Quering e Retrieval](image-61.png){height="50%"}
+   ![Fase di Quering e Retrieval](assets/12_NLP_Graph/image-61.png){height="50%"}
 - la **Local Search** progettata per domande specifiche su entità ben definite o contesti circoscritti. Sfrutta la topologia del grafo per estendere il contesto oltre la semplice similarità semantica.
     1. **Identificazione delle Entità:** La query viene vettorizzata per trovare i nodi (entità) e i chunk di testo più simili nello spazio semantico.
     2. **Estrazione del Sotto-grafo Locale:** Una volta identificate le entità chiave (es. il nodo *Farmaco Y* e il nodo *Effetto Collaterale X*), il sistema estrae il sotto-grafo locale. Questo include:
@@ -69,7 +69,7 @@ Durante la fase di quering, il GraphRAG opera su una distinzione basata sulla na
        * I riassunti delle comunità a cui appartengono questi nodi.
     3. **Prioritizzazione e Linearizzazione:** Le informazioni strutturate del sotto-grafo vengono convertite in testo (linearizzate). Se superano la context window, vengono ordinate inserendo prima gli elementi con centralità o grado di nodo (*degree*) maggiore (come descritto nella prioritizzazione delle comunità foglia).
     4. **Generazione:** L'LLM riceve un contesto che unisce i chunk di testo raw estratti via embedding e la struttura logica delle relazioni del grafo, producendo una risposta mirata e altamente accurata.
-    ![Fase di Quering e Retrieval](image-62.png){height="50%"}
+    ![Fase di Quering e Retrieval](assets/12_NLP_Graph/image-62.png){height="50%"}
 
 Quindi più ad alto livello, quello che succede durante la fase di quering è che il sistema segue un processo iterativo che coinvolge:
 

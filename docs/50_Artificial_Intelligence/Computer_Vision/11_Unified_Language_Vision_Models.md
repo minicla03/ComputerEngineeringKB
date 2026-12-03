@@ -48,7 +48,7 @@ def forward(image, text):
     return loss
 ```
 
-![CLIP (Contrastive Language-Image Pretraining)](image-84.png){height="50%"}
+![CLIP (Contrastive Language-Image Pretraining)](assets/11_Unified_Language_Vision_Models/image-84.png){height="50%"}
 
 Encoders are trained jointly with the aim of maximizing cosine similarity between $N$ real pairs of image-text, while minimizing cosine similarity of $N^2-N$ incorrect pairing. This is done computing cosine similarity between each pair of image-text vectors taht two encoder generate. So, a similarity matrix is build whch during train is force to have high value to similarity on the principal diagonal (correct pairs) and low value in the rest of matrix (incorrect pairs). To do this, softmax and CE are applied row-by-row and column-by-column to have probability.
 
@@ -73,7 +73,7 @@ To overcame these limitations one approach is to make CLIP autoregressive combin
 
 To do this, we take from penultime layers of CLIP visual features which have more spatial informatation instead of the ones of last layer that are a less fine-graine and have noise due to the losing of supervised caused by tge contrastive loss that optimave only the embeddings for the compare to the text. Taking the $L-1$ feature maps is the better choice because is also to easily mapped in the space of word embeddings. During CLIP's backpropagation, gradients flowing through the CLS token still pass through these intermediate feature maps, ensuring they align robustly with linguistic concepts.  
 
-![Image to text - LLaVA](image-85.png){height="50%"}
+![Image to text - LLaVA](assets/11_Unified_Language_Vision_Models/image-85.png){height="50%"}
 
 After the feature are generated this are projected in the same space of the text token thank to a *Linear Layer* that is trainable to make the projection more close with the text token. To achieve optimal alignment, LLaVA employs a two-stage training pipeline:
 
@@ -81,20 +81,20 @@ After the feature are generated this are projected in the same space of the text
 2. Visual Instruction Tuning (Fine-tuning): The LLM and the Linear Layer are unfrozen and trained together on rich, GPT-4 generated instruction-following data (conversations, detailed descriptions, complex reasoning steps) to unlock true multimodal chat capabilities.  
 
    
-![Image to text - LLaVA](image-86.png){height="50%"}
+![Image to text - LLaVA](assets/11_Unified_Language_Vision_Models/image-86.png){height="50%"}
 
 ### SAM (Segment Anything Model) 
 
 SAM is a model that is trained on a large dataset of images and their corresponding segmentation masks. It is able to segment any object in an image, regardless of its class or category.
 
-![SAM (Segment Anything Model)](image-87.png){height="50%"}
+![SAM (Segment Anything Model)](assets/11_Unified_Language_Vision_Models/image-87.png){height="50%"}
 
 Model consists of:
 
 - **Image encoder** (masked autoencoder) to extract the image embedding. It is run once and the image embedding is stored in a cache to be used for multiple prompts. The image encoder is a masked autoencoder that takes as input an image and outputs a feature map that is used as the image embedding. The image encoder is trained to reconstruct the input image from the feature map, which allows it to learn a rich representation of the image.
 - **Prompt encoder** that takes in different types of prompt (like points, boxes, text) and encode them in the same space of the image embedding. Can take as input also a mask that is used to focus the attention of the model on a specific region of the image.
 - **Mask decoder** that maps the image embedding and the prompt embedding to a segmentation mask. It is a transformer decoder that takes as input the image embedding and the prompt embedding and outputs a segmentation mask. Is inspired by the architecture of the transformer decoder used in the LLM, and use prompt self-attention and cross-attention in two directions (prompt-to-image embedding and vice-versa) to update all embeddings.
-![SAM (Segment Anything Model)](image-88.png)
+![SAM (Segment Anything Model)](assets/11_Unified_Language_Vision_Models/image-88.png)
 
 One problem of SAM is that the user prompt can be **ambiguous** wher it select a point or drawing a box that can be interpreted in different ways. The model does not know the level of granularity that user what to achive.
 This is resolved that to the Mask decoder. Instead of predicting one simgle mask, the model produce a set of valid masks. Thosse mask correspond to different levels of granularity (Whole, Part, e Sub-part).

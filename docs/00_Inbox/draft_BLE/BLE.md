@@ -14,7 +14,7 @@ E questi sono i due tipi di dispositivi che possono essere utilizzati con queste
 - Dispositivo monomodale (BLE, Bluetooth Smart): Un dispositivo che implementa BLE, in grado di comunicare con dispositivi monomodali e bimodali, ma non con dispositivi che supportano solo BR/EDR.
 - Dispositivo bimodale (BR/EDR/LE, Bluetooth Smart Ready): Un dispositivo che implementa sia BR/EDR che BLE, in grado di comunicare con qualsiasi dispositivo Bluetooth
 
-![BLE](Screenshot_20260215-092117.png)
+![BLE](assets/BLE/Screenshot_20260215-092117.png)
 
 i tre elementi costitutivi principali di ogni dispositivo Bluetooth:
 
@@ -30,7 +30,7 @@ Queste sono le tre configurazioni più comuni presenti nei prodotti attualmente 
 2. Doppio circuito integrato su HCI Un circuito integrato esegue l'applicazione e l'host e comunica tramite HCI con un secondo circuito integrato che gestisce il controller. Il vantaggio di questo approccio è che, poiché l'HCI è definito dalle specifiche Bluetooth, qualsiasi host può essere combinato con qualsiasi controller, indipendentemente dal produttore.
 3. Doppio circuito integrato con dispositivo di connettività Un circuito integrato esegue l'applicazione e comunica tramite un protocollo proprietario con un secondo circuito integrato che gestisce sia l'host che il controller. Poiché le specifiche non includono tale protocollo, l'applicazione deve essere adattata al protocollo specifico del fornitore scelto.
 
-![BLE](Screenshot_20260215-092422.png)
+![BLE](assets/BLE/Screenshot_20260215-092422.png)
 
 ## Limiti di BLE
 
@@ -48,7 +48,7 @@ Un dispositivo Bluetooth Low Energy può comunicare con il mondo esterno in due 
 
 Utilizzando il broadcasting senza connessione, è possibile inviare dati a qualsiasi dispositivo di scansione o ricevitore nel raggio di ascolto inviariando dati in un'unica direzione a chiunque o qualsiasi cosa sia in grado di captare i dati trasmessi.
 
-![Broadcasting e osservazione](Screenshot_20260215-093321.png)
+![Broadcasting e osservazione](assets/BLE/Screenshot_20260215-093321.png)
 
 Il broadcasting definisce due ruoli distinti:
 
@@ -83,7 +83,7 @@ I servizi possono contenere più caratteristiche, ciascuna con i propri diritti 
 Le connessioni consentono un modello di dati molto più ricco e stratificato. Hanno anche il potenziale di consumare molta meno energia rispetto alla modalità broadcast perché possono estendere ulteriormente il ritardo tra gli eventi di connessione o inviare grandi quantità di dati solo quando sono disponibili nuovi valori, anziché dover annunciare continuamente l'intero payload a una velocità specifica senza sapere chi sta ascoltando o con quale frequenza. Non solo, ma il fatto che entrambi i peer sappiano quando si verificheranno gli eventi di connessione in futuro consente di spegnere la radio più a lungo, risparmiando potenzialmente la batteria rispetto alla trasmissione.
 Infine, queste topologie possono essere combinate liberamente in una rete BLE più ampia. Un dispositivo compatibile con BR/EDR/LE può collegare connessioni BLE e BR/EDR, e il numero di combinazioni e partecipanti sulla rete è limitato solo dalle limitazioni delle radio e degli stack di protocollo di ciascun dispositivo che vi partecipa.
 
-![Connessioni](Screenshot_20260215-094041.png)
+![Connessioni](assets/BLE/Screenshot_20260215-094041.png)
 
 ### Protocolli e profili
 
@@ -95,7 +95,7 @@ funzionalità che coprono sia le modalità operative di base richieste da tutti 
 
 ## Protocollo Base
 
-![Protocollo Base](Screenshot_20260215-094605.png)
+![Protocollo Base](assets/BLE/Screenshot_20260215-094605.png)
 
 Single mode BLE: Controller, host e applicazione.
 
@@ -159,7 +159,7 @@ Più breve è l'intervallo, maggiore è la frequenza di trasmissione dei pacchet
 
 Poiché l'advertising utilizza un massimo di tre canali di frequenza e l'advertiser e lo scanner non sono sincronizzati in alcun modo, un pacchetto pubblicitario verrà ricevuto correttamente dallo scanner solo quando si sovrappongono casualmente.
 
-![Fase di Discovery](Screenshot_20260215-100029.png)
+![Fase di Discovery](assets/BLE/Screenshot_20260215-100029.png)
 
 I parametri intervallo di scansione e finestra di scansione definiscono la frequenza e la durata di ascolto di un dispositivo scanner per potenziali advertising pakage.
 
@@ -200,7 +200,7 @@ Per evitare interferenze con il Wi-Fi e altri dispositivi Bluetooth, usano una t
 
 Ora i dispositivi sono connessi a livello radio (Link Layer). Non tengono però la radio sempre accesa. Si danno semplicemente "appuntamento" ad ogni Connection Interval. Durante questo brevissimo istante (chiamato Connection Event), il Centrale invia un pacchetto, la Periferica risponde, ed entrambi spengono immediatamente le radio fino all'appuntamento successivo. Questo è il vero segreto del "Low Energy" del BLE.
 
-![Fase di connessione](Screenshot_20260215-101058.png)
+![Fase di connessione](assets/BLE/Screenshot_20260215-101058.png)
 
 Liste bianche
 Una funzionalità importante disponibile nei controller BLE, le liste bianche consentono agli host di filtrare i dispositivi durante l'annuncio, la scansione e la creazione di connessioni su entrambi i lati. Le liste bianche sono semplicemente array di indirizzi di dispositivi Bluetooth che vengono compilati dall'host e memorizzati e utilizzati nel controller.
@@ -306,7 +306,7 @@ Al termine di una procedura di collegamento, le chiavi potrebbero essere state m
 
 #### Le fasi del Pairing
 
-![Le fasi del Pairing](Screenshot_20260215-104052.png)
+![Le fasi del Pairing](assets/BLE/Screenshot_20260215-104052.png)
 
 Il processo di sicurezza in BLE si divide tipicamente in tre fasi sequenziali:
 
@@ -426,8 +426,8 @@ Il GATT organizza i dati come una matrioska, strutturandoli in tre livelli princ
    - Value (Valore): Il dato vero e proprio (es. il numero 60 che rappresenta i battiti al minuto, o una stringa di testo).
    - Descriptor (Descrittore - opzionale): Fornisce informazioni aggiuntive sulla caratteristica. Il più importante è il CCCD (Client Characteristic Configuration Descriptor), che agisce come un interruttore: il Client deve scriverci dentro un "1" per abilitare la ricezione delle Notifiche da parte del Server.
 
-![Generic Attribute Profile (GATT)](Screenshot_20260215-110519.png)
-![Generic Attribute Profile (GATT)](Screenshot_20260215-110721.png)
+![Generic Attribute Profile (GATT)](assets/BLE/Screenshot_20260215-110519.png)
+![Generic Attribute Profile (GATT)](assets/BLE/Screenshot_20260215-110721.png)
 
 Tramite l'architettura Client/Server, il GATT espone i metodi dell'ATT per interagire con le Caratteristiche. Le operazioni fondamentali che un programmatore utilizzerà sono:
 

@@ -10,7 +10,7 @@ In the pre-deep learning era feature for vdideo understanding were hand-crafted 
 
 To understand the variation of frame further that optical flow methods, another approch is the **trajectory stacking** that, instead of calculating motion vector for eache pixel in frames, followe a *particle* or feature across frames. If a point $p_1$ moves to $p_2$ in the next frame, and then to $p_3$, the system "tracks" it. We then stack the displacement vectors $d$ measured along that path: $d_\tau(p_1), d_{\tau+1}(p_2), d_{\tau+2}(p_3)$.
 
-![Video Understanding](image-75.png){height="50%"}
+![Video Understanding](assets/10_1_Video_Understanding/image-75.png){height="50%"}
 
 ## Deep Learning for Video Understanding
 
@@ -21,7 +21,7 @@ One first approach was to process video frame by frame feeding each of them to a
 So, to capture temporal relationships between frames, a proposed solution is to fuse information along the temporal doman.
 Karpathy, A., Toderici, G., Shetty, S., Leung, T., Sukthankar, R., & Fei-Fei, L. this bros propose various fusion strategies to combine information across frames. They took the **single frame* strategy as baseline to compare the performance fusion strategies. In this strategy, each frame is processed independently by a CNN and the final prediction is made by averaging the predictions across all frames. This approach does not capture any temporal information and serves as a baseline for evaluating the effectiveness of fusion strategies.
 
-![CNN based approaches](image-76.png){height="50%"}
+![CNN based approaches](assets/10_1_Video_Understanding/image-76.png){height="50%"}
 
 The **Early Fusion** approach collapses time into the very first layer extending the kernel filters to look across the entire temporal window at once. The network sees the pixel-level changes immediately. It can detect **precise local motion** (the direction and speed of a specific edge) because the very first neurons are looking across the whole temporal window at once.
 It forces the network to handle a huge amount of data in the first layer, which can be computationally "heavy" and harder to optimize.
@@ -37,7 +37,7 @@ Higher layers get access to progressively more global information. It builds a *
 
 The problem of using CNN is related to the fact they take a lot of time  to train. Bros propose to use a **multi-resolution architecture** that processes video at multiple temporal resolutions to speed up the train process.
 
-![CNN based approaches](image-77.png){height="50%"}
+![CNN based approaches](assets/10_1_Video_Understanding/image-77.png){height="50%"}
 
 The Context Stream This stream focuses on the **global layout** of the scene, capturing low-frequency information that provides context about the environment and overall scene structure (e.g., "we are in a stadium" or "this is a hospital room").
 
@@ -65,7 +65,7 @@ Videos can be treated as sequences of frames, so, we RNN can be used to capture 
 
 Combining CNN and RNN can be an effective way to capture both spatial and temporal information in videos. This type of architecture works well but the problem is that it can not parallelizable due to the sequential nature of RNN, and this can lead to long training times.
 
-![RNN-based approaches](image-78.png){height="50%"}
+![RNN-based approaches](assets/10_1_Video_Understanding/image-78.png){height="50%"}
 
 Alternative to RNN, we can also use LSTM (Long Short-Term Memory) or GRU (Gated Recurrent Unit) that are designed to capture long-term dependencies and mitigate the vanishing gradient problem. However, they still suffer from the same issues of RNN in terms of training time and parallelization.
 
@@ -79,7 +79,7 @@ So input is a 4D tensor of shape $(C, T, H, W)$ where $T$ is the number of frame
 The output dimension can be computed as the same of 2D convolution but with an additional temporal dimension:
 $$T_{out} = \left\lfloor \frac{T + 2P - D \times (K - 1) - 1}{S} \right\rfloor + 1$$
 
-![3D CNN-based approaches](image-79.png){height="50%"}
+![3D CNN-based approaches](assets/10_1_Video_Understanding/image-79.png){height="50%"}
 
 The same rule works for the 3D pooling operation, where the pooling kernel also has a temporal dimension.
 This type of net learn spatio-temporal features frm videos. This type of nets learn:
@@ -91,7 +91,7 @@ and use both of them to make a final prediction. However, 3D CNNs can be computa
 
 ### Two-Stream Networks
 
-![Two-Stream Networks](image-80.png){height="50%"}
+![Two-Stream Networks](assets/10_1_Video_Understanding/image-80.png){height="50%"}
 
 The core idea is inspired by the **biological hypothesis** of the human visual system, which suggests we have two separate pathways: the *ventral stream* (for object recognition) and the *dorsal stream* (for motion perception).
 
@@ -136,7 +136,7 @@ The architecture generally leverages three variations:
 - **P3D-B (Parallel)**: Both paths run in parallel, and their outputs are accumulated. This treats spatial layout and temporal dynamics as independent features influencing the final output.
 - **P3D-C (Self-Residual)**: The temporal loop acts as a residual connection directly to the spatial shortcut, balancing both sequential and parallel benefits.
 
-![Pseudo-3D CNNs](image-82.png){height="50%"}
+![Pseudo-3D CNNs](assets/10_1_Video_Understanding/image-82.png){height="50%"}
 
 In this way the number of parameters is reduced and the model can be trained more efficiently while still capturing both spatial and temporal features effectively.
 
@@ -159,7 +159,7 @@ Where:
 
 The block that authors introduce is a **non-local block** that can be inserted into existing CNN architectures. It computes the non-local operation and adds it as a residual connection to the original features. This allows the network to capture long-range dependencies and interactions between different parts of the video, which can be crucial for understanding complex actions and events.
 
-![Non-local Neural Networks](image-83.png){height="50%"}
+![Non-local Neural Networks](assets/10_1_Video_Understanding/image-83.png){height="50%"}
 
 Input: A feature map (from a CNN or another network layer)
 θ, ϕ, and g: The input is passed through three separate 1×1 convolutions (or linear layers), each producing:

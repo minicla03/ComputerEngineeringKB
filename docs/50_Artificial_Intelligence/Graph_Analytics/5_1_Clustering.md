@@ -9,7 +9,7 @@ Il **clustering** nei grafi si riferisce all'analisi della densità locale e all
 Il clustering permette di identificare le **comunità** che sono porzioni di grafo caratterizzataida un'elevata connettività interna.
 In generale, le comunità sono separate da un numero limitato di archi "ponte" che le collegano ad altri gruppi anche se alcuni nodi possono sovrapporsi in comunità diverse.
 
-![Community Detection](image-5.png){width=50% height=50% align="center"}
+![Community Detection](assets/5_1_Clustering/image-5.png){width=50% height=50% align="center"}
 
 La qualità del partizionamento viene definita tramite la misura di conduttanza.
 
@@ -33,7 +33,7 @@ L'algoritmo di Girvan-Newman è un metodo divisivo per l'individuazione di comun
 
 Il risultato finale è un **dendrogramma** generato dall'alto verso il basso (top-down). Ogni volta che la rimozione di un arco disconnette una componente, il dendrogramma si biforca, tracciando la divisione del grafo in sotto-comunità. Il processo continua fino al completo isolamento di ogni singolo nodo, fornendo una mappa gerarchica completa della rete.
 
-![Girvan-Newman Algorithm](image-6.png){width=50% height=50% align="center"}
+![Girvan-Newman Algorithm](assets/5_1_Clustering/image-6.png){width=50% height=50% align="center"}
 
 ---
 

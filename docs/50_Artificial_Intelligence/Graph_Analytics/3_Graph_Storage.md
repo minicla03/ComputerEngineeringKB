@@ -34,7 +34,7 @@ La densità del grafo è una misura importante per comprendere la struttura del 
 
 ## Rappresentazione dei grafi
 
-![Rappresentazione dei grafi](IMG_20260228_154123.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_154123.jpg)
 
 Abbiamo due requisiti fondamentali:
 
@@ -51,30 +51,30 @@ Viene usata principalmente per la rappresentazione di grafi non densi.
 
 Per aggiungere un arco che connette $v$ e $w$, aggiungiamo $w$ alla lista di adiacenza di $v$ e $v$ alla lista di adiacenza di $w$. Pertanto, ogni arco appare due volte nella struttura dati. Questa implementazione del grafo raggiunge le seguenti caratteristiche prestazionali:
 
-![Rappresentazione dei grafi](image-19.png){width=70% height=70%}
+![Rappresentazione dei grafi](assets/3_Graph_Storage/image-19.png){width=70% height=70%}
 
 Anche per i grafi diretti, si usa la rappresentazione delle liste di adiacenza, in cui un arco $v \rightarrow w$ è rappresentato come un nodo di lista contenente $w$ nell'elenco concatenato corrispondente a $v$. Questa rappresentazione è essenzialmente la stessa dei grafi non orientati, ma è ancora più semplice perché ogni arco si verifica solo una volta.
 
-![Rappresentazione dei grafi](IMG_20260228_154053.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_154053.jpg)
 
 Un'altra rappresentazione di un grafo può avvenire tramite la modellazione degli edge, invece dei vertici.
 
-![Rappresentazione dei grafi](IMG_20260228_155713.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155713.jpg)
 
 Quindi andiamo a modellare un grafo come una collezione di oggetti `Edge`, dove ogni Edge contiene informazioni sui vertici che collega e, eventualmente, altri attributi come il peso dell'arco. In questo modo, possiamo rappresentare anche grafi pesati.
 
 Potremmo anche con la rappresentazione a matrice di adiacenza, in cui, invece di usare valori booleani per gli edge, mettiamo il peso di quell'edge. Invece, nella rappresentazione a liste di adiacenza, possiamo definire un nodo che contiene sia un vertice che un peso da inserire nelle liste di adiacenza.
 
-![Rappresentazione dei grafi](IMG_20260228_155741.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155741.jpg)
 
-![Rappresentazione dei grafi](IMG_20260228_155821.jpg){width=60% height=60%}
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155821.jpg){width=60% height=60%}
 
 Lo stesso vale per i grafi diretti, dove ogni arco $v \rightarrow w$ è rappresentato come un nodo di lista contenente $w$ e il peso dell'arco nell'elenco concatenato corrispondente a $v$.
 
-![Rappresentazione dei grafi](IMG_20260228_155909.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155909.jpg)
 
-![Rappresentazione dei grafi](IMG_20260228_155930.jpg)
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155930.jpg)
 
-![Rappresentazione dei grafi](IMG_20260228_155955.jpg){width=60% height=60%}
+![Rappresentazione dei grafi](assets/3_Graph_Storage/IMG_20260228_155955.jpg){width=60% height=60%}
 
 Lo svantaggio di questa rappresentazione è che, se il grafo è molto denso, potremmo finire con molte voci nella lista di adiacenza, rendendo l'iterazione attraverso i vertici adiacenti più costosa. Tuttavia, per grafi più sparsi, questa rappresentazione è efficiente in termini di spazio e tempo.

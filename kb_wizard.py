@@ -51,7 +51,7 @@ def interactive_wizard():
     if choice in ['2', '3']:
         module_name = input("Nome del nuovo Modulo (es. Kubernetes): ").strip().replace(" ", "_")
         module_full_path = os.path.join(DOCS, parent_path, module_name)
-        # le immagini incollate in VS Code finiscono da sole in img/<nota>/
+        # le immagini incollate in VS Code finiscono da sole in assets/<nota>/
         os.makedirs(module_full_path, exist_ok=True)
         
         # --- CREAZIONE NOTE ---

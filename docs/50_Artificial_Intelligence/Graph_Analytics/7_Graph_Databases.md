@@ -25,7 +25,7 @@ I **property graph** sono un tipo di database a grafo che modella i nodi e le re
 
 <div align=center>
 
-![Property Graph Database](image-8.png){width="70%", height="70%"}
+![Property Graph Database](assets/7_Graph_Databases/image-8.png){width="70%", height="70%"}
 
 </div>
 
@@ -42,7 +42,7 @@ In RDF, ogni dato è espresso come una tripla, composta da tre componenti:
 - **Oggetto**: indica il valore o l'obiettivo della relazione.
 
 <div align=center>
-    <img src="image-9.png" alt="RDF Triple" width="70%" height="70%">
+    ![RDF Triple](assets/7_Graph_Databases/image-9.png){ width="70%" }
 </div>
 
 La struttura tripla è altamente flessibile, consentendo la rappresentazione di diversi tipi di relazioni e dati. Questa flessibilità si adatta a modelli di dati complessi, rendendo RDF adatto a descrivere e collegare vari tipi di informazioni.
@@ -57,7 +57,7 @@ Un **hypergraph database** è un grafo dove un arco può collegare un numero arb
 Permette di modellare relazioni "molti-a-molti" in modo atomico, senza dover creare nodi intermedi artificiali.
 
 <div align=center>
-    <img src="image-21.png" alt="Hypergraph" width="50%" height="50%">
+    ![Hypergraph](assets/7_Graph_Databases/image-21.png){ width="50%" }
 </div>
 
 Gli hypergraph database sono particolarmente utili in contesti come la bioinformatica, la modellazione di sistemi complessi e l'analisi di dati con relazioni complesse, dove le relazioni tra entità non possono essere facilmente rappresentate con archi binari tradizionali.
@@ -103,7 +103,7 @@ Ogni nodo fa riferimento direttamente ai nodi adiacenti (vicini), il che signifi
 
 <div align=center>
 
-![Index-free adjacency](image-12.png){width="70%", height="70%"}
+![Index-free adjacency](assets/7_Graph_Databases/image-12.png){width="70%", height="70%"}
 </div>
 
 Esistono file di archiviazione separati per nodi, relazioni, etichette e proprietà di nodi e relazioni. 
@@ -120,7 +120,7 @@ Le relazioni sono archiviate come una lista doppiamente concatenata che collega 
 - **Navigazione**: Ogni record contiene i puntatori alla relazione precedente e successiva per entrambi i nodi coinvolti.
 - **Tipizzazione**: Include l'ID del tipo di relazione (es. KNOWS o WORKS_FOR).
 
-![Index-free adjacency](image-13.png)
+![Index-free adjacency](assets/7_Graph_Databases/image-13.png)
 
 Questi sistemi si comportano come database a grafo dal punto di vista dell'utente (offrendo metodi CRUD su nodi e archi), ma la loro struttura interna è diversa.
 

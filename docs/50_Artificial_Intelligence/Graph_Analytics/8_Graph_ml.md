@@ -44,7 +44,7 @@ Tutto questo si traduce nella modellazione dei dati come **Knowledge Graph** che
 Il modello **CRISP-DM** (**CRoss Industry Standard Process for Data Mining**) descrive il ciclo di vita di un progetto di data mining attraverso sei fasi. Tuttavia, queste fasi non devono necessariamente essere seguite in modo rigido o lineare, poiché è possibile tornare ai passaggi precedenti per rivedere e migliorare le decisioni prese, qualora non si rivelassero efficaci.
 Si tratta di un processo iterativo e continuo: una volta completato un progetto, si avvia un nuovo ciclo di data mining con l'obiettivo di perfezionare i risultati ottenuti e migliorare le strategie adottate.
 
-![CRISP-DM](image-23.png){height="50%"}
+![CRISP-DM](assets/8_Graph_ml/image-23.png){height="50%"}
 
 1. **Business understanding** comprensione degli obiettivi e dei requisiti del progetto da una prospettiva aziendale, quindi sulla conversione di questa conoscenza in una definizione del problema di data mining e in un piano preliminare progettato per raggiungere gli obiettivi
 2. **Data Understanding** raccolta di dati e prosegue con attività volte a familiarizzare con i dati, identificare problemi di qualità dei dati, scoprire le prime intuizioni sui dati o rilevare sottoinsiemi interessanti per formulare ipotesi su informazioni nascoste. 
@@ -57,7 +57,7 @@ Si tratta di un processo iterativo e continuo: una volta completato un progetto,
 
 La **Piramide DIKW** (Data, Information, Knowledge, Wisdom) descrive il percorso di comprensione che trasforma elementi grezzi in decisioni strategiche.
 
-![Data Management](image-25.png){width="70%" height="50%"}
+![Data Management](assets/8_Graph_ml/image-25.png){width="70%" height="50%"}
 
 1. **Data** I dati rappresentano l'elemento grezzo che non hanno alcun significato intrinseco se non accompagante da altri dati di contesto. I dati da soli non forniscono alcuna informazione utile fino a quando non vengono organizzati e analizzati per estrarre significato.
 
@@ -86,7 +86,7 @@ Le componenti principali di questa architettura sono:
 - **Serving Layer**: indicizza e rende disponibili i dati elaborati dal batch layer per rispondere rapidamente alle query.
 - **Speed Layer**: elabora i dati in real-time per fornire risultati a bassa latenza compensando la latenza del batch layer.
 
-![BigData e GML](image-22.png){height="50%"}
+![BigData e GML](assets/8_Graph_ml/image-22.png){height="50%"}
 
 **Flusso dei dati**
 
@@ -116,7 +116,7 @@ Mentre l'MDM tradizionale si concentra sulla creazione di una "Golden Record" st
 Negli RDBMS, navigare gerarchie profonde o relazioni molti-a-molti richiede JOIN costose. I grafi utilizzano la *index-free adjacency*, rendendo l'attraversamento delle relazioni (traversals) estremamente veloce, indipendentemente dalla dimensione del dataset.
 Gli schemi MDM cambiano spesso. I grafi (Property Graphs o RDF) sono intrinsecamente *schema-less* o *schema-flexible*, permettendo di aggiungere nuovi tipi di entità o relazioni senza migrazioni dolorose della struttura dati.
 
-![Graph e Master Data Management (MDM)](image-24.png){width="70%" height="50%"}
+![Graph e Master Data Management (MDM)](assets/8_Graph_ml/image-24.png){width="70%" height="50%"}
 
 La modellazione tramite grafo permette di creare un'unica fonte di verità connessa fra tutte le fonti di dati, facilitando la pulizia, l'unificazione e l'arricchimento dei dati. Inoltre, facilita la gestione dei cambiamenti, monitorando l'evoluzione delle strutture organizzative, delle fusioni aziendali e delle regole di business nel tempo. Infine, permette di integrare rapidamente nuove sorgenti di dati o supplementare i dati esistenti con fonti esterne.
 

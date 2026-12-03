@@ -48,7 +48,7 @@ Egli trasformò la mappa in quello che oggi chiamiamo multigrafo:
 - le zone della città (divise dal fiume Pregel) divennero vertici (nodi).
 - I ponti divennero archi (collegamenti).
 
-![Eulerian paths and circuits](image-1.png)
+![Eulerian paths and circuits](assets/4_Graph_Traversal/image-1.png)
 
 Analizzando la configurazione della città, si ottiene la seguente distribuzione dei gradi (ricordando che il grado è il numero di archi incidenti):
 

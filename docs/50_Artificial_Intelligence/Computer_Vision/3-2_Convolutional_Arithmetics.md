@@ -73,7 +73,7 @@ In a standard convolution, a kernel slides over an input patch, performs element
 2. It multiplies that single scalar value by every weight within the entire kernel matrix and projects it to the resulting matrix directly onto the output feature map.
 3. The kernel step size across the output is determined by the **stride**. As the operation moves to the next input pixel and projects the next matrix, these projected regions often overlap in the output space. Wherever they overlap, the values are simply summed together.
 
-![{alt text}](image-22.png){width=70% height=50%}
+![{alt text}](assets/3-2_Convolutional_Arithmetics/image-22.png){width=70% height=50%}
 
 If the kernel size is not evenly divisible by the stride, the overlaps in the output feature map become asymmetric. This uneven summation produces a **checkerboard effect**, a grid of artificially high and low activation magnitudes. To bypass this issue in modern SOTA architectures, it is often best practice to use Bilinear Interpolation for the spatial resize, immediately followed by a standard $3 \times 3$ convolution to refine the features.
 

@@ -15,7 +15,7 @@
     
     This are different by **nucleoside** formed by sugar + bases
 
-![DNA](image-40.png){height=50% width=50%}
+![DNA](assets/5_Molecular_biology_and_biolinformatics/image-40.png){height=50% width=50%}
 
 The strands is made from alternating phosphate and sugar residues, in particular,
 sugar is **2-desossiribosio** which is a pentose(five-carbon) sugar.
@@ -27,7 +27,7 @@ sugar is **2-desossiribosio** which is a pentose(five-carbon) sugar.
 
     Ribosio DNA: C2′ → H => deoxy = lack of oxygen
 
-![DNA](image-38.png){height=50% width=50%}
+![DNA](assets/5_Molecular_biology_and_biolinformatics/image-38.png){height=50% width=50%}
 
 The sugars are joined together by phosphate groups that form **phosphodiester bonds** between the _third_ and _fifth_ carbon atoms of adjacent sugar rings.
 
@@ -65,7 +65,7 @@ Complementary bases are held together by **hydrogen bounds**
 - A-T create 2 hydrogen bounds
 - C-G create 3 hydrogen bounds -> bigger termical stability
 
-![DNA](image-39.png){height=50% width=50%}
+![DNA](assets/5_Molecular_biology_and_biolinformatics/image-39.png){height=50% width=50%}
 
 ## RNA
 
@@ -104,14 +104,14 @@ RNA is also synthesized in the direction 5′ → 3′
 | **tRNA** | **Transfer RNA** | Brings specific amino acids to the ribosome during translation. |
 | **rRNA** | **Ribosomal RNA** | Forms the structural and catalytic core of the ribosome, where proteins are synthesized. |
 
-![Types of RNA](image-46.png){height=50% width=50%}
+![Types of RNA](assets/5_Molecular_biology_and_biolinformatics/image-46.png){height=50% width=50%}
 
-![Types of RNA](image-47.png){height=50% width=50%}
+![Types of RNA](assets/5_Molecular_biology_and_biolinformatics/image-47.png){height=50% width=50%}
 
 !!!note Molecular Glossary
     The **ribosome** is the cellular structure that synthesis proteins. They are made up of proteins and rRNA. It takes the sequence present into mRNA and use it to understand which amino acides to use and in which order.
     
-    ![Types of RNA](image-44.png){height=50% width=50%}
+    ![Types of RNA](assets/5_Molecular_biology_and_biolinformatics/image-44.png){height=50% width=50%}
 
 ## Central dogma molecular biology principle
 
@@ -139,7 +139,7 @@ The replcation is the process of copy DNA with the aim to maintain and trasfer t
 
 This is possible thanks to the complementary bases. So DNA have the information and also the mechanism to repicate it.
 
-![Replication](image-41.png){height=50% width=50%}
+![Replication](assets/5_Molecular_biology_and_biolinformatics/image-41.png){height=50% width=50%}
 
 ### Trascription
 
@@ -153,9 +153,9 @@ It occurs in three main steps:
 2. Elongation
 3. Termination
 
-![Trascription](image-43.png){height=50% width=50%}
+![Trascription](assets/5_Molecular_biology_and_biolinformatics/image-43.png){height=50% width=50%}
 
-![Trascription](image-45.png){height=50% width=50%}
+![Trascription](assets/5_Molecular_biology_and_biolinformatics/image-45.png){height=50% width=50%}
 
 The process start (**initiation**) from **promoter**, a specific DNA sequence located near the beginning of the gene. Promoter recruite a  **RNA polymerase** (enzyme) that opens the DNA and read the DNA strands.
 
@@ -181,7 +181,7 @@ RNA polymerase continues moving along the DNA until it reaches a termination sig
 
 #### Eukaryotic Gene Structure
 
-![Eukaryotic Gene Structure](image-49.png){height=50% width=50%}
+![Eukaryotic Gene Structure](assets/5_Molecular_biology_and_biolinformatics/image-49.png){height=50% width=50%}
 
 The gene (region of DNA) is the **Eukaryotic Gene** that have diffente functionality.
 
@@ -234,7 +234,7 @@ Process by which the exons of the RNA produced by transcription of a gene are re
 It greatly increases the diversity of proteins that can be encoded by the genome; in humans, over 80% of genes are alternatively spliced.
 There are numerous modes of alternative splicing observed. The most common is **exon skipping**. In this mode, a particular exon may be included in mRNAs under some conditions or in particular tissues, and omitted from the mRNA in others
 
-![Splicing](image-50.png){height=50% width=50%}
+![Splicing](assets/5_Molecular_biology_and_biolinformatics/image-50.png){height=50% width=50%}
 
 1. **Normal cis-splicing** a single pre-mRNA molecule is processed.
 
@@ -271,7 +271,7 @@ Translation is the process with which the information contains into mRNA are use
 
 In DNA and RNA, we have a language based on _nucleotides_, while in proteins, we have a language based on _amino acids_. Translation represents a change in the language.
 
-![Translation](image-48.png){height=50% width=50%}
+![Translation](assets/5_Molecular_biology_and_biolinformatics/image-48.png){height=50% width=50%}
 
 Proteins are a sequence of amino acids. mRNA transport a sequence that is read,by rRNA, in groups of three nucleotides, called **codons**.
 
@@ -313,7 +313,7 @@ Main functions of proteins:
 
 **Amino acids** are the building blocks of proteins. Each codon corresponds to a specific amino acid or to a stop signal during the translation. Translation normally begins with the start codon AUG, which codes for the **amino acid methionine** (Met).
 
-![Proteins](image-51.png){height=50% width=50%}
+![Proteins](assets/5_Molecular_biology_and_biolinformatics/image-51.png){height=50% width=50%}
 
 ### Point mutation
 
@@ -324,7 +324,7 @@ A **point mutation** is a mutation involving a change in a single nucleotide of 
 - nonsense mutation
 - framshift or In frame mutation
 
-![Point mutation](image-52.png){height=50% width=50%}
+![Point mutation](assets/5_Molecular_biology_and_biolinformatics/image-52.png){height=50% width=50%}
 
 #### Silent mutation
 
@@ -382,7 +382,7 @@ The reading frame shifts, so every codon after the mutation can change. This can
 
 A protein is synthesized as a linear chain of amino acids, but to become functional it must fold into a specific three-dimensional shape. Protein structure is usually described at four level. A protein's shape determines its function. If a protein folds incorrectly, it may lose its function or even become harmful.
 
-![Protein folding](image-53.png){height=50% width=50%}
+![Protein folding](assets/5_Molecular_biology_and_biolinformatics/image-53.png){height=50% width=50%}
 
 The **primary structure** is simply the order of amino acids connected by **peptide bonds** creating the **polypeptide chain**. The sequence of amino acids determines the information needed for the protein to fold.
 
@@ -480,7 +480,7 @@ A gene fusion occurs when parts of two previously separate genes become joined, 
 
 A **breakpoint** is the exact position in the DNA where a chromosome breaks and is then joined to another DNA segment. The breakpoint tells us exactly which portions of the two genes are retained in the fusion. Breakpoint is different from **fusion junction** the resulting boundary in the fused DNA/RNA between the two contributing sequences.
 
-![Gene fusion mechanisms](image-54.png){height=50% width=50%}
+![Gene fusion mechanisms](assets/5_Molecular_biology_and_biolinformatics/image-54.png){height=50% width=50%}
 
 ## Computational Issues
 
