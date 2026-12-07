@@ -2,6 +2,7 @@ site_name = "Computer Engineering KB"
 site_url = "https://minicla03.github.io/ComputerEngineeringKB/"
 repo_url = "https://github.com/minicla03/ComputerEngineeringKB"
 repo_name = "minicla03/ComputerEngineeringKB"
+copyright = 'Contenuti con licenza <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a> · <a href="https://github.com/minicla03/ComputerEngineeringKB/blob/main/CONTRIBUTING.md">Contribuisci</a>'
 edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "site"
@@ -11,6 +12,7 @@ extra_javascript = [
   "javascripts/mathjax.js",
   "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js",
   "javascripts/kb.js",  # zoom immagini
+  "javascripts/graph.js",  # mappa delle note in home (si attiva solo lì)
 ]
 extra_css = ["stylesheets/extra.css"]
 
@@ -177,6 +179,7 @@ nav = [
   { "Project Journal" = [
     { "2026 Learning Log" = "98_Project_Journal/2026_Learning_Log.md" },
   ]},
+  { "Chi sono" = "about.md" },
 ]
 # --- nav:end ---
 

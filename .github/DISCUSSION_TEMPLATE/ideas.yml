@@ -1,0 +1,40 @@
+title: "[Idea] "
+labels: ["proposta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Proponi un argomento da aggiungere alla knowledge base. Prima di scrivere, cerca tra le idee già proposte: se c'è già, votala con 👍.
+  - type: input
+    id: argomento
+    attributes:
+      label: Argomento
+      placeholder: "Es. Diffusion models, Kubernetes, Rust ownership…"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Teoria
+        - Linguaggi
+        - Framework e Tool
+        - Software Engineering
+        - Intelligenza Artificiale
+        - AI for Biology
+        - Altro / non so
+    validations:
+      required: true
+  - type: textarea
+    id: perche
+    attributes:
+      label: Perché ti interessa
+      description: Cosa vorresti capire o trovare nella nota.
+    validations:
+      required: true
+  - type: textarea
+    id: fonti
+    attributes:
+      label: Fonti utili
+      description: Facoltativo. Paper, corsi, documentazione, libri.

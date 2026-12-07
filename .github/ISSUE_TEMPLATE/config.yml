@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 Proponi un argomento
+    url: https://github.com/minicla03/ComputerEngineeringKB/discussions/categories/ideas
+    about: Un tema che vorresti trovare nella knowledge base. Gli altri possono votarlo con 👍.
+  - name: 💬 Domande e discussioni
+    url: https://github.com/minicla03/ComputerEngineeringKB/discussions
+    about: Dubbi su una nota o approfondimenti.

@@ -118,3 +118,19 @@ In VS Code: `Ctrl+Shift+B`.
 | 98 Project Journal | 12 | 🟢 |
 | **TOTALE** | **110** | 🚀 |
 <!-- STATS:END -->
+
+---
+
+## 🤝 Contribuire
+
+* 💡 **Proponi un argomento** nelle [Discussions → Idee](https://github.com/minicla03/ComputerEngineeringKB/discussions/categories/ideas) e vota con 👍 quelli già proposti.
+* 🐞 **Segnala un errore** con una [issue](https://github.com/minicla03/ComputerEngineeringKB/issues/new?template=errore-nota.yml).
+* ✏️ **Correggi direttamente** con la matita in alto in ogni pagina del sito.
+
+Regole e dettagli in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📄 Licenza
+
+I contenuti sono pubblicati con licenza [CC BY 4.0](LICENSE): puoi riusarli e modificarli citando la fonte.
+
+Il codice (script `kb_*.py`, JavaScript e CSS del sito) è rilasciato con licenza [MIT](LICENSE-CODE).

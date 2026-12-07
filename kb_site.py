@@ -5,7 +5,8 @@ Uso:
     python kb_site.py check [file.md ...] controlla link, immagini, wikilink, admonition
     python kb_site.py images [file.png ...]  comprime le immagini PNG
     python kb_site.py alt [file.md ...]   sostituisce "alt text" con il titolo di sezione
-    python kb_site.py precommit           tutto quanto sopra sui file in stage (hook git)
+    python kb_site.py graph               genera docs/assets/graph.json per la mappa in home
+    python kb_site.py precommit          tutto quanto sopra sui file in stage (hook git)
     python kb_site.py prune               (solo CI) elimina le cartelle private da docs/
 
 Opzioni di `check`:  --github  annotazioni per GitHub Actions
@@ -354,6 +355,61 @@ def cmd_alt(args: list[str]) -> list[Path]:
     return changed
 
 
+# --------------------------------------------------------------------------- graph
+
+GRAPH_JSON = DOCS / "assets" / "graph.json"
+
+
+def _front(path: Path) -> str:
+    m = FRONT_RE.match(path.read_text(encoding="utf-8", errors="replace"))
+    return m.group(1) if m else ""
+
+
+def page_url(rel: str) -> str:
+    """URL della pagina (relativo alla radice del sito) per una nota in docs/."""
+    if rel in ("index.md", "README.md"):
+        return ""
+    for name in ("/index.md", "/README.md"):
+        if rel.endswith(name):
+            return rel[: -len(name)] + "/"
+    return re.sub(r"\.md$", "/", rel, flags=re.I)
+
+
+def cmd_graph() -> None:
+    """Scrive docs/assets/graph.json: note pubbliche (nodi) e link tra loro (archi)."""
+    import json
+
+    import kb_wikilinks
+
+    private = private_dirs()
+    index = kb_wikilinks._build_index(str(DOCS))
+    # pagine non-nota (es. "Chi sono") escluse con `graph: false` nel front matter
+    files = [p for p in md_files([], private) if not re.search(r"^graph:\s*false\s*$", _front(p), re.M)]
+    known = {rel_docs(p) for p in files}
+
+    nodes, links = [], set()
+    for path in files:
+        page = rel_docs(path)
+        top = page.split("/")[0] if "/" in page else ""
+        nodes.append({"id": page, "title": note_title(path), "area": pretty(top) if top else "Home", "url": page_url(page)})
+        for line in strip_code(path.read_text(encoding="utf-8", errors="replace").splitlines()):
+            targets = [kb_wikilinks.resolve(t.strip(), page, index) for t in WIKI_RE.findall(line) if t.strip()]
+            for t in LINK_RE.findall(line):
+                t = unquote(t.split("#")[0].split("?")[0])
+                if t.lower().endswith(".md") and not re.match(r"^[a-z][a-z0-9+.\-]*:|^/", t, re.I):
+                    dest = (path.parent / t).resolve()
+                    if dest.is_relative_to(DOCS.resolve()):
+                        targets.append(rel_docs(dest))
+            for dest in targets:
+                if dest in known and dest != page:
+                    links.add((page, dest))
+
+    GRAPH_JSON.parent.mkdir(parents=True, exist_ok=True)
+    data = {"nodes": nodes, "links": [{"source": s, "target": t} for s, t in sorted(links)]}
+    GRAPH_JSON.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"grafo: {len(nodes)} note, {len(links)} collegamenti -> {GRAPH_JSON.relative_to(ROOT).as_posix()}")
+
+
 # --------------------------------------------------------------------------- prune (CI)
 
 
@@ -409,6 +465,8 @@ def main(argv: list[str]) -> int:
         cmd_images(args)
     elif cmd == "alt":
         cmd_alt(args)
+    elif cmd == "graph":
+        cmd_graph()
     elif cmd == "prune":
         cmd_prune()
     elif cmd == "precommit":

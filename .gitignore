@@ -3,3 +3,5 @@
 __pycache__
 site/
 .pdf
+# Generato da `python kb_site.py graph` (in CI e con il task di anteprima)
+docs/assets/graph.json

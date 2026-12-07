@@ -48,6 +48,9 @@ jobs:
       - name: Generate navigation
         run: python kb_site.py nav
 
+      - name: Generate note graph
+        run: python kb_site.py graph # docs/assets/graph.json per la mappa delle note in home
+
       - name: Build Site
         run: python -m zensical build --clean # "python -m" rende importabile kb_wikilinks.py
 

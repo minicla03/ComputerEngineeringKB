@@ -1,0 +1,42 @@
+name: 🐞 Errore in una nota
+description: Un errore di contenuto, un refuso, un link o un'immagine rotti.
+title: "[Errore] "
+labels: ["errore"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione! Se la correzione è piccola puoi anche farla direttamente con la matita ✏️ in alto a destra nella pagina.
+        Per proporre un **argomento nuovo** usa invece le [Discussions → Idee](https://github.com/minicla03/ComputerEngineeringKB/discussions/categories/ideas).
+  - type: input
+    id: pagina
+    attributes:
+      label: Pagina
+      description: Il link alla nota sul sito.
+      placeholder: https://minicla03.github.io/ComputerEngineeringKB/...
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo di problema
+      options:
+        - Errore di contenuto (concetto o formula sbagliati)
+        - Refuso o errore di grammatica
+        - Link o immagine rotti
+        - Spiegazione poco chiara
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Cosa c'è che non va
+      description: Copia la frase o la formula interessata e spiega il problema.
+    validations:
+      required: true
+  - type: textarea
+    id: correzione
+    attributes:
+      label: Correzione proposta
+      description: Facoltativo. Meglio ancora se con una fonte (paper, documentazione, libro).
