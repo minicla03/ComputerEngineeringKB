@@ -1,0 +1,50 @@
+name: Check pull request
+# Su ogni pull request verso main controlla le note e prova la build del sito,
+# SENZA pubblicare niente: il deploy parte solo dopo il merge (deploy.yml).
+on:
+  pull_request:
+    branches:
+      - main
+
+# Sola lettura: il codice di una pull request esterna non può scrivere sul repo
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # storia completa: serve per le date "Aggiornata il" delle note
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check notes
+        # Errori (immagini/link rotti) fanno fallire il controllo; gli avvisi
+        # compaiono come annotazioni sulle righe modificate della pull request.
+        run: python kb_site.py check --github
+
+      - name: Exclude private folders
+        run: python kb_site.py prune
+
+      - name: Generate navigation and note graph
+        run: |
+          python kb_site.py nav
+          python kb_site.py graph
+
+      - name: Build site (test, non pubblicato)
+        run: python -m zensical build --clean
