@@ -8,6 +8,9 @@ In ogni nota (tranne la home):
 Nella home (o in qualsiasi pagina) sostituisce i segnaposto:
   <!-- kb:stats -->    numero di note, aree e collegamenti
   <!-- kb:recent -->   elenco delle note modificate di recente
+  <!-- kb:areas -->    un box per ogni sotto-area della cartella della pagina (MOC)
+                       con le prime note; `description:` nel front matter del
+                       MOC della sotto-area diventa la descrizione del box
 
 Lo stato si legge da `status:` nel front matter oppure da una riga "> Stato: #seed".
 """
@@ -294,6 +297,9 @@ class PlaceholderPreprocessor(Preprocessor):
                     f'<span>📝 {len(notes)} note</span><span>🗂️ {len(areas)} aree</span>'
                     f'<span>🔗 {state["n_links"]} collegamenti</span>',
                 )
+            if "<!-- kb:areas -->" in line:
+                out += _area_cards(state, page)
+                continue
             if "<!-- kb:recent -->" in line:
                 recent = sorted(
                     (r for r in state["notes"] if not _is_moc(r) and "/" in r),
@@ -310,6 +316,103 @@ class PlaceholderPreprocessor(Preprocessor):
                 continue
             out.append(line)
         return out
+
+
+AREA_NOTES = 4  # note elencate in ogni box
+EMOJI_RE = re.compile(r"^([^\w\s\[\(]+)\s*")
+GENERIC_ICONS = {"🗺️", "🗺"}  # l'icona "mappa" dei MOC: uguale per tutti, non distingue
+# Icona del box per sotto-area (nome cartella senza prefisso, minuscolo).
+# Si può sovrascrivere con `icon:` nel front matter del MOC della sotto-area.
+AREA_ICONS = {
+    "algorithms": "🧮", "data_structures": "🌳", "reti": "🌐", "sicurezza": "🔒",
+    "java": "☕", "python": "🐍",
+    "android": "📱", "building_tools": "🔨", "spring": "🍃",
+    "devops": "♾️", "mlops": "⚙️", "software_design": "📐", "versioning": "🔀",
+    "agentic_ai": "🤖", "computer_vision": "👁️", "deep_learning": "🧠",
+    "graph_analytics": "🕸️", "machine_learning": "📊",
+}
+
+
+def _natural(name: str) -> tuple:
+    m = re.match(r"^(\d+(?:[._\-]\d+)*)[._\-\s]+", name)
+    nums = tuple(int(n) for n in re.split(r"[._\-]", m.group(1))) if m else (float("inf"),)
+    return (nums, name.lower())
+
+
+def _front_field(path: str, field: str) -> str:
+    fm = FRONT_RE.match(_read(path))
+    m = re.search(rf"^{field}:\s*['\"]?(.+?)['\"]?\s*$", fm.group(1), re.M) if fm else None
+    return m.group(1) if m else ""
+
+
+def _area_cards(state: dict, page: str) -> list[str]:
+    """Box `grid cards` per le sotto-cartelle (e le note sciolte) della cartella di `page`."""
+    folder = posixpath.dirname(page)
+    prefix = folder + "/" if folder else ""
+    here = posixpath.dirname(page) or "."
+
+    def href(rel: str) -> str:
+        return "<" + posixpath.relpath(rel, here) + ">"
+
+    groups: dict[str, list[str]] = {}
+    loose: list[str] = []
+    for rel in state["notes"]:
+        if not rel.startswith(prefix) or rel == page:
+            continue
+        rest = rel[len(prefix):]
+        if "/" in rest:
+            groups.setdefault(rest.split("/")[0], []).append(rel)
+        elif not _is_moc(rel):
+            loose.append(rel)
+
+    def by_path(rel: str) -> tuple:
+        return tuple(_natural(p) for p in rel.split("/"))
+
+    cards = []
+    for sub in sorted(groups, key=_natural):
+        rels = sorted(groups[sub], key=by_path)
+        mocs = [r for r in rels if _is_moc(r) and posixpath.dirname(r) == prefix + sub]
+        notes = [r for r in rels if not _is_moc(r)]
+        moc = mocs[0] if mocs else None
+        title = _note_title(state, moc) if moc else re.sub(r"^\d+[._\-]", "", sub).replace("_", " ")
+        title = re.sub(r"\s*\(?\bMOC\b\)?\s*$", "", title).strip() or sub
+        m = EMOJI_RE.match(title)
+        title_icon, title = (m.group(1).strip(), title[m.end():]) if m else ("", title)
+        icon = (
+            (_front_field(state["notes"][moc], "icon") if moc else "")
+            or AREA_ICONS.get(re.sub(r"^\d+[._\-]", "", sub).lower())
+            or (title_icon if title_icon not in GENERIC_ICONS else "")
+            or "📂"
+        )
+        card = [f"-   ### {icon} {title}", "", "    ---", ""]
+        desc = _front_field(state["notes"][moc], "description") if moc else ""
+        if desc:
+            card += [f"    {desc}", ""]
+        for r in notes[:AREA_NOTES]:
+            card.append(f"    - [{_note_title(state, r)}]({href(r)})")
+        if notes:
+            card.append("")
+        n = len(notes)
+        if moc and not n:
+            card.append(f"    *Note in arrivo* · [Apri l'area →]({href(moc)})")
+        elif moc:
+            card.append(f"    [Apri l'area · {n} {'nota' if n == 1 else 'note'} →]({href(moc)})")
+        elif n > AREA_NOTES:
+            card.append(f"    *…e altre {n - AREA_NOTES} note*")
+        cards.append(card)
+
+    if loose:
+        loose.sort(key=by_path)
+        card = ["-   ### 📝 Note", "", "    ---", ""]
+        card += [f"    - [{_note_title(state, r)}]({href(r)})" for r in loose]
+        cards.append(card)
+
+    if not cards:
+        return ["*Ancora nessuna nota in quest'area.*"]
+    out = ['<div class="grid cards" markdown>', ""]
+    for card in cards:
+        out += card + [""]
+    return out + ["</div>", ""]
 
 
 # --------------------------------------------------------------------------- meta + backlink

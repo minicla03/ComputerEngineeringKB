@@ -23,7 +23,7 @@ extra_css = ["stylesheets/extra.css"]
 nav = [
   { "Home" = "index.md" },
   { "Theory" = [
-    { "Theory MOC" = "10_Theory/Theory_MOC.md" },
+    { "Teoria" = "10_Theory/Theory_MOC.md" },
     { "Algorithms" = [
       { "Complexity Basics" = "10_Theory/Algorithms/Complexity_Basics.md" },
     ]},
@@ -38,7 +38,7 @@ nav = [
     ]},
   ]},
   { "Languages" = [
-    { "Languages MOC" = "20_Languages/Languages_MOC.md" },
+    { "Linguaggi" = "20_Languages/Languages_MOC.md" },
     { "Java" = [
       { "🗺️ Java (MOC)" = "20_Languages/Java/Java_MOC.md" },
     ]},
@@ -47,7 +47,7 @@ nav = [
     ]},
   ]},
   { "Frameworks Tools" = [
-    { "Frameworks Tools MOC" = "30_Frameworks_Tools/Frameworks_Tools_MOC.md" },
+    { "Framework e Tool" = "30_Frameworks_Tools/Frameworks_Tools_MOC.md" },
     { "Android" = [
       { "Android MOC" = "30_Frameworks_Tools/Android/0_Android_MOC.md" },
       { "Android" = "30_Frameworks_Tools/Android/1_Android_OS.md" },
@@ -76,7 +76,7 @@ nav = [
     ]},
   ]},
   { "Software Engineering" = [
-    { "Software Engineering MOC" = "40_Software_Engineering/Software_Engineering_MOC.md" },
+    { "Software Engineering" = "40_Software_Engineering/Software_Engineering_MOC.md" },
     { "DevOps" = [
       { "🗺️ DevOps (MOC)" = "40_Software_Engineering/DevOps/DevOps_MOC.md" },
     ]},
@@ -94,7 +94,7 @@ nav = [
     ]},
   ]},
   { "Artificial Intelligence" = [
-    { "Artificial Intelligence MOC" = "50_Artificial_Intelligence/Artificial_Intelligence_MOC.md" },
+    { "Intelligenza Artificiale" = "50_Artificial_Intelligence/Artificial_Intelligence_MOC.md" },
     { "Agentic AI" = [
       { "🤖 AI Agents & Agentic Workflows (MOC)" = "50_Artificial_Intelligence/Agentic_AI/0_Agentic_AI_MOC.md" },
       { "Agente" = "50_Artificial_Intelligence/Agentic_AI/1_Agente.md" },
@@ -255,3 +255,9 @@ superfences = { custom_fences = [{ name = "mermaid", class = "mermaid" }] }
 tabbed = { alternate_style = true, combine_header_slug = true }
 tasklist = { custom_checkbox = true }
 tilde = {}
+
+# Icone social nel footer
+[[extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/minicla03"
+name = "GitHub"

@@ -802,3 +802,144 @@
 .md-nav--secondary .md-ellipsis {
   white-space: normal;
 }
+
+/* --------------------------------------------------------------------------
+   Footer: schede Precedente/Successivo come le card, meta trasparente
+   -------------------------------------------------------------------------- */
+
+.md-footer {
+  position: relative;
+  margin-top: 2rem;
+  color: var(--md-default-fg-color);
+  background: transparent;
+}
+
+/* linea sottile con il gradiente del tema */
+.md-footer::before {
+  content: "";
+  display: block;
+  height: 1px;
+  background: var(--kb-gradient);
+  opacity: 0.5;
+}
+
+.md-footer__inner {
+  display: flex;
+  gap: 1rem;
+  padding: 1.2rem 0.8rem;
+}
+
+.md-footer__link {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: var(--kb-radius);
+  background: color-mix(in srgb, var(--md-default-fg-color) 2%, transparent);
+  opacity: 1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.md-footer__link--next {
+  margin-left: auto;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.md-footer__link:hover,
+.md-footer__link:focus-visible {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--kb-violet) 55%, transparent);
+  box-shadow: var(--kb-shadow);
+  opacity: 1;
+}
+
+.md-footer__button {
+  margin: 0;
+  padding: 0.2rem;
+  color: var(--md-typeset-a-color);
+}
+
+.md-footer__title {
+  flex-grow: 0;
+  max-width: calc(100% - 2.4rem);
+  padding: 0 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.md-footer__direction {
+  position: static;
+  display: block;
+  margin-bottom: 0.1rem;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--md-default-fg-color--light);
+  opacity: 1;
+}
+
+.md-footer-meta {
+  background: transparent;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-footer-meta__inner {
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.8rem 0 1.2rem;
+}
+
+.md-footer-meta .md-copyright {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--lighter);
+}
+
+.md-footer-meta .md-copyright__highlight {
+  color: var(--md-default-fg-color--light);
+}
+
+html .md-footer-meta.md-typeset a {
+  color: var(--md-default-fg-color--light);
+  text-decoration: underline;
+  text-decoration-color: var(--md-default-fg-color--lightest);
+  text-underline-offset: 2px;
+}
+
+html .md-footer-meta.md-typeset a:hover,
+html .md-footer-meta.md-typeset a:focus-visible {
+  color: var(--md-typeset-a-color);
+  text-decoration-color: currentColor;
+}
+
+.md-footer-meta .md-social {
+  order: -1;
+  padding: 0.3rem 0;
+}
+
+.md-footer-meta .md-social__link {
+  color: var(--md-default-fg-color--light);
+  text-decoration: none !important;
+}
+
+/* su mobile le due schede vanno una sotto l'altra */
+@media screen and (max-width: 44.9375em) {
+  .md-footer__inner {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .md-footer__link--prev .md-footer__title {
+    display: block;
+  }
+}
