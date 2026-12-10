@@ -164,6 +164,10 @@ nav = [
     { "Machine Learning" = [
       { "🗺️ Machine Learning (MOC)" = "50_Artificial_Intelligence/Machine_Learning/Machine_Learning_MOC.md" },
     ]},
+    { "Natural language processing" = [
+      { "NLP (MOC)" = "50_Artificial_Intelligence/Natural_language_processing/NLP_MOC.md" },
+      { "BERT" = "50_Artificial_Intelligence/Natural_language_processing/BERT.md" },
+    ]},
   ]},
   { "AIBio" = [
     { "Self Supervised Learning" = "60_AIBio/1_Self_supervised_learning.md" },
@@ -175,6 +179,9 @@ nav = [
     { "Graph Neural Networks" = "60_AIBio/6_GNN.md" },
     { "Slide-level Foundation Model" = "60_AIBio/7_Slide-level_Foundation_Model.md" },
     { "Multimodal Learning" = "60_AIBio/8_Multimodal_learning.md" },
+    { "Survival prediction" = "60_AIBio/8_1_Survival_prediction.md" },
+    { "Missing Modalities" = "60_AIBio/8_2_Missinig_modalities.md" },
+    { "OXA MISS" = "60_AIBio/8_2_OXA_MISS.md" },
   ]},
   { "Project Journal" = [
     { "2026 Learning Log" = "98_Project_Journal/2026_Learning_Log.md" },
